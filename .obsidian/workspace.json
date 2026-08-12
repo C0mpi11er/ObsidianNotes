@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CPTS-PREP/databases/sql-injection-cheatsheet.md",
+                "file": "CPTS-PREP-OFFSec/attacking-common-applications/jenkins-attacks.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "sql-injection-cheatsheet"
+              "title": "jenkins-attacks"
             }
           }
         ]
@@ -176,7 +176,14 @@
   },
   "active": "e95a617f3bb5a2e5",
   "lastOpenFiles": [
+    "CPTS-PREP-OFFSec/attacking-common-applications/joomla-attacks.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/joomla-discovery-enumeration.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/tomcat-attacks.md",
+    "Untitled.base",
+    "Subneting.md",
+    "Attack-Flow===/Attack-Flow-NG.md",
     "Recon-ng.md",
+    "CPTS-PREP/databases/sql-injection-cheatsheet.md",
     "HTB/Attack Common Applications/Intro To Attack Common Apps.md",
     "HTB/Attack Common Applications",
     "CPTS-PREP/windows-privilege-escalation/credential-hunting.md",
@@ -197,12 +204,6 @@
     "CPTS-PREP/windows-priv-esc/miscellaneous-techniques.md",
     "CPTS-PREP/windows-priv-esc/kernel-exploits.md",
     "CPTS-PREP/windows-priv-esc/interacting-with-users.md",
-    "CPTS-PREP/windows-priv-esc/initial-enumeration.md",
-    "CPTS-PREP/windows-priv-esc/hyperv-administrators.md",
-    "CPTS-PREP/windows-priv-esc/further-credential-theft.md",
-    "CPTS-PREP/windows-priv-esc/event-log-readers.md",
-    "CPTS-PREP/windows-priv-esc/dnsadmins-privilege-escalation.md",
-    "CPTS-PREP/windows-priv-esc/communication-with-processes.md",
     "CPTS-PREP/web-application-attacks/web-attacks",
     "CPTS-PREP/documentation-reporting/HTB_Academy_EXAMPLE",
     "CPTS-PREP/documentation-and-reporting/htb_academy_example",
@@ -211,7 +212,6 @@
     "CPTS-PREP/windows-password-attacks",
     "CPTS-PREP/web-enumeration",
     "CPTS-PREP/web-attacks",
-    "CPTS-PREP/web-application-information-gathering-1",
     "Pasted image 20260511073214.png",
     "Pasted image 20260425112326.png",
     "PivotingandTunnelingVisualized.gif",
