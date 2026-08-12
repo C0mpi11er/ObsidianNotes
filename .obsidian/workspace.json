@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Recon-ng.md",
+                "file": "CPTS-PREP/databases/sql-injection-cheatsheet.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Recon-ng"
+              "title": "sql-injection-cheatsheet"
             }
           }
         ]
@@ -174,8 +174,9 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "ef74286d02297a67",
+  "active": "e95a617f3bb5a2e5",
   "lastOpenFiles": [
+    "Recon-ng.md",
     "HTB/Attack Common Applications/Intro To Attack Common Apps.md",
     "HTB/Attack Common Applications",
     "CPTS-PREP/windows-privilege-escalation/credential-hunting.md",
@@ -202,7 +203,6 @@
     "CPTS-PREP/windows-priv-esc/event-log-readers.md",
     "CPTS-PREP/windows-priv-esc/dnsadmins-privilege-escalation.md",
     "CPTS-PREP/windows-priv-esc/communication-with-processes.md",
-    "CPTS-PREP/windows-priv-esc/citrix-breakout.md",
     "CPTS-PREP/web-application-attacks/web-attacks",
     "CPTS-PREP/documentation-reporting/HTB_Academy_EXAMPLE",
     "CPTS-PREP/documentation-and-reporting/htb_academy_example",
