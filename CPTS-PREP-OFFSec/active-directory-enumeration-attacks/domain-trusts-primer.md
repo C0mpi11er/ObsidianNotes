@@ -7,176 +7,189 @@ date: "2023-10-05"
 status: complete
 difficulty: intermediate
 ---
+---
+tags:
+  - cpts
+  - active-directory
+  - domain-trusts
+  - enumeration
+  - powerview
+date: "2026-08-14"
+status: complete
+difficulty: intermediate
+---
 
-# Domain Trusts Primer
+# 🔗 Domain Trusts Primer
 
-> **🎯 Objective:** Understand and enumerate Active Directory domain trusts to identify potential attack vectors.
+> [!ABSTRACT] Objective
+> Understand and enumerate Active Directory domain and forest trust relationships to identify unintended attack paths, cross-domain privilege escalation routes, and "end-around" access into target environments.
+
+> [!INFO] Overview
+> **Domain Trusts** are authentication relationships between Active Directory domains/forests that allow users to access resources across domain boundaries. Understanding trust relationships is critical for penetration testers as they often provide unintended attack paths and "end-around" routes into target environments, especially in M&A (Mergers & Acquisitions) scenarios where security may not have been properly considered during trust establishment.
 
 ---
 
-## 📋 Overview
+## 🏗️ Domain Trust Types
 
-Domain trusts are authentication relationships between Active Directory domains/forests that allow users to access resources across domain boundaries. Understanding these trust relationships is critical for penetration testers as they often provide unintended attack paths, especially in M&A scenarios where security may not have been properly considered during trust establishment.
+> [!CHECK] Trust Classifications
+> | Trust Type | Description | Use Case |
+> |---|---|---|
+> | **Parent-child** | Two-way transitive trust within same forest | Child domain ↔ Parent domain authentication |
+> | **Cross-link** | Trust between child domains | Speed up authentication between siblings |
+> | **External** | Non-transitive trust between separate forests | Business partnerships, limited access |
+> | **Tree-root** | Two-way transitive between forest root and new tree | New tree root domain creation |
+> | **Forest** | Transitive trust between forest root domains | Complete forest-to-forest access |
+> | **ESAE** | Bastion forest for AD management | High-security administrative isolation |
 
-**Key Concepts:**
-- Domain Trusts
-- Parent-child trusts
-- Cross-link trusts
-- External trusts
-- Tree-root trusts
-- Forest trusts
+> [!ATTENTION] Trust Properties
+> **Transitivity:**
+> - **Transitive:** Trust extends through relationships (A→B→C = A→C).
+> - **Non-transitive:** Direct trust only, no extension.
+> 
+> **Direction:**
+> - **One-way:** Trusted domain users access trusting domain resources.
+> - **Bidirectional:** Mutual access between both domains.
 
 ---
 
-## 🔍 Phase 1: Discovery & Enumeration
+## 🔍 Trust Enumeration Techniques
 
-### Initial Reconnaissance
-
-```powershell
-# Import Active Directory module
-Import-Module activedirectory
-
-# Enumerate all domain trusts
-Get-ADTrust -Filter *
-```
-
-### Service-Specific Enumeration
-
-#### Method 1: Built-in AD Module
-```powershell
-Get-ADTrust -Filter *
-```
-
-#### Method 2: PowerView
-```powershell
-Get-DomainTrustMapping
-Get-DomainUser -Domain CHILD.DOMAIN.LOCAL | select SamAccountName
-```
-
-#### Method 3: netdom
-```cmd
-netdom query /domain:inlanefreight.local trust
-netdom query /domain:inlanefreight.local dc
-netdom query /domain:inlanefreight.local workstation
-```
-
-#### Method 4: BloodHound
-- **Pre-built query**: "Map Domain Trusts"
-- **Visual representation**: Trust relationships and directions
-
-### High-Value Targets to Search For
-
-| File/Artifact | Why It Matters |
-|---|---|
-| `*.ldf` / `*.mdb` | Database files containing trust configurations |
-| `ntds.dit` / `sam` / `system` | Domain hash extraction |
-
-> [!TIP] Keyword Search Strategy
-> Always grep for these keywords in downloaded files:
-> ```text
-> password | passwd | pwd | secret | token | key | credential
-> conn | connect | auth | login | admin | root | backup
+> [!EXAMPLE] Method 1: Built-in AD Module
+> ```powershell
+> # Import Active Directory module
+> Import-Module activedirectory
+> 
+> # Enumerate all domain trusts
+> Get-ADTrust -Filter *
 > ```
 
----
+> [!EXAMPLE] Method 2: PowerView (Recommended)
+> ```powershell
+> # Basic trust enumeration
+> Get-DomainTrust
+> 
+> # Comprehensive trust mapping
+> Get-DomainTrustMapping
+> 
+> # Cross-domain user enumeration
+> Get-DomainUser -Domain CHILD.DOMAIN.LOCAL | select SamAccountName
+> ```
 
-## 💥 Phase 2: Vulnerability Identification
+> [!EXAMPLE] Method 3: netdom (Native Windows)
+> ```cmd
+> # Query domain trusts
+> netdom query /domain:inlanefreight.local trust
+> 
+> # Query domain controllers
+> netdom query /domain:inlanefreight.local dc
+> 
+> # Query workstations and servers
+> netdom query /domain:inlanefreight.local workstation
+> ```
 
-### Common Findings Matrix
-
-| Finding | Impact | Severity |
-|---|---|---|
-| Unintended trust relationships | Increased attack surface | High |
-| Misconfigured bidirectional trusts | Mutual access between domains | Medium |
-| Weak external forest trusts | External domain compromise | High |
-
-### Misconfiguration Checklist
-- [ ] Verify all trust relationships are necessary and properly configured.
-- [ ] Ensure bidirectional trusts are reviewed for security implications.
-- [ ] Check for unintended cross-domain user enumeration.
-
----
-
-## ⚔️ Phase 3: Exploitation
-
-### Attack Vector 1: Cross-Domain Privilege Escalation
-```bash
-# Example command to escalate privileges using trust relationships
-Invoke-Mimikatz -Command '"privilege::debug" "sekurlsa::logonpasswords"'
-```
-
-### Attack Vector 2: Forest-to-Forest Attacks
-```bash
-# Exploit external forest trusts for lateral movement
-crackmapexec ldap FREIGHTLOGISTICS.LOCAL -u user -p password --kerberoast
-```
-
-### Attack Vector 3: Kerberoasting Across Trusts
-```bash
-# Use kerberoasting to extract service account credentials across trusted domains
-Get-DomainUser -Domain CHILD.DOMAIN.LOCAL | Invoke-Kerberoast
-```
+> [!CHECK] Method 4: BloodHound
+> - **Pre-built query:** "Map Domain Trusts"
+> - **Visual representation:** Trust relationships and directions
+> - **Attack path analysis:** Trust-based privilege escalation routes
 
 ---
 
-## 🧠 Phase 4: Post-Exploitation
+## 🎯 HTB Academy Lab Solutions
 
-### Privilege Escalation Paths
-```bash
-# Example command for privilege escalation using trust relationships
-Invoke-Mimikatz -Command '"privilege::debug" "sekurlsa::logonpasswords"'
-```
+> [!INFO] Lab Environment Setup
+> ```bash
+> # RDP connection to target
+> xfreerdp /v:10.129.149.107 /u:htb-student /p:Academy_student_AD!
+> 
+> # PowerShell preparation
+> cd C:\Tools\
+> Import-Module .\PowerView.ps1
+> ```
 
-### Persistence & Lateral Movement
-```bash
-# Maintain persistence and move laterally across trusted domains
-crackmapexec ldap FREIGHTLOGISTICS.LOCAL -u user -p password --kerberoast
-```
+> [!SUCCESS] Question 1: "What is the child domain of INLANEFREIGHT.LOCAL?"
+> **Solution:**
+> ```powershell
+> # Enumerate domain trust relationships
+> Get-DomainTrustMapping
+> ```
+> 
+> **Lab output analysis:**
+> ```text
+> SourceName      : INLANEFREIGHT.LOCAL
+> TargetName      : LOGISTICS.INLANEFREIGHT.LOCAL
+> TrustType       : WINDOWS_ACTIVE_DIRECTORY
+> TrustAttributes : WITHIN_FOREST          # ← Child domain indicator
+> TrustDirection  : Bidirectional
+> WhenCreated     : 11/1/2021 6:20:22 PM
+> WhenChanged     : 3/29/2022 5:14:31 PM
+> 
+> SourceName      : INLANEFREIGHT.LOCAL
+> TargetName      : FREIGHTLOGISTICS.LOCAL
+> TrustType       : WINDOWS_ACTIVE_DIRECTORY
+> TrustAttributes : FOREST_TRANSITIVE      # ← Forest trust indicator
+> TrustDirection  : Bidirectional
+> WhenCreated     : 11/1/2021 8:07:09 PM
+> WhenChanged     : 3/29/2022 4:48:04 PM
+> ```
+> **Analysis**: Look for `TrustAttributes : WITHIN_FOREST` to identify child domains.
+> 
+> **🎯 Answer:** `LOGISTICS.INLANEFREIGHT.LOCAL`
+
+> [!SUCCESS] Question 2: "What domain does INLANEFREIGHT.LOCAL have a forest transitive trust with?"
+> **Solution:**
+> ```powershell
+> # Same Get-DomainTrustMapping output analysis
+> # Look for TrustAttributes : FOREST_TRANSITIVE
+> ```
+> **Analysis**: Look for `TrustAttributes : FOREST_TRANSITIVE` to identify forest trusts.
+> 
+> **🎯 Answer:** `FREIGHTLOGISTICS.LOCAL`
+
+> [!SUCCESS] Question 3: "What direction is this trust?"
+> **Solution:**
+> ```powershell
+> # From same Get-DomainTrustMapping output
+> # Check TrustDirection field for FREIGHTLOGISTICS.LOCAL trust
+> ```
+> **Analysis**: `TrustDirection : Bidirectional` indicates mutual access between forests.
+> 
+> **🎯 Answer:** `Bidirectional`
 
 ---
 
-## 🗺️ Exam Mental Model
+## ⚠️ Security Implications
 
-```text
-Domain Trusts -> Parent-child trusts -> Cross-link trusts -> External trusts -> Tree-root trusts -> Forest trusts
-    |                                                                                                 |
-    v                                                                                                 v
-Trust Enumeration (PowerView, netdom) -> Attack Vector Identification (Cross-domain privilege escalation)
-```
+> [!DANGER] Attack Vectors Through Trusts
+> - **Cross-domain privilege escalation:** Compromise child → attack parent (SID History abuse).
+> - **Forest-to-forest attacks:** External trust exploitation (Cross-Forest Kerberoasting).
+> - **Kerberoasting across trusts:** Service accounts in trusted domains.
+> - **"End-around" attacks:** Target softer trusted domains (e.g., recently acquired companies) for indirect access to the main environment.
 
-> [!SUCCESS] Domain Trust Rule of Thumb
-> Always verify the purpose and security implications of each trust relationship.
-
----
-
-## 🛡️ Defensive Perspective
-
-| Attack | Detection | Mitigation |
-|---|---|---|
-| Cross-domain privilege escalation | Monitor for unusual authentication patterns | Review and restrict unnecessary trusts |
-| Forest-to-forest attacks | Implement strict access controls between forests | Regularly audit trust configurations |
+> [!ATTENTION] Assessment Considerations
+> - **Scope verification:** **CRITICAL** - Ensure trusted domains are within Rules of Engagement before attacking across boundaries.
+> - **Trust purpose analysis:** Legitimate business need vs security risk.
+> - **Bidirectional risk:** Mutual access increases attack surface significantly.
+> - **M&A trust reviews:** Recently acquired companies may have weaker security posture but direct paths to the parent network.
 
 ---
 
-## 📚 Key Takeaways
+## 🔑 Key Takeaways
 
-> [!ABSTRACT] Must Remember
-> 1. Domain trusts provide unintended attack paths.
-> 2. Enumerate all trust relationships using PowerView and netdom.
-> 3. Identify potential privilege escalation routes through cross-domain enumeration.
+> [!INFO] Trust Enumeration Workflow
+> ```text
+> PowerView Trust Mapping → Trust Type Analysis → Cross-Domain Enumeration → Attack Path Planning
+>     (Get-DomainTrustMapping)    (WITHIN_FOREST vs     (Get-DomainUser)      (Privilege Escalation)
+>                                FOREST_TRANSITIVE)
+> ```
 
----
+> [!CHECK] Critical Trust Attributes to Hunt For
+> - **`WITHIN_FOREST`**: Child domain relationship (high attack value, SID filtering usually disabled).
+> - **`FOREST_TRANSITIVE`**: External forest trust (lateral movement opportunity, cross-forest Kerberoasting).
+> - **`Bidirectional`**: Mutual access (increased attack surface, easier lateral movement).
 
-## 🔗 Related Topics
-
-- [[Active Directory Enumeration]]
-- [[Kerberos Attacks]]
-- [[Privilege Escalation]]
-
----
-
-## 🧪 Practice
-
-- [ ] HTB Room: Active Directory Enumeration & Attacks
-- [ ] CTF Challenge: Kerberoasting Across Trusts
-- [ ] Reproduce exploit manually without tools
+> [!TLDR] Professional Impact
+> - **Reconnaissance foundation:** Trust discovery enables advanced attack planning and scope definition.
+> - **Risk assessment:** Understanding trust implications for organizational security and M&A risks.
+> - **Attack path identification:** Trust relationships often provide the most direct privilege escalation routes (e.g., Child to Parent Domain compromise).
+> 
+> **🔗 Final Thought:** Domain trust enumeration provides critical infrastructure mapping for advanced Active Directory attacks - it is the essential foundation for trust-based privilege escalation and cross-domain exploitation!

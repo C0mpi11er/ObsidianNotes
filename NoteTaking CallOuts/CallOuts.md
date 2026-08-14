@@ -86,3 +86,5 @@ Visual Elements ↔ Rapid Triage
     
 
 🔐 Protocol Implementations SyntaxExamplesNotesStandard Info Block`> [!INFO]` Use for machine IPs, names, and environment detailsMethodology Check`> [!CHECK]` Track specific vulnerability validationsExploit Failure Log`> [!FAILURE]` Critical for post-mortem analysis and OSCP prep
+
+qwem -> tactical HUD

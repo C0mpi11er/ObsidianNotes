@@ -13,40 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COMMANDS/Hydra=====COMMANDS.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Hydra=====COMMANDS"
-            }
-          },
-          {
-            "id": "9c792018497716a4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Attack-Flow===/Attack-Flow-NG.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Attack-Flow-NG"
-            }
-          },
-          {
-            "id": "ae12bf71a2957b90",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COMMANDS/NMAP=========COMMANDS.md",
+                "file": "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/skills-assessment-part-2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "NMAP=========COMMANDS"
+              "title": "skills-assessment-part-2"
             }
           }
         ]
@@ -204,32 +176,32 @@
   },
   "active": "1108c2ac1eff1be1",
   "lastOpenFiles": [
-    "CPTS-PREP/attacking-common-applications/wordpress-attacks.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/M2 - Weak Domain Group Config (RDP).md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/M1 - Insecure File Shares.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/L1 - Directory Listing Enabled.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/H9 - Local File Inclusion.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/H8 - Weak AD Passwords (Pass Spraying).md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/H7 - IPMI Hash Disclosure.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/H6 - Password in Description Field.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/H5 - Local Admin Password Reuse.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/H4 - Tomcat Manager Weak Credentials.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/H3 - LLMNR&NBT-NS Response Spoofing.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/H2 - ASREPRoasting.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/H10 - Command Injection.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/H1 - Kerberoasting.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/9. Service Enumeration Research.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/8. Vulnerability Scan Research.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/7. Web Application Research.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/6. Credentials.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/5. OSINT Data.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/4. Payload Log.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/3. Activity Log.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/2. Scoping Information.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/12. Findings.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/11. Attack Path.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/10. AD Enumeration Research.md",
-    "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/1. Administrative Information.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/skills-assessment-part-1.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/skills-assessment-part-2.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/security-controls-enumeration.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/privileged-access.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/password-spraying-windows.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/password-spraying-user-list.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/password-spraying-linux.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/credentialed-enumeration-linux.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/password-policy-enumeration.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/miscellaneous-misconfigurations.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/llmnr-nbt-ns-poisoning-windows.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/llmnr-nbt-ns-poisoning-linux.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/living-off-the-land.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/kerberos-double-hop-problem.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/kerberoasting-windows.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/kerberoasting-linux.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/initial-enumeration-domain.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/domain-trusts-primer.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/dcsync-attack.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/cross-forest-trust-abuse-windows.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/child-parent-trust-attacks-linux.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/credentialed-enumeration-windows.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/cross-forest-trust-abuse-linux.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/child-parent-trust-attacks.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/bleeding-edge-vulnerabilities.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/acl-enumeration.md",
     "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes",
     "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings",
     "CPTS-PREP-OFFSec/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence",

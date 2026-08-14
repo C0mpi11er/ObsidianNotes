@@ -1,154 +1,168 @@
-```markdown
 ---
 tags:
   - cpts
   - penetration-testing
-  - binary-reverse-engineering
-date: "2023-10-15"
+  - reverse-engineering
+  - gdb
+  - dnspy
+  - credentials
+date: "2026-08-14"
 status: complete
-difficulty: intermediate
+difficulty: high
 ---
 
-# Binary Reverse Engineering - Connection String Extraction
+# 🔍 Binary Reverse Engineering - Connection String Extraction
 
-> **🎯 Objective:** Extract database connection strings and credentials from compiled applications using reverse engineering techniques.
+> [!ABSTRACT] Objective
+> Extract database connection strings and credentials from compiled applications using reverse engineering techniques.
 
----
-
-## 📋 Overview
-
-Applications often contain **hardcoded connection strings** with database credentials. Two main approaches are used for credential extraction:
-- **ELF binary analysis** using GDB
-- **.NET DLL examination** using dnSpy
-
-**Key Concepts:**
-- Hardcoded connection strings
-- ELF binary analysis
-- .NET assembly analysis
+> [!INFO] Overview
+> Applications often contain **hardcoded connection strings** with database credentials. Two main approaches: **ELF binary analysis** using GDB and **.NET DLL examination** using dnSpy for credential extraction.
 
 ---
 
-## 🔍 Phase 1: Discovery & Enumeration
+## 🧪 HTB Academy Lab Solution
 
-### Initial Reconnaissance
-```bash
-find / -name "octopus_checker" 2>/dev/null
-```
+> [!SUCCESS] Lab: Database Credentials Discovery
+> **Question:** "What credentials were found for the local database instance while debugging the octopus_checker binary?"
+> 
+> **SSH Access:** `htb-student:HTB_@cademy_stdnt!` → `10.129.205.20`
 
-### Service-Specific Enumeration
-```bash
-strings MultimasterAPI.dll | grep -i "server\|password\|connection"
-```
-
----
-
-## 💥 Phase 2: Vulnerability Identification
-
-### Common Findings Matrix
-
-| Finding | Impact | Severity |
-|---|---|---|
-| SQL Server credentials (sa, admin accounts) | High impact on database security | Critical |
-| Database names and server information | Reveals infrastructure details | Medium |
-| Network topology from connection strings | Enables lateral movement | High |
-| Development/production environment details | Provides context for further attacks | Low |
-
-### Misconfiguration Checklist
-- [ ] Hardcoded credentials in binaries
-- [ ] Missing encryption on connection strings
-- [ ] Lack of secret management systems
-
----
-
-## ⚔️ Phase 3: Exploitation
-
-### Attack Vector 1: ELF Binary Analysis (GDB)
-```bash
-ssh htb-student@10.129.205.20
-gdb ./octopus_checker
-set disassembly-flavor intel
-disas main
-b *0x5555555551b0
-run
-info registers
-x/s $rdx
-```
-
-### Attack Vector 2: .NET Assembly Analysis (dnSpy)
-```bash
-# Using dnSpy (.NET decompiler)
-# Load DLL in dnSpy
-# Navigate to Controllers/Classes
-# Look for connection strings in:
-# - Configuration sections
-# - Database context classes
-# - Connection string variables
-
-strings MultimasterAPI.dll | grep -i "server\|password\|connection"
-```
+> [!EXAMPLE] Method 1: ELF Binary Analysis (GDB)
+> ```bash
+> # Connect to target
+> ssh htb-student@10.129.205.20
+> 
+> # Navigate to binary location
+> find / -name "octopus_checker" 2>/dev/null
+> 
+> # Run initial examination
+> ./octopus_checker
+> # Expected: SQL connection attempt with driver error
+> 
+> # Debug with GDB
+> gdb ./octopus_checker
+> 
+> # Set disassembly style
+> set disassembly-flavor intel
+> 
+> # Disassemble main function
+> disas main
+> 
+> # Set breakpoint at SQLDriverConnect call
+> b *0x5555555551b0
+> 
+> # Run program
+> run
+> 
+> # Examine RDX register for connection string
+> # Expected: "DRIVER={ODBC Driver 17 for SQL Server};SERVER=localhost,1401;UID=username;PWD=password;"
+> ```
+> **HTB Answer:** `SA:N0tS3cr3t!`
 
 ---
 
-## 🧠 Phase 4: Post-Exploitation
+## ⚔️ Reverse Engineering Techniques
 
-### Privilege Escalation Paths
-```bash
-# Use extracted credentials for database access
-sqlplus user/pass@db
-```
+> [!EXAMPLE] 1. ELF Binary Analysis (GDB)
+> ```bash
+> # GDB debugging process
+> gdb ./binary_name
+> 
+> # Common GDB commands for credential hunting
+> set disassembly-flavor intel     # Set assembly style
+> disas main                       # Disassemble main function
+> b *address                       # Set breakpoint
+> run                              # Execute program
+> info registers                   # View register contents
+> x/s $rdx                         # Examine string at RDX
+> ```
 
-### Persistence & Lateral Movement
-```bash
-# Password spraying with discovered passwords
-hydra -l username -P password_list.txt ssh://target_ip
-```
+> [!EXAMPLE] 2. .NET Assembly Analysis
+> **Using dnSpy (.NET decompiler):**
+> 1. Load DLL in dnSpy
+> 2. Navigate to Controllers/Classes
+> 3. Look for connection strings in:
+>    - Configuration sections
+>    - Database context classes
+>    - Connection string variables
+> 
+> **Alternative: `strings` command**
+> ```bash
+> strings MultimasterAPI.dll | grep -i "server\|password\|connection"
+> ```
 
----
-
-## 🗺️ Exam Mental Model
-
-```text
-Binary Reverse Engineering -> Connection String Extraction
-  ├── ELF Binary Analysis (GDB)
-  │   └── Set breakpoints, disassemble main function, examine registers
-  └── .NET Assembly Analysis (dnSpy)
-      └── Load DLL, navigate to classes, search for connection strings
-```
-
-> [!SUCCESS] Rule of Thumb: Always check compiled applications for hardcoded credentials.
-
----
-
-## 🛡️ Defensive Perspective
-
-| Attack | Detection | Mitigation |
-|---|---|---|
-| Hardcoded credentials in binaries | Binary analysis attempts detection | Use configuration files or environment variables for sensitive data |
-| Missing encryption on connection strings | Unauthorized GDB usage monitoring | Encrypt connection strings and use secret management systems |
-
----
-
-## 📚 Key Takeaways
-
-> [!ABSTRACT] Must Remember
-> 1. Hardcoded credentials in binaries are a common vulnerability.
-> 2. Use tools like GDB for ELF binary analysis and dnSpy for .NET assembly analysis.
-> 3. Always check compiled applications for hardcoded connection strings.
+> [!INFO] 3. Connection String Patterns
+> ```text
+> # Common database connection string formats
+> "Server=server;Database=db;User Id=user;Password=pass;"
+> "DRIVER={SQL Server};SERVER=host;UID=user;PWD=pass;"
+> "Data Source=server;Initial Catalog=db;User ID=user;Password=pass;"
+> ```
 
 ---
 
-## 🔗 Related Topics
+## 🧠 Technical Details
 
-- [[Binary Analysis]]
-- [[Database Security]]
-- [[Reverse Engineering]]
+> [!ATTENTION] ELF Binary Analysis Focus Areas
+> - **GDB breakpoints** at database function calls (e.g., `SQLDriverConnect`, `mysql_real_connect`).
+> - **Register examination** for connection strings (often passed as arguments in `RDI`, `RSI`, `RDX`, `RCX`).
+> - **Memory dumps** for credential discovery.
+> - **Assembly code analysis** for hardcoded values.
+
+> [!ATTENTION] .NET DLL Examination Focus Areas
+> - **dnSpy decompiler** for source code access.
+> - **Configuration sections** examination (`app.config`, `web.config` embedded resources).
+> - **Connection string constants** identification.
+> - **Database context analysis** (Entity Framework `DbContext` classes).
+
+> [!CHECK] Common Locations
+> **ELF binaries:**
+> - `/usr/local/bin/`
+> - `/opt/applications/`
+> - `/home/user/apps/`
+> 
+> **.NET assemblies:**
+> - `C:\Program Files\App\`
+> - `C:\inetpub\wwwroot\bin\`
+> - Application directories
 
 ---
 
-## 🧪 Practice
+## 💥 Impact & Exploitation
 
-- [ ] HTB Room: Database Credentials Discovery
-- [ ] CTF Challenge: Binary Reverse Engineering
-```
+> [!CHECK] Credential Discovery
+> - 🔑 **Database credentials** for lateral movement
+> - 🎯 **Service accounts** for privilege escalation  
+> - 📊 **Connection strings** revealing infrastructure
+> - 🔐 **API keys** and secrets in compiled code
+
+> [!DANGER] Attack Escalation
+> - **Database access** using extracted credentials
+> - **Password spraying** with discovered passwords
+> - **Service enumeration** using connection details
+> - **Lateral movement** through database networks
+
+> [!INFO] Common Findings
+> - **SQL Server credentials** (sa, admin accounts)
+> - **Database names** and server information
+> - **Network topology** from connection strings
+> - **Development/production** environment details
 
 ---
+
+## 🛡️ Detection & Defense
+
+> [!CHECK] Prevention
+> - **Configuration files** instead of hardcoded strings
+> - **Environment variables** for sensitive data
+> - **Encrypted connection strings**
+> - **Secret management systems** (Azure Key Vault, HashiCorp Vault, etc.)
+
+> [!CHECK] Monitoring
+> - **Binary analysis attempts** detection
+> - **Unauthorized GDB usage** monitoring
+> - **File access logging** for sensitive executables
+
+> [!TLDR] Pro Tip
+> Always check compiled applications for hardcoded credentials - developers often leave database connection strings with production credentials in binaries, especially in legacy enterprise applications. Run `strings` first for a quick win, then fall back to GDB or dnSpy if the strings are dynamically built or obfuscated.
