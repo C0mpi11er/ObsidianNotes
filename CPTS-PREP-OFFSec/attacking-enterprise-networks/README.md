@@ -8,191 +8,135 @@ status: complete
 difficulty: advanced
 
 ---
+---
+tags:
+  - cpts
+  - enterprise-networks
+  - capstone
+  - methodology
+  - active-directory
+  - pivoting
+date: "2026-08-14"
+status: complete
+difficulty: expert
+---
 
-# Attacking Enterprise Networks
+# 🌐 Attacking Enterprise Networks
 
-> **🎯 Objective:** Master the full attack chain from external reconnaissance to Domain Administrator access and protected network compromise in a real-world enterprise environment.
+> [!ABSTRACT] Overview
+> **Attacking Enterprise Networks** demonstrates a **complete external-to-internal penetration testing methodology** covering the full attack chain from **external reconnaissance** to **Domain Administrator access** and **protected network compromise**. This module provides comprehensive coverage of **real-world enterprise assessment techniques** with practical HTB Academy lab solutions, serving as the capstone for the CPTS learning path.
 
 ---
 
-## 📋 Overview
+## 🏆 Complete Attack Chain
 
-**Attacking Enterprise Networks** covers a comprehensive methodology for conducting penetration tests on enterprise networks, including external reconnaissance, web application testing, initial access, internal reconnaissance, lateral movement, Active Directory compromise, and post-exploitation activities. This module provides practical HTB Academy lab solutions to reinforce learning.
-
-**Key Concepts:**
-- External Reconnaissance
-- Web Application Testing
-- Initial Access & Persistence
-- Internal Information Gathering
-- Exploitation & Privilege Escalation
-- Lateral Movement
-- Active Directory Compromise
-
----
-
-## 🔍 Phase 1: Discovery & Enumeration
-
-### Initial Reconnaissance
-```bash
-nmap -sV -O --script=default <target>
-dig +noall +answer +additional +authority <domain>
-```
-
-### Service-Specific Enumeration
-```bash
-hydra -l admin -P /usr/share/wordlists/rockyou.txt ftp://<target>:21
-crackmapexec smb <target> -u users.txt -p passwords.txt --shares
-```
-
-### High-Value Targets to Search For
-
-| File/Artifact | Why It Matters |
-|---|---|
-| `creds.txt` / `credentials.xml` | Plaintext credentials |
-| `backup.zip` / `*.bak` / `*.old` | Forgotten sensitive data |
-| `KeePass (*.kdbx)` | Password database |
-| `web.config` / `config.php` | DB connection strings |
-| `groups.xml` / `services.xml` | GPP Password (cpassword) |
-| `id_rsa` / `id_ed25519` | SSH private keys |
-| `database.yml` / `.env` | Framework DB configs |
-| `*.vpn` / `*.ovpn` | VPN profiles |
-| `unattend.xml` / `sysprep.inf` | Windows unattend creds |
-| `NTDS.dit` / `SAM` / `SYSTEM` | Domain hash extraction |
-
-> [!TIP] Keyword Search Strategy
-> Always grep for these keywords in downloaded files:
+> [!INFO] Phase-by-Phase Progression
 > ```text
-> password | passwd | pwd | secret | token | key | credential
-> conn | connect | auth | login | admin | root | backup
+> Phase 1: External Reconnaissance
+> DNS zone transfers → 11 subdomains → Web application discovery
+>      ↓
+> Phase 2: Web Application Testing  
+> EyeWitness automation → 11 vulnerabilities → Command injection RCE
+>      ↓
+> Phase 3: Initial Access & Persistence
+> Reverse shell → TTY upgrade → Root access → SSH key extraction
+>      ↓
+> Phase 4: Internal Reconnaissance
+> SSH pivoting → Host discovery → NFS exploitation → Credential harvesting
+>      ↓
+> Phase 5: Lateral Movement
+> BloodHound enumeration → Share hunting → Multiple host compromise
+>      ↓
+> Phase 6: Active Directory Compromise  
+> GenericWrite abuse → Targeted Kerberoasting → DCSync → Domain Admin
+>      ↓
+> Phase 7: Protected Network Access
+> Double pivoting → SSH keys → Management network → DirtyPipe root
 > ```
 
 ---
 
-## 💥 Phase 2: Vulnerability Identification
+## 📋 Module Curriculum
 
-### Common Findings Matrix
-
-| Finding | Impact | Severity |
-|---|---|---|
-| FTP anonymous access | Unauthorized file access | High |
-| Weak SSH authentication | Remote code execution | Critical |
-| Unrestricted file upload | Arbitrary code execution | High |
-| SQL injection vulnerabilities | Data exfiltration and manipulation | Critical |
-| Cross-Site Scripting (XSS) | Session hijacking, defacement | Medium |
-
-### Misconfiguration Checklist
-- [ ] FTP anonymous access enabled
-- [ ] Weak SSH authentication mechanisms
-- [ ] Unrestricted file upload endpoints
-- [ ] SQL injection vulnerabilities in web applications
-- [ ] XSS vulnerabilities in user interfaces
-
----
-
-## ⚔️ Phase 3: Exploitation
-
-### Attack Vector 1: Web Application Testing
-```bash
-eyewitness --web <target>
-sqlmap -u "http://<target>/vulnerable.php?id=1"
-gobuster dir -w /usr/share/wordlists/dirb/common.txt -u http://<target>/
-```
-
-### Attack Vector 2: Initial Access & Persistence
-```bash
-socat TCP4-LISTEN:<local_port>,fork,reuseaddr EXEC:/bin/bash
-ssh-keygen -t rsa -f ~/.ssh/id_rsa
-scp ~/.ssh/id_rsa.pub <user>@<target>:~/.ssh/authorized_keys
-```
-
-### Attack Vector 3: Active Directory Compromise
-```bash
-bloodhound --config-file /path/to/config.yml
-crackmapexec smb <target> -u users.txt -p passwords.txt --kerberoast
-secretsdump.py dc01.local/Administrator:<password>@<target>
-```
+> [!CHECK] Core Topics Covered
+> **🔍 External & Web:**
+> - **External Information Gathering:** Nmap, DNS AXFR, VHost discovery, Attack surface mapping.
+> - **Service Enumeration:** FTP anonymous access, SSH assessment, SMTP user enumeration.
+> - **Web Exploitation:** EyeWitness, HTTP Verb Tampering, File Uploads, SQLi, XSS, SSRF, XXE, Command Injection filter bypasses.
+> 
+> **🚀 Initial Access & Internal:**
+> - **Initial Access:** Socat reverse shells, character filter bypasses, TTY upgrades, audit log mining.
+> - **Post-Exploitation Persistence:** SSH key extraction, GTFOBins (OpenSSL), stable access establishment.
+> - **Internal Recon:** SSH dynamic port forwarding, Metasploit autoroute, NFS share exploitation.
+> - **Privilege Escalation:** DotNetNuke (DNN) admin abuse, `xp_cmdshell`, PrintSpoofer, SAM/Registry extraction.
+> 
+> **👑 AD Compromise & Post-Exploitation:**
+> - **Lateral Movement:** BloodHound, `ForceChangePassword` abuse, Kerberoasting, Password spraying, Sysax Automation abuse.
+> - **AD Compromise:** `GenericWrite` ACL abuse, Targeted Kerberoasting, Server Admins escalation, DCSync.
+> - **Post-Exploitation:** DPAT password analysis, PingCastle AD auditing, Double pivoting, DirtyPipe (CVE-2022-0847) kernel exploitation.
 
 ---
 
-## 🧠 Phase 4: Post-Exploitation
+## 📊 Assessment Statistics & Techniques
 
-### Privilege Escalation Paths
-```bash
-sudo -l
-find / -name '*suid*' 2>/dev/null
-grep "setuid" /etc/group
-```
+> [!EXAMPLE] Comprehensive Coverage Metrics
+> - **Vulnerabilities discovered:** 15+ high/medium risk findings.
+> - **Hosts compromised:** 4 systems (`dmz01`, `DEV01`, `MS01`, `MGMT01`).
+> - **Network segments:** 3 networks (External, Internal, Management).
+> - **Credentials harvested:** 10+ account compromises.
+> - **Privilege levels:** User → Local Admin → Domain Admin → Root.
+> - **Lab solutions:** 20+ hands-on exercises with detailed walkthroughs.
 
-### Persistence & Lateral Movement
-```bash
-ssh-keygen -t rsa -f ~/.ssh/id_rsa
-scp ~/.ssh/id_rsa.pub <user>@<target>:~/.ssh/authorized_keys
-crackmapexec smb <target> -u users.txt -p passwords.txt --shares
-```
-
----
-
-## 🗺️ Exam Mental Model
-
-```text
-Attacking Enterprise Networks
-├── External Reconnaissance
-│   ├── DNS zone transfers
-│   └── Web application discovery
-├── Service Enumeration & Exploitation
-│   ├── FTP anonymous access testing
-│   └── SMTP user enumeration
-├── Web Application Testing
-│   ├── EyeWitness automation
-│   └── SQL injection with sqlmap
-├── Initial Access & Persistence
-│   ├── Reverse shell establishment
-│   └── SSH key extraction
-├── Internal Information Gathering
-│   ├── Host discovery
-│   └── NFS exploitation
-├── Lateral Movement
-│   ├── BloodHound enumeration
-│   └── Kerberoasting attacks
-└── Active Directory Compromise
-    ├── GenericWrite abuse
-    └── DCSync privilege escalation
-```
-
-> [!SUCCESS] Attacking Enterprise Networks Rule of Thumb
-> Always document each phase and its findings to build a comprehensive attack path.
+> [!ATTENTION] Attack Techniques Demonstrated
+> **Web Application Attacks:**
+> - HTTP verb tampering, file upload bypasses, SQL injection (SQLMap).
+> - XSS session hijacking, SSRF file read, XXE injection, advanced command injection filter bypasses.
+> 
+> **Network & AD Attacks:**
+> - DNS zone transfers, SSH tunneling, Metasploit routing, ProxyChains integration.
+> - BloodHound enumeration, ACL abuse, Kerberoasting, Password spraying, DCSync.
+> 
+> **Post-Exploitation:**
+> - Credential harvesting, persistence establishment, network segmentation bypass, kernel exploitation.
 
 ---
 
-## 🛡️ Defensive Perspective
+## 🛡️ Defensive Value & Prerequisites
 
-| Attack | Detection | Mitigation |
-|---|---|---|
-| FTP anonymous access | Intrusion detection systems (IDS) | Disable anonymous access |
-| Weak SSH authentication | Account lockout policies | Implement strong password policies |
-| Unrestricted file upload | Web application firewalls (WAF) | Restrict file uploads to trusted directories |
+> [!CAUTION] Security Recommendations (Remediation)
+> **Application Security:** Strict input validation/sanitization, secure file upload implementations, proper authentication mechanisms.
+> **Network Security:** Proper network segmentation (DMZ isolation), monitoring/detection systems (NIDS/EDR), strict access controls.
+> **Active Directory:** Least privilege principles, regular ACL/permission audits, strong password policies (15+ chars to defeat Kerberoasting), advanced threat detection for DCSync/Lateral Movement.
 
----
-
-## 📚 Key Takeaways
-
-> [!ABSTRACT] Must Remember
-> 1. Conduct thorough external reconnaissance before moving to internal testing.
-> 2. Use automated tools like EyeWitness and SQLMap for web application testing.
-> 3. Establish persistence through SSH key injection after gaining initial access.
-
----
-
-## 🔗 Related Topics
-
-- [[Web Application Security Testing]]
-- [[Windows/Linux Privilege Escalation]]
-- [[Active Directory Enumeration & Attacks]]
+> [!INFO] Prerequisites & Required Knowledge
+> **Technical Foundations:** Web app security, Linux/Windows privilege escalation, AD enumeration/attacks, network pivoting.
+> **Tools Proficiency:** Nmap, Burp Suite, SQLMap, BloodHound, PowerView, CrackMapExec, Metasploit, Mimikatz, Impacket.
+> 
+> **Related/Prerequisite Modules:**
+> - Web Application Security Testing
+> - Windows/Linux Privilege Escalation
+> - Active Directory Enumeration & Attacks
+> - Pivoting, Tunneling, and Port Forwarding
 
 ---
 
-## 🧪 Practice
+## 🚀 Getting Started & Success Metrics
 
-- [ ] HTB Room: Attacking Enterprise Networks
-- [ ] CTF Challenge: Web Application Exploitation
-- [ ] Reproduce exploit manually without tools
+> [!TODO] Recommended Study Order
+> 1. External Information Gathering
+> 2. Service Enumeration & Exploitation  
+> 3. Web Enumeration & Exploitation
+> 4. Initial Access & Post-Exploitation Persistence
+> 5. Internal Information Gathering & Privilege Escalation
+> 6. Lateral Movement & Active Directory Compromise
+> 7. Post-Exploitation & Protected Network Access
+
+> [!TLDR] Success Metrics (Completion Indicators)
+> - ✅ **External reconnaissance mastery** (DNS, VHosts, OSINT).
+> - ✅ **Web application exploitation proficiency** (RCE chains, filter bypasses).
+> - ✅ **Internal pivoting capabilities** (Double pivoting, SOCKS proxies, Metasploit routing).
+> - ✅ **Active Directory compromise techniques** (ACL abuse, Kerberoasting, DCSync).
+> - ✅ **Post-exploitation value demonstration** (PingCastle, DPAT, Crown Jewel access).
+> - ✅ **Professional documentation and executive reporting standards.**
+> 
+> *This module represents the **pinnacle of penetration testing education**, combining all previous learning into a **comprehensive enterprise assessment methodology** that mirrors **real-world professional engagements**.*
