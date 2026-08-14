@@ -8,21 +8,21 @@
         "type": "tabs",
         "children": [
           {
-            "id": "928e3067c5a96788",
+            "id": "1108c2ac1eff1be1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CPTS-PREP/attacking-common-applications/joomla-discovery-enumeration.md",
+                "file": "CPTS-PREP/attacking-common-applications/wordpress-attacks.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "joomla-discovery-enumeration"
+              "title": "wordpress-attacks"
             }
           },
           {
-            "id": "bfadb469d8712ab8",
+            "id": "9c792018497716a4",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -33,6 +33,20 @@
               },
               "icon": "lucide-file",
               "title": "Attack-Flow-NG"
+            }
+          },
+          {
+            "id": "ae12bf71a2957b90",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "COMMANDS/NMAP=========COMMANDS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "NMAP=========COMMANDS"
             }
           }
         ]
@@ -188,36 +202,36 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "928e3067c5a96788",
+  "active": "1108c2ac1eff1be1",
   "lastOpenFiles": [
-    "CPTS-PREP/attacking-common-applications/joomla-attacks.md",
-    "CPTS-PREP/attacking-common-applications/joomla-discovery-enumeration.md",
-    "Attack-Flow===/Attack-Flow-NG.md",
+    "COMMANDS/Hydra=====COMMANDS.md",
+    "Attack-Flow===/Creds-list===user-pass.md",
     "CPTS-PREP/attacking-common-applications/wordpress-attacks.md",
-    "CPTS-PREP/attacking-common-applications/wordpress-discovery-enumeration.md",
-    "CPTS-PREP/attacking-common-applications/tomcat-discovery-enumeration.md",
+    "Attack-Flow===/Attack-Flow-NG.md",
     "COMMANDS/NMAP=========COMMANDS.md",
-    "CPTS-PREP/databases/sql-injection-cheatsheet.md",
+    "CPTS-PREP/active-directory-enumeration-attacks/skills-assessment-part-2.md",
+    "CPTS-PREP/attacking-common-applications/wordpress-discovery-enumeration.md",
+    "CPTS-PREP/attacking-common-applications/gitlab-discovery-enumeration.md",
+    "CPTS-PREP/attacking-common-applications/osticket-attacks.md",
+    "CPTS-PREP/attacking-common-applications/prtg-attacks.md",
+    "CPTS-PREP/active-directory-enumeration-attacks/skills-assessment-part-1.md",
+    "CPTS-PREP/active-directory-enumeration-attacks/child-parent-trust-attacks-linux.md",
+    "CPTS-PREP/active-directory-enumeration-attacks/privileged-access.md",
+    "CPTS-PREP/active-directory-enumeration-attacks/kerberoasting-linux.md",
+    "CPTS-PREP/active-directory-enumeration-attacks/initial-enumeration-domain.md",
+    "CPTS-PREP/active-directory-enumeration-attacks/dcsync-attack.md",
+    "CPTS-PREP/active-directory-enumeration-attacks/cross-forest-trust-abuse-linux.md",
+    "CPTS-PREP/active-directory-enumeration-attacks/security-controls-enumeration.md",
     "COMMANDS/EyeWitnesss=======Commands.md",
-    "CPTS-PREP/attacking-common-applications/binary-reverse-engineering.md",
-    "CPTS-PREP/attacking-common-applications/README.md",
-    "HTB/Attack Common Applications/Intro To Attack Common Apps.md",
-    "COMMANDS/EVil-WinRM=========COMMANDS.md",
-    "COMMANDS/SQLMap=============Commands.md",
+    "CPTS-PREP/attacking-common-applications/splunk-attacks.md",
+    "CPTS-PREP/attacking-common-applications/splunk-discovery-enumeration.md",
+    "CPTS-PREP/attacking-common-applications/tomcat-attacks.md",
+    "CPTS-PREP/attacking-common-applications/jenkins-attacks.md",
+    "CPTS-PREP/active-directory-enumeration-attacks/living-off-the-land.md",
+    "CPTS-PREP/active-directory-enumeration-attacks/kerberoasting-windows.md",
+    "CPTS-PREP/active-directory-enumeration-attacks/domain-trusts-primer.md",
     "HTB/Attack Common Applications",
-    "PortSwigger_WebSecurity/SQL/SQL========Vuln-Check.md",
-    "COMMANDS/Msql=========COMMANDS.md",
-    "COMMANDS/MSQL==========COMMANDS.md",
-    "COMMANDS/SQL+======COMMANDS.md",
-    "CPTS-PREP/command-injection/bypassing-character-filters.md",
-    "CPTS-PREP/databases/sql-basics.md",
-    "CPTS-PREP/databases/mysql-enumeration.md",
-    "CPTS-PREP/database-enumeration/oracle-tns-port-1521-sid-enumeration-privilege-escalation.md",
-    "CPTS-PREP/windows-password-attacks/lsass-memory-dumping.md",
-    "mtu.md",
-    "How To Master Modules.md",
     "0-PT-Process.png",
-    "202607310750.md",
     "Pasted image 20260511073214.png",
     "Pasted image 20260425112326.png",
     "Untitled.base",
