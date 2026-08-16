@@ -139,7 +139,7 @@ Finding Structure -> Evidence Quality -> Remediation Guidance
 ## 🔗 Related Topics
 
 - [[vulnerability-assessment]]
-- [[post-exploitation]]
+- [[CPTS-PREP-OFFSec/attacking-enterprise-networks/post-exploitation]]
 - [[remediation-strategies]]
 
 ---

@@ -180,7 +180,7 @@ Network Services -> SSH/RDP/SMB/WinRM -> Brute Force Tools (Hydra, NetExec) -> E
 
 - [[network-services]]
 - [[password-cracking]]
-- [[post-exploitation]]
+- [[CPTS-PREP-OFFSec/attacking-enterprise-networks/post-exploitation]]
 
 ---
 

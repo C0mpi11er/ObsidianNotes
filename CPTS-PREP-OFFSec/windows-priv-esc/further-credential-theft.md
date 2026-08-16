@@ -188,7 +188,7 @@ Credential Theft -> Cmdkey Saved Credentials -> Browser Credentials -> KeePass D
 
 - [[credential-management]]
 - [[automated-exploitation]]
-- [[post-exploitation]]
+- [[CPTS-PREP-OFFSec/attacking-enterprise-networks/post-exploitation]]
 
 ---
 

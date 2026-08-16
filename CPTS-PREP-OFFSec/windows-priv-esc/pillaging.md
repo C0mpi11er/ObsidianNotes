@@ -172,9 +172,9 @@ Pillaging -> Installed Application Enumeration -> mRemoteNG Configuration File A
 
 ## 🔗 Related Topics
 
-- [[Enumeration]]
+- [[HTB/FootPrinting/Enumeration]]
 - [[Exploitation]]
-- [[Post-Exploitation]]
+- [[CPTS-PREP-OFFSec/attacking-enterprise-networks/post-exploitation]]
 
 ---
 

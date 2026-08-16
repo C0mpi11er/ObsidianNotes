@@ -148,7 +148,7 @@ Automated Scanning -> Parameter Fuzzing -> LFI Exploitation -> Server Discovery
 
 - [[web-application-vulnerabilities]]
 - [[network-scanning]]
-- [[post-exploitation]]
+- [[CPTS-PREP-OFFSec/attacking-enterprise-networks/post-exploitation]]
 
 ---
 
