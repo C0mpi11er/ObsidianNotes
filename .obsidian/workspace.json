@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack-Flow===/RED-TEAM-Procedures/Report & Methodology -- Quick Ref.md",
-                "mode": "source",
+                "file": "Attack-Flow===/RED-TEAM-Procedures/Exploitations.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Report & Methodology -- Quick Ref"
+              "title": "Exploitations"
             }
           }
         ],
@@ -191,19 +191,20 @@
   },
   "active": "b5e0b5bd016c6150",
   "lastOpenFiles": [
-    "Attack-Flow===/RED-TEAM-Procedures/Popular Public Exploits Reference.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Report & Methodology -- Quick Ref.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Post-Exploitation.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Enumeration.md",
     "Attack-Flow===/RED-TEAM-Procedures/Web Application Testing.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Report & Methodology -- Quick Ref.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Active-Directory-Attack.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Post-Exploitation & Privilege Escalation.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Exploitations.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Reconnaissance.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Popular Public Exploits Reference.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Golden-Rules-Pentest.md",
     "Attack-Flow===/RED-TEAM-Procedures/Pivoting & Tunneling.md",
     "Attack-Flow===/RED-TEAM-Procedures/Vulnerability-Analysis.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Active-Directory-Attack.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Exploitations.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Enumeration.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Reconnaissance.md",
     "Attack-Flow===/Attack-Flow-NG.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Golden-Rules-Pentest.md",
     "Attack-Flow===/RED-TEAM-Procedures/Pre-Engament.md",
+    "THM hack notes/Tar unziping.md",
     "NoteTaking CallOuts/CallOuts.md",
     "Attack-Flow===/Creds-list===user-pass.md",
     "Attack-Flow===/RED-TEAM-Procedures",
@@ -218,7 +219,6 @@
     "COMMANDS/EyeWitnesss=======Commands.md",
     "CPTS-PREP-OFFSec/attacking-common-applications/joomla-attacks.md",
     "CPTS-PREP-OFFSec/attacking-common-applications/prtg-attacks.md",
-    "CPTS-PREP-OFFSec/attacking-common-applications/drupal-attacks.md",
     "Untitled 4.base",
     "Untitled 3.base",
     "Untitled 2.base",
