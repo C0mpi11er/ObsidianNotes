@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Attack-Flow===/RED-TEAM-Procedures/Exploitations.md",
+                "file": "CPTS-PREP-OFFSec/attacking-common-applications/coldfusion-discovery-enumeration.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Exploitations"
+              "title": "coldfusion-discovery-enumeration"
             }
           }
         ],
@@ -65,6 +65,16 @@
             }
           },
           {
+            "id": "b38db3e963442622",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
             "id": "c812a2ec50ad8e8e",
             "type": "leaf",
             "state": {
@@ -79,16 +89,6 @@
               },
               "icon": "lucide-search",
               "title": "Search"
-            }
-          },
-          {
-            "id": "b38db3e963442622",
-            "type": "leaf",
-            "state": {
-              "type": "bookmarks",
-              "state": {},
-              "icon": "lucide-bookmark",
-              "title": "Bookmarks"
             }
           }
         ]
@@ -192,17 +192,23 @@
   "active": "b5e0b5bd016c6150",
   "lastOpenFiles": [
     "Attack-Flow===/RED-TEAM-Procedures/Enumeration.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/Exploiting Vuln in Thick Client Apps.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/Attacking Thick Clients Application.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Active-Directory-Attack.md",
+    "CPTS-PREP-OFFSec/active-directory-attacks/username-enumeration-and-osint.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/binary-reverse-engineering.md",
+    "HTB/Attack-Common-Services/Attack RDP.md",
+    "HTB/Password Attacks/Cracking Network Serv.md",
+    "Attack-Flow===/Attack-Flow-NG.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Popular Public Exploits Reference.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Exploitations.md",
     "Attack-Flow===/RED-TEAM-Procedures/Web Application Testing.md",
     "Attack-Flow===/RED-TEAM-Procedures/Report & Methodology -- Quick Ref.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Active-Directory-Attack.md",
     "Attack-Flow===/RED-TEAM-Procedures/Post-Exploitation & Privilege Escalation.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Exploitations.md",
     "Attack-Flow===/RED-TEAM-Procedures/Reconnaissance.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Popular Public Exploits Reference.md",
     "Attack-Flow===/RED-TEAM-Procedures/Golden-Rules-Pentest.md",
     "Attack-Flow===/RED-TEAM-Procedures/Pivoting & Tunneling.md",
     "Attack-Flow===/RED-TEAM-Procedures/Vulnerability-Analysis.md",
-    "Attack-Flow===/Attack-Flow-NG.md",
     "Attack-Flow===/RED-TEAM-Procedures/Pre-Engament.md",
     "THM hack notes/Tar unziping.md",
     "NoteTaking CallOuts/CallOuts.md",
@@ -212,13 +218,7 @@
     "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/credentialed-enumeration-linux.md",
     "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/privileged-access.md",
     "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/kerberoasting-linux.md",
-    "CPTS-PREP-OFFSec/attacking-common-applications/joomla-discovery-enumeration.md",
-    "HTB/Attack Common Applications/Intro To Attack Common Apps.md",
     "HTB/Attack Common Applications",
-    "COMMANDS/SQLMap=============Commands.md",
-    "COMMANDS/EyeWitnesss=======Commands.md",
-    "CPTS-PREP-OFFSec/attacking-common-applications/joomla-attacks.md",
-    "CPTS-PREP-OFFSec/attacking-common-applications/prtg-attacks.md",
     "Untitled 4.base",
     "Untitled 3.base",
     "Untitled 2.base",
