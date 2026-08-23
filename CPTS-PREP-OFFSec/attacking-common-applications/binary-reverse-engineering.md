@@ -48,7 +48,8 @@ difficulty: high
 > 
 > # Disassemble main function
 > disas main
-> 
+> # make sure to run program first to get thw wholes adress to give accurate break point 
+> run
 > # Set breakpoint at SQLDriverConnect call
 > b *0x5555555551b0
 > 

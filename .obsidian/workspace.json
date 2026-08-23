@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NoteTaking CallOuts/CallOuts.md",
-                "mode": "source",
+                "file": "CPTS-PREP-OFFSec/attacking-common-applications/other-notable-applications.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CallOuts"
+              "title": "other-notable-applications"
             }
           },
           {
@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CPTS-PREP-OFFSec/attacking-common-applications/coldfusion-discovery-enumeration.md",
+                "file": "Attack-Flow===/RED-TEAM-Procedures/Enumeration.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "coldfusion-discovery-enumeration"
+              "title": "Enumeration"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -80,7 +79,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "path:\"Attack-Flow===/RED-TEAM-Procedures/\" ffuf",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -189,35 +188,35 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "b5e0b5bd016c6150",
+  "active": "e95a617f3bb5a2e5",
   "lastOpenFiles": [
     "Attack-Flow===/RED-TEAM-Procedures/Enumeration.md",
-    "CPTS-PREP-OFFSec/attacking-common-applications/Exploiting Vuln in Thick Client Apps.md",
-    "CPTS-PREP-OFFSec/attacking-common-applications/Attacking Thick Clients Application.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Active-Directory-Attack.md",
-    "CPTS-PREP-OFFSec/active-directory-attacks/username-enumeration-and-osint.md",
-    "CPTS-PREP-OFFSec/attacking-common-applications/binary-reverse-engineering.md",
-    "HTB/Attack-Common-Services/Attack RDP.md",
-    "HTB/Password Attacks/Cracking Network Serv.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/other-notable-applications.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/Attacking Applications Connecting to Services.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/gitlab-discovery-enumeration.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/Tomcat CGI.md",
+    "HTB/Shells and Payloads/Spawn-interactive-shell.md",
+    "HTB/Shells and Payloads/Shells Payloads Lecture Summary.md",
+    "HTB/Shells and Payloads/Linux-Exploit-Enum.md",
+    "HTB/Shells and Payloads/Bind-Shell||Reverse-Shell.md",
+    "HTB/Shells and Payloads/Automating Payloads and Metasploit.md",
+    "HTB/Shells and Payloads/Anatomy of Shell.md",
+    "HTB/Shells and Payloads/Windows Exploitation & Enumeration — Summary.md",
     "Attack-Flow===/Attack-Flow-NG.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Popular Public Exploits Reference.md",
     "Attack-Flow===/RED-TEAM-Procedures/Exploitations.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Web Application Testing.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Report & Methodology -- Quick Ref.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Post-Exploitation & Privilege Escalation.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Reconnaissance.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Golden-Rules-Pentest.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Pivoting & Tunneling.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Vulnerability-Analysis.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Pre-Engament.md",
-    "THM hack notes/Tar unziping.md",
+    "COMMANDS/FUFF===========Commands.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/cgi-shellshock-attacks.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/tomcat-attacks.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/tomcat-discovery-enumeration.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/jenkins-discovery-enumeration.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/jenkins-attacks.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/Application Hardening.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/Other Notable Applications.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/osticket-attacks.md",
+    "COMMANDS/NMAP=========COMMANDS.md",
     "NoteTaking CallOuts/CallOuts.md",
-    "Attack-Flow===/Creds-list===user-pass.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/iis-tilde-enumeration.md",
     "Attack-Flow===/RED-TEAM-Procedures",
-    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/child-parent-trust-attacks.md",
-    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/credentialed-enumeration-linux.md",
-    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/privileged-access.md",
-    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/kerberoasting-linux.md",
     "HTB/Attack Common Applications",
     "Untitled 4.base",
     "Untitled 3.base",
