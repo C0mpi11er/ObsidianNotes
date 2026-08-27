@@ -148,3 +148,6 @@ Firewall Evasion Techniques:
 - [ ] HTB Room: Hard
 - [ ] CTF Challenge: Firewall Evasion
 - [ ] Reproduce exploit manually without tools
+
+
+[[IDS-IPS-Evasion]]
