@@ -686,7 +686,7 @@ difficulty: intermediate
 > xfreerdp /v:<IP> /u:<user> /p:<pass> /cert-ignore
 > rdesktop -u <user> -p <pass> <IP>
 > #icarus valid xfree command 
-> xfreerdp /u:cybervaca /p:'&aue%C)}6g-d{w' /v:10.129.228.115 /cert:ignore +clipboard /drive:share,/tmp /w:1920 /h:1080 /smart-sizing /floatbar
+> xfreerdp3 /u:cybervaca /p:'&aue%C)}6g-d{w' /v:10.129.228.115 /cert:ignore +clipboard /drive:share,/tmp /w:1920 /h:1080 /smart-sizing /floatbar
 > 
 > # Brute force
 > crowbar -b rdp -s <IP>/32 -u <user> -C /usr/share/wordlists/rockyou.txt
