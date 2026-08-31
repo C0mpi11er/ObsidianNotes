@@ -66,7 +66,7 @@ getent group staff
 - [ ] LXD group membership detected
 - [ ] Docker group membership detected
 - [ ] Disk group membership detected
-- [ ] ADM group membership detected
+- [x] ADM group membership detected
 
 ---
 

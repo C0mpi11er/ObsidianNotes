@@ -1,4 +1,4 @@
-```markdown
+``
 # Logrotate Privilege Escalation
 
 **Tags:** #privilege-escalation #linux #logrotate #race-condition #hack-the-box
