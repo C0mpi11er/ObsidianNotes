@@ -13,26 +13,40 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CAPE/POWER-VIEW/Enumerating AD Groups.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Enumerating AD Groups"
-            }
-          },
-          {
-            "id": "77ab9130a0a506db",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Attack-Flow===/RED-TEAM-Procedures/Active-Directory-Attack.md",
+                "file": "Active-Directory-Pro/Active-Directory-Enum%Attacks.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Active-Directory-Attack"
+              "title": "Active-Directory-Enum%Attacks"
+            }
+          },
+          {
+            "id": "590ad51c44a35437",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Attack-Flow===/Attack-Flow-NG.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Attack-Flow-NG"
+            }
+          },
+          {
+            "id": "03880231b72871c5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PowerShell/PowerShell---CheatSheet.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "PowerShell---CheatSheet"
             }
           }
         ]
@@ -54,7 +68,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byModifiedTime",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -166,6 +180,18 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "15c5703257a565cc",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "Active-Directory-Pro/Active-Directory-Enum%Attacks.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Footnotes"
+            }
           }
         ],
         "currentTab": 3
@@ -188,53 +214,53 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "7bc104c2482fb809",
+  "active": "ef74286d02297a67",
   "lastOpenFiles": [
-    "COMMANDS/Bloody-AD=========COMMANDS.md",
-    "Attack-Flow===/Attack-Flow-NG.md",
-    "CAPE/POWER-VIEW/Enumerating AD Groups.md",
-    "CAPE/POWER-VIEW/Power and sharp view.md",
-    "CAPE/POWER-VIEW/Enumerating AD-Users.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Active-Directory-Attack.md",
-    "COMMANDS/Powerview======Commands.md",
-    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/initial-enumeration-domain.md",
-    "CPTS-PREP-OFFSec/active-directory-attacks/username-enumeration-and-osint.md",
-    "CPTS-PREP-OFFSec/template.md",
-    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/dcsync-attack.md",
-    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/acl-abuse-tactics.md",
-    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/acl-enumeration.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Enumeration.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Pre-Engament.md",
+    "HTB/CAPE/CrackMap",
+    "Popular Public Exploits-Pro/Popular-Exploits.md",
     "Attack-Flow===/RED-TEAM-Procedures/Popular Public Exploits Reference.md",
+    "Popular Public Exploits-Pro",
+    "Pivot%Tuneling-Pro/Pivot%%Tunnel.md",
     "Attack-Flow===/RED-TEAM-Procedures/Pivoting & Tunneling.md",
+    "Pivot%Tuneling-Pro",
+    "Methodology-Rules-Pro/Methodolgy.md",
     "Attack-Flow===/RED-TEAM-Procedures/Golden-Rules-Pentest.md",
+    "Methodology-Rules-Pro",
+    "Vulnerability-Analysis-Pro/Vulnerability-Analysis.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Vulnerability-Analysis.md",
+    "Vulnerability-Analysis-Pro",
+    "Report-Writing-Pro/Report-Modus-Operandi.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Report & Methodology -- Quick Ref.md",
+    "Report-Writing-Pro",
+    "Windows-PrivEsc-Pro/Windows-PrivEsc.md",
+    "Pre-Engagement-Pro/Pre-Engagement.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Pre-Engament.md",
+    "Pre-Engagement-Pro",
+    "Attack-Flow===/RED-TEAM-Procedures/Reconnaissance.md",
+    "Recon-Pro/Reconaisance.md",
+    "Recon-Pro",
+    "Attack-Flow===/RED-TEAM-Procedures/Web Application Testing.md",
     "Attack-Flow===/RED-TEAM-Procedures/Exploitations.md",
-    "CAPE/POWER-VIEW/AD Enumeration Toolkit.md",
-    "COMMANDS/EVil-WinRM=========COMMANDS.md",
-    "HTB/FootPrinting/Win-Remote-Management.md",
-    "HTB/FootPrinting/SMTP.md",
-    "HTB/FootPrinting/SMB.md",
-    "HTB/FootPrinting/ORacle-TNS.md",
-    "HTB/FootPrinting/NFS.md",
-    "CAPE/POWER-VIEW",
-    "CAPE",
-    "Attack-Flow===/RED-TEAM-Procedures",
-    "HTB/Attack Common Applications",
-    "Untitled 4.base",
-    "Untitled 3.base",
-    "Untitled 2.base",
-    "Untitled 1.base",
+    "Shells-Pro/Shells-Of-Things.md",
+    "Web Application Testing-Pro/Web-Test.md",
+    "Web Application Testing-Pro",
+    "Web-initial-Access-Pro/Web-Access-Initials.md",
+    "Web-initial-Access-Pro",
+    "Shells-Pro",
+    "Active-Directory-Pro/Active-Directory-Enum%Attacks.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Active-Directory-Attack.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Post-Exploitation & Privilege Escalation.md",
+    "File-Transfer-Pro/File-Transfer.md",
+    "Linux-PrivEsc-Pro/LinuxPrivEsc.md",
+    "PivotingandTunnelingVisualized.gif",
     "Pasted image 20260511073214.png",
     "Pasted image 20260425112326.png",
     "0-PT-Process.png",
-    "Untitled.base",
-    "CPTS-PREP/web-application-attacks/web-attacks",
-    "PivotingandTunnelingVisualized.gif",
-    "images/waffw00f.png",
-    "images/sql.png",
-    "images/githubpoc.png",
-    "images/favico.png",
-    "images/dnsrecord.png",
-    "images/dnsmap.png"
+    "Linux Utils/images/waffw00f.png",
+    "Linux Utils/images/sql.png",
+    "Linux Utils/images/githubpoc.png",
+    "Linux Utils/images/favico.png",
+    "Linux Utils/images/dnsrecord.png",
+    "Linux Utils/images/dnsmap.png"
   ]
 }
