@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Active-Directory-Pro/Active-Directory-Enum%Attacks.md",
+                "file": "HTB/CAPE/CrackMap/Passwd%Spray.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Active-Directory-Enum%Attacks"
+              "title": "Passwd%Spray"
             }
           },
           {
@@ -214,8 +214,13 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "ef74286d02297a67",
+  "active": "7bc104c2482fb809",
   "lastOpenFiles": [
+    "HTB/CAPE/CrackMap/NULL%Anymous-Sessions.md",
+    "HTB/CAPE/CrackMap/Passwd%Spray.md",
+    "HTB/CAPE/CrackMap/CME%NXC-Recon.md",
+    "Active-Directory-Pro/Active-Directory-Enum%Attacks.md",
+    "CPTS-PREP-OFFSec/template.md",
     "HTB/CAPE/CrackMap",
     "Popular Public Exploits-Pro/Popular-Exploits.md",
     "Attack-Flow===/RED-TEAM-Procedures/Popular Public Exploits Reference.md",
@@ -246,12 +251,7 @@
     "Web Application Testing-Pro",
     "Web-initial-Access-Pro/Web-Access-Initials.md",
     "Web-initial-Access-Pro",
-    "Shells-Pro",
-    "Active-Directory-Pro/Active-Directory-Enum%Attacks.md",
     "Attack-Flow===/RED-TEAM-Procedures/Active-Directory-Attack.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Post-Exploitation & Privilege Escalation.md",
-    "File-Transfer-Pro/File-Transfer.md",
-    "Linux-PrivEsc-Pro/LinuxPrivEsc.md",
     "PivotingandTunnelingVisualized.gif",
     "Pasted image 20260511073214.png",
     "Pasted image 20260425112326.png",
