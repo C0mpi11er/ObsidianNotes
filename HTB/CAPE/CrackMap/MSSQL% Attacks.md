@@ -1,42 +1,8 @@
-Here is the simplified, in-depth breakdown of the **MSSQL Enumeration and Attacks** lecture, followed by the structured cheat sheet.
 
----
-
-### 📖 Part 1: Simplified Lecture Explanation
-
-#### 1. The Big Picture: Why MSSQL is a Goldmine
-Finding an open Microsoft SQL Server (MSSQL) port (TCP 1433) during an engagement is a massive win for two reasons:
-1. **Data Extraction:** Databases hold the exact sensitive information we are hired to protect (PII, application credentials, business logic).
-2. **Remote Code Execution (RCE):** If you have the right privileges, MSSQL has a built-in feature called `xp_cmdshell` that allows you to execute native Windows operating system commands directly through the SQL connection.
-
-#### 2. The Magic Word: `(Pwn3d!)`
-When you authenticate to MSSQL using CME, pay close attention to the output. If you see **`(Pwn3d!)`** next to the credentials, it means the user is a **Database Administrator (DBA / sysadmin)**. 
-*⚠️ Crucial Distinction:* Being a SQL `sysadmin` does **not** automatically mean you are a Windows Local Administrator. It just means you have total control over the *database engine*. However, a SQL sysadmin has the power to enable `xp_cmdshell`, which lets you run commands as the Windows service account running the database.
-
-#### 3. The Two Main Operations: Queries (`-q`) vs. Commands (`-x`)
-* **Execute SQL Queries (`-q`)**: Use standard SQL syntax to explore the database. You can list databases (`SELECT name FROM master.dbo.sysdatabases`), list tables (`INFORMATION_SCHEMA.TABLES`), and dump sensitive data (like application usernames and plaintext passwords).
-* **Execute Windows Commands (`-x`)**: Once you have DBA privileges, use this to run OS commands like `whoami`, `ipconfig`, or `dir`. CME handles the complex SQL syntax required to enable and trigger `xp_cmdshell` behind the scenes.
-
-#### 4. File Transfers Without SMB
-Usually, to upload or download a file from a Windows machine, you need SMB or WinRM. But if you are a DBA in MSSQL, CME can transfer files directly through port 1433 using SQL features like `OPENROWSET` and `Ole Automation Procedures`.
-* **Upload:** `--put-file /local/path C:/remote/path`
-* **Download:** `--get-file C:/remote/path /local/path`
-
-#### 5. MSSQL Privilege Escalation (`mssql_priv`)
-What if your user is **not** a DBA? You might still be able to escalate privileges within the database itself. MSSQL has a feature called `EXECUTE AS LOGIN`, which allows one user to temporarily impersonate another. If User A has permission to impersonate User B, and User B is a `sysadmin`, you can chain these together.
-The `mssql_priv` module automates this in three steps:
-1. **`ACTION=enum_priv`**: Finds who you can impersonate or if you have `db_owner` rights.
-2. **`ACTION=privesc`**: Automatically executes the impersonation chain and grants your current user the `sysadmin` role.
-3. **Exploit**: Run your `-x whoami` or `--put-file` commands.
-4. **`ACTION=rollback`**: **(CRITICAL)** Removes the `sysadmin` role from your user to clean up your tracks and return the database to its original state.
-
-*Note: When testing modules like `mssql_priv`, test one user at a time. Multi-user spraying doesn't work well with complex state-changing modules.*
-
----
 
 ### 📋 Part 2: The Cheat Sheet
 
-```markdown
+
 ---
 tags:
   - cpts
