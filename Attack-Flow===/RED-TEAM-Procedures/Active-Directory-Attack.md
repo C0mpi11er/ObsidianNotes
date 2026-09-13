@@ -61,14 +61,16 @@ difficulty: advanced
 > # SharpHound – collect all AD data
 > .\SharpHound.exe -c All --outputdirectory C:\Temp\
 > .\SharpHound.exe -c All,GPOLocalGroup --outputdirectory C:\Temp\   # Include GPO data
-> .\SharpHound.exe -c All --stealth --outputdirectory C:\Temp\      # Quieter collection
+> .\SharpHound.exe -c All --stealth --outputdirectory C:\Temp\
+> # Quieter collection
 > Invoke-BloodHound -CollectionMethod All -OutputDirectory C:\Temp\
 > ```
 > ```bash
 > # On Linux (if you have creds)
 > bloodhound-python -u <user> -p <pass> -d <domain> -ns <DC-IP> -c all
 > bloodhound-python -u <user> -p <pass> -d <domain> -ns <DC-IP> -c all --zip
-> 
+> #when run from non domain user
+> .\SharpHound.exe -c All,GPOLocalGroup --outputdirectory C:\Users\ --ldapusername james --ldappassword 04apple --domain inlanefreight.local
 > # netexec BloodHound collection
 > netexec ldap <DC-IP> -u <user> -p <pass> --bloodhound -ns <DC-IP> -c all
 > 

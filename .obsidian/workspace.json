@@ -8,49 +8,49 @@
         "type": "tabs",
         "children": [
           {
-            "id": "6f8e6adef55805c4",
+            "id": "4bdb5213bcc148b5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HTB/CAPE/CrackMap/Popular%Mods.md",
+                "file": "Linux Utils/Scripting/PowerShell/PowerShell---CheatSheet.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Popular%Mods"
+              "title": "PowerShell---CheatSheet"
             }
           },
           {
-            "id": "71eed582cbca14a6",
+            "id": "a4748e6484778b01",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HTB/CAPE/CrackMap/MSSQL% Attacks.md",
-                "mode": "preview",
+                "file": "Linux-PrivEsc-Pro/Linpeas-checklist.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MSSQL% Attacks"
+              "title": "Linpeas-checklist"
             }
           },
           {
-            "id": "38f0fa396f6bb966",
+            "id": "d75a527ae2f51b22",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NetExec%Pro/Nxc%%%.md",
+                "file": "Windows-PrivEsc-Pro/Windows-PrivEsc.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Nxc%%%"
+              "title": "Windows-PrivEsc"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -94,7 +94,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "path:\"Windows-PrivEsc-Pro/\"query user",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -215,35 +215,35 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "38f0fa396f6bb966",
+  "active": "a4748e6484778b01",
   "lastOpenFiles": [
-    "CME%NXC-Pro/CME%NXC.md",
-    "NetExec%Pro/Nxc%%%.md",
-    "SMB Enumeration.md",
-    "CPTS-PREP-OFFSec/template.md",
+    "Linux-PrivEsc-Pro/LinuxPrivEsc.md",
+    "Linux-PrivEsc-Pro/Linpeas-checklist.md",
+    "Windows-PrivEsc-Pro/WinPEas-checklist.md",
+    "CPTS-PREP-OFFSec/windows-priv-esc/other-files.md",
+    "Linux Utils/Scripting/PowerShell/PowerShell---CheatSheet.md",
+    "Windows-PrivEsc-Pro/Windows-PrivEsc.md",
+    "CPTS-PREP-OFFSec/windows-priv-esc/kernel-exploits.md",
+    "CPTS-PREP-OFFSec/windows-priv-esc/dnsadmins-privilege-escalation.md",
+    "CPTS-PREP-OFFSec/windows-priv-esc/situational-awareness.md",
+    "CPTS-PREP-OFFSec/windows-priv-esc/initial-enumeration.md",
+    "CPTS-PREP-OFFSec/windows-priv-esc/interacting-with-users.md",
+    "CPTS-PREP-OFFSec/windows-priv-esc/communication-with-processes.md",
     "Attack-Flow===/RED-TEAM-Procedures/Enumeration.md",
-    "Attack-Flow===/RED-TEAM-Procedures/Report & Methodology -- Quick Ref.md",
-    "Active-Directory-Pro/Active-Directory-Enum%Attacks.md",
-    "HTB/CAPE/CrackMap/NXC%Stealing-Hashes.md",
-    "HTB/CAPE/CrackMap/Credential%Extraction.md",
-    "HTB/CAPE/CrackMap/MSSQL% Attacks.md",
-    "Attack-Flow===/Attack-Flow-NG.md",
-    "HTB/CAPE/CrackMap/Moodules%.md",
+    "CPTS-PREP-OFFSec/windows-priv-esc/README.md",
+    "CPTS-PREP-OFFSec/windows-priv-esc/WinPeas Tools.md",
+    "CPTS-PREP-OFFSec/template.md",
+    "CPTS-PREP-OFFSec/windows-priv-esc/further-credential-theft.md",
+    "Eumeration-Pro/Enumeration.md",
     "HTB/CAPE/CrackMap/Popular%Mods.md",
-    "HTB/CAPE/CrackMap/BH%NXC.md",
-    "HTB/CAPE/CrackMap/NXC%Kerberos.md",
-    "HTB/CAPE/CrackMap/LDAp%RDP Enum.md",
-    "HTB/CAPE/CrackMap/Passwd%Spray.md",
-    "NetExec%Pro",
-    "HTB/CAPE/CrackMap/NULL%Anymous-Sessions.md",
-    "HTB/CAPE/CrackMap/CME%NXC-Recon.md",
-    "HTB/CAPE/CrackMap/NXC-Mapping%Enum-with-SMB.md",
+    "CME%NXC-Pro/CME%NXC.md",
+    "HTB/CAPE/CrackMap/MSSQL% Attacks.md",
     "Attack-Flow===/RED-TEAM-Procedures/Active-Directory-Attack.md",
-    "HTB/CAPE/CrackMap/AsrepRoast%.md",
-    "HTB/CAPE/CrackMap/Vuln%Scan-Module.md",
-    "HTB/CAPE/CrackMap/Kerberoasting%.md",
-    "HTB/CAPE/CrackMap/NXC- SMB Share Spidering & File Transfers.md",
-    "HTB/CAPE/CrackMap/NXC-Pivoting-Tunnelling.md",
+    "NetExec%Pro/Nxc%%%.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Reconnaissance.md",
+    "Attack-Flow===/RED-TEAM-Procedures/Post-Exploitation & Privilege Escalation.md",
+    "Active-Directory-Pro/Active-Directory-Enum%Attacks.md",
+    "NetExec%Pro",
     "Brute-force-pro",
     "CME%NXC-Pro",
     "HTB/CAPE/CrackMap",
