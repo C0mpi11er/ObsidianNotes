@@ -141,7 +141,7 @@ File Upload Attacks -> Unrestricted File Uploads -> Client-Side Validation Bypas
 
 ## 🔗 Related Topics
 
-- [[web-shells]]
+- [[CPTS-PREP-OFFSec/shells-payloads/web-shells]]
 - [[client-side-validation]]
 - [[server-side-validation]]
 

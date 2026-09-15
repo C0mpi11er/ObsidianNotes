@@ -150,4 +150,4 @@ Firewall Evasion Techniques:
 - [ ] Reproduce exploit manually without tools
 
 
-[[IDS-IPS-Evasion]]
+[[CPTS-PREP-OFFSec/shells-payloads/IDS-IPS-Evasion]]
