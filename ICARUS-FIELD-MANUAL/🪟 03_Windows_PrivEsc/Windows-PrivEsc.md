@@ -91,7 +91,7 @@ Windows Privilege Escalation
 > Get-Content (Get-PSReadLineOption).HistorySavePath
 > 
 > # Search files for passwords
-> findstr /si password *.txt *.ini *.config *.xml *.bat *.ps1
+> findstr /sim /c: "password" *.txt *.ini *.config *.xml *.bat *.ps1
 > dir /s *pass* *cred* *vnc* *.config 2>nul
 > ```
 

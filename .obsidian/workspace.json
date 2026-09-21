@@ -4,81 +4,66 @@
     "type": "split",
     "children": [
       {
-        "id": "92428ccc2624e4ef",
+        "id": "e99790e4d3299de3",
         "type": "tabs",
         "children": [
           {
-            "id": "f3c3f77ace4ab360",
+            "id": "3388e526a9877f00",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ICARUS-FIELD-MANUAL/🪟 03_Windows_PrivEsc/Windows-PrivEsc.md",
+                "file": "CPTS-PREP-OFFSec/windows-priv-esc/interacting-with-users.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Windows-PrivEsc"
+              "title": "interacting-with-users"
             }
           },
           {
-            "id": "8490c3fa8fdf7c26",
+            "id": "dc5cea87f24f1057",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ICARUS-FIELD-MANUAL/📂 05_Active_Directory/Active-Directory-Enum%Attacks.md",
+                "file": "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/llmnr-nbt-ns-poisoning-windows.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Active-Directory-Enum%Attacks"
+              "title": "llmnr-nbt-ns-poisoning-windows"
             }
           },
           {
-            "id": "94af237d227e020e",
+            "id": "57d28369f68234fa",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ICARUS-FIELD-MANUAL/💥10_Shells/Shells-Of-Things.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Shells-Of-Things"
-            }
-          },
-          {
-            "id": "e8a2f5370eb4fd02",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ICARUS-FIELD-MANUAL/🪟 03_Windows_PrivEsc/WinPEas-checklist.md",
+                "file": "CPTS-PREP-OFFSec/attacking-common-applications/splunk-attacks.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WinPEas-checklist"
+              "title": "splunk-attacks"
             }
           },
           {
-            "id": "4f40c2b841e76f86",
+            "id": "1c0c468f1a67883b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CPTS-PREP-OFFSec/windows-priv-esc/WinPeas-DLL-Inject.md",
+                "file": "Attack-Flow===/Attack-Flow-NG.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WinPeas-DLL-Inject"
+              "title": "Attack-Flow-NG"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -122,7 +107,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "path:\"CPTS-PREP-OFFSec/\"invei ",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -243,28 +228,36 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "4f40c2b841e76f86",
+  "active": "3388e526a9877f00",
   "lastOpenFiles": [
-    "CPTS-PREP-OFFSec/windows-priv-esc/WinPeas Tools.md",
-    "CPTS-PREP-OFFSec/windows-priv-esc/WinPeas-DLL-Inject.md",
-    "ICARUS-FIELD-MANUAL/🪟 03_Windows_PrivEsc/Windows-PrivEsc.md",
-    "ICARUS-FIELD-MANUAL/🪟 03_Windows_PrivEsc/WinPEas-checklist.md",
-    "CPTS-PREP-OFFSec/windows-priv-esc/vulnerable-services.md",
-    "ICARUS-FIELD-MANUAL/💥10_Shells/Shells-Of-Things.md",
-    "CPTS-PREP-OFFSec/windows-priv-esc/uac-bypass.md",
-    "CPTS-PREP-OFFSec/windows-priv-esc/weak-permissions.md",
-    "CPTS-PREP-OFFSec/windows-priv-esc/kernel-exploits.md",
-    "ICARUS-FIELD-MANUAL/📂 05_Active_Directory/Active-Directory-Enum%Attacks.md",
-    "Attack-Flow===/Attack-Flow-NG.md",
+    "CPTS-PREP-OFFSec/windows-privilege-escalation/credential-hunting.md",
+    "CPTS-PREP-OFFSec/linux-priv-esc/sudo-cve-exploits.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/llmnr-nbt-ns-poisoning-windows.md",
     "ICARUS-FIELD-MANUAL/🔍 01_Recon_and_Enum/Enumeration.md",
-    "ICARUS-FIELD-MANUAL/🗂️11_File-Transfer/File-Transfer.md",
-    "ICARUS-FIELD-MANUAL/💣12_Popular Public Exploits-Pro/Popular-Exploits.md",
-    "CPTS-PREP-OFFSec/services/ftp-enumeration.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/splunk-attacks.md",
+    "CPTS-PREP-OFFSec/web-enumeration/shells-payloads/nix-shells.md",
+    "CPTS-PREP-OFFSec/active-directory-enumeration-attacks/kerberoasting-linux.md",
+    "CPTS-PREP-OFFSec/windows-priv-esc/interacting-with-users.md",
+    "CPTS-PREP-OFFSec/windows-priv-esc/citrix-breakout.md",
+    "Attack-Flow===/Attack-Flow-NG.md",
+    "ICARUS-FIELD-MANUAL/🪟 03_Windows_PrivEsc/WinPEas-checklist.md",
+    "ICARUS-FIELD-MANUAL/🪟 03_Windows_PrivEsc/Windows-PrivEsc.md",
+    "ICARUS-FIELD-MANUAL/🌉 07_Pivoting_and_Network/Pivot%%Tunnel.md",
+    "CPTS-PREP-OFFSec/windows-priv-esc/further-credential-theft.md",
+    "ICARUS-FIELD-MANUAL/🐧 04_Linux_PrivEsc/Linpeas-checklist.md",
+    "ICARUS-FIELD-MANUAL/🐧 04_Linux_PrivEsc/LinuxPrivEsc.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/wordpress-discovery-enumeration.md",
+    "CPTS-PREP-OFFSec/linux-priv-esc/sudo-rights-abuse.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/wordpress-attacks.md",
+    "CPTS-PREP-OFFSec/linux-priv-esc/services-internals-enumeration.md",
+    "CPTS-PREP-OFFSec/linux-priv-esc/environment-enumeration.md",
+    "CPTS-PREP-OFFSec/linux-priv-esc/polkit-pwnkit.md",
+    "CPTS-PREP-OFFSec/linux-priv-esc/Log-rotate lab.md",
+    "CPTS-PREP-OFFSec/linux-priv-esc/logrotate-exploitation.md",
+    "CPTS-PREP-OFFSec/attacking-enterprise-networks/post-exploitation-persistence.md",
+    "CPTS-PREP-OFFSec/attacking-common-applications/joomla-attacks.md",
     "ICARUS-FIELD-MANUAL/💥10_Shells",
-    "ICARUS-FIELD-MANUAL/🔑 06_Credentials_and_Cracking/bruteforce.md",
     "ICARUS-FIELD-MANUAL/🔀09_CME",
-    "ICARUS-FIELD-MANUAL/🔍 01_Recon_and_Enum/Reconaisance.md",
-    "CPTS-FIELD-MANUAL/📄🔄Shells_and_Transfers(Just Got a Shell)/📁File-Transfers/miscellaneous-file-transfers.md",
     "ICARUS-FIELD-MANUAL/📝 08_Documentation",
     "ICARUS-FIELD-MANUAL/🌉 07_Pivoting_and_Network",
     "ICARUS-FIELD-MANUAL/🔑 06_Credentials_and_Cracking",
@@ -273,14 +266,6 @@
     "ICARUS-FIELD-MANUAL/🕸️ 02_Web_Exploitation",
     "ICARUS-FIELD-MANUAL/🔍 01_Recon_and_Enum",
     "CPTS-FIELD-MANUAL/🌐Web_Exploitation(Break App Folder) 1/📁web-attacks",
-    "CPTS-PREP-OFFSec/file-transfers/living-off-the-land-file-transfers.md",
-    "CPTS-FIELD-MANUAL/📄🔄Shells_and_Transfers(Just Got a Shell)/📁File-Transfers/windows-file-transfers.md",
-    "CPTS-FIELD-MANUAL/📄🔄Shells_and_Transfers(Just Got a Shell)/📁File-Transfers/protected-file-transfers.md",
-    "CPTS-FIELD-MANUAL/📄🔄Shells_and_Transfers(Just Got a Shell)/📁File-Transfers/living-off-the-land-file-transfers.md",
-    "CPTS-FIELD-MANUAL/📄🔄Shells_and_Transfers(Just Got a Shell)/📁File-Transfers/linux-file-transfers.md",
-    "CPTS-FIELD-MANUAL/📄🔄Shells_and_Transfers(Just Got a Shell)/📁File-Transfers/file-transfer-detection.md",
-    "CPTS-FIELD-MANUAL/📄🔄Shells_and_Transfers(Just Got a Shell)/📁File-Transfers/code-file-transfers.md",
-    "CPTS-PREP-OFFSec/file-transfers/linux-file-transfers.md",
     "PivotingandTunnelingVisualized.gif",
     "Pasted image 20260511073214.png",
     "Pasted image 20260425112326.png",

@@ -211,4 +211,4 @@ meterpreter > exit
 
 Mastering Meterpreter's advanced techniques is crucial for effective penetration testing and post-exploitation activities. By understanding how to navigate the target system, manage processes, establish persistence, escalate privileges, exfiltrate data, and clean up after yourself, you can significantly enhance your operational security and overall effectiveness.
 
-For more detailed information on specific commands and features, refer to the official Metasploit documentation or the [Meterpreter Post-Exploitation Guide](CPTS-PREP-OFFSec/shells-payloads/meterpreter.md).
+For more detailed information on specific commands and features, refer to the official Metasploit documentation or the [Meterpreter Post-Exploitation Guide](meterpreter.md).
