@@ -8,7 +8,7 @@ Your document structure and content outline are well-organized, providing a thor
 
 ### Documentation & Reporting
 - **Notetaking & Organization**
-  - [Comprehensive Notetaking Structure](./documentation-reporting/notetaking-organization.md)
+  - [Comprehensive Notetaking Structure](notetaking-organization.md)
   - Tmux Logging Setup, Evidence Collection, Artifact Tracking
 - **Types of Reports**
   - Assessment Methodologies, Report Categories, Specialized Testing Types, Professional Deliverable Standards
