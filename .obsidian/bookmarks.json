@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1790268067887,
+      "path": "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/02_Windows.md",
+      "subpath": "#Attack Vector 2 — SMB (Fast, LAN Only)",
+      "title": "File-Tranfer-Windows"
+    },
+    {
+      "type": "file",
+      "ctime": 1790268301774,
+      "path": "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/01_Linux.md",
+      "subpath": "#DOWNLOAD (Tool Staging)",
+      "title": "File-Transfer-Linux"
+    }
+  ]
+}

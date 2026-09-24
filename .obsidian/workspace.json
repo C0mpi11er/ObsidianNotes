@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/12_Hardening_linux.md",
+                "file": "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/08_LOLBins-FT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "12_Hardening_linux"
+              "title": "08_LOLBins-FT"
             }
           }
         ],
@@ -83,7 +83,10 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
@@ -217,6 +220,15 @@
   },
   "active": "ec275f02079b2ce5",
   "lastOpenFiles": [
+    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/_09_ProtectedFile-Transfer.md",
+    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/01_Linux.md",
+    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/02_Windows.md",
+    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/05_SMB.md",
+    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/08_LOLBins-FT.md",
+    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/07_FTP.md",
+    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/06_HTTP.md",
+    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/03_PowerShell.md",
+    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/12_Hardening_linux.md",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Perm-PrivEsc/03_Capabilities.md",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/07_Writable_Directories.md",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/06_Writable_Files.md",
@@ -229,26 +241,17 @@
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Internal-Based-PrivEsc/_Shared_Lib.md",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Env-privEsc/18_Restricted_Shells.md",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Env-privEsc/21_Restricted-Shell.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/12_Hardening_linux.md",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Svc-PrivEsc/16_LXD.md",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Svc-PrivEsc/17_Kubernetes(k8).md",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Svc-PrivEsc/Untitled.md",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Perm-PrivEsc/_Groups.md",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Svc-PrivEsc/05_Services.md",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/0-Days-LinPeas",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Env-privEsc/08_Path_Hijacking.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Env-privEsc/11_Wildcards.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/initial-Enumerate/Credential Hunting — Privilege Escalation & Lateral Movement.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/initial-Enumerate/Service-Internal-Enum.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/0-Days-LinPeas/20_Netfiltter.md",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Internal-Based-PrivEsc",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Svc-PrivEsc",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Perm-PrivEsc",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Env-privEsc",
     "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/initial-Enumerate",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Svc-PrivEsc/15_Docker.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/initial-Enumerate/00_QUICK_ENUM.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Svc-PrivEsc/19_Miscellaneous.md",
     "🦅ICARUS-FIELD-MANUAL/04_Common-Apps🏢",
     "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/End-Life",
     "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/Os-Attack",
