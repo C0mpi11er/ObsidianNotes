@@ -27,16 +27,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL/03_WEB/09_File_Inclusion.md",
+                "file": "dddd/🕸️ 02_Web_Exploitation/Web-Test.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "09_File_Inclusion"
+              "title": "Web-Test"
+            }
+          },
+          {
+            "id": "ec275f02079b2ce5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/Thick Client Exploitation (Web Vulnerabilities).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Thick Client Exploitation (Web Vulnerabilities)"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -80,7 +94,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "path:\"CPTS-PREP-OFFSec/\"directory discovery ",
+                "query": "path:\"CPTS-PREP-OFFSec/\"SSRF",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -201,34 +215,35 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "362307ea4a4d5665",
+  "active": "ec275f02079b2ce5",
   "lastOpenFiles": [
-    "CPTS-PREP-OFFSec/template.md",
-    "🦅ICARUS-FIELD-MANUAL/04_INITIAL_ACCESS/07_LFI_TO_RFI.md",
-    "🦅ICARUS-FIELD-MANUAL/03_WEB/18_Application_Attacks.md",
-    "🦅ICARUS-FIELD-MANUAL/03_WEB/19_API_Attacks.md",
-    "🦅ICARUS-FIELD-MANUAL/03_WEB/20_WEB_TO_SHELL.md",
-    "CPTS-PREP-OFFSec/01_Recon_and_Enum/web-enumeration/web-information-gathering.md",
-    "CPTS-PREP-OFFSec/01_Recon_and_Enum/web-enumeration/web-application-enumeration.md",
-    "🦅ICARUS-FIELD-MANUAL/03_WEB/01_Information_Gathering.md",
-    "CPTS-PREP-OFFSec/01_Recon_and_Enum/web-enumeration/subdomain-enumeration.md",
-    "🦅ICARUS-FIELD-MANUAL/03_WEB/03_Directory_Discovery.md",
-    "🦅ICARUS-FIELD-MANUAL/02_ENUMERATION/12_Oracle.md",
-    "🦅ICARUS-FIELD-MANUAL/02_ENUMERATION/13_RDP.md",
-    "🦅ICARUS-FIELD-MANUAL/02_ENUMERATION/14_WinRM.md",
-    "🦅ICARUS-FIELD-MANUAL/02_ENUMERATION/09_LDAP.md",
-    "🦅ICARUS-FIELD-MANUAL/02_ENUMERATION/08_RPC.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/Thick-Client-Att&Creds.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/Thick Client Exploitation (Web Vulnerabilities).md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/Cold-Fusion.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/Drupal.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/GitLab.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/IIS_Tilde.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/WordPress.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/Jenkins.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/Joomla.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/Ldap-Injection.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/osTicket Attacks.md",
+    "🦅ICARUS-FIELD-MANUAL/02_ENUMERATION/02_SSH.md",
     "🦅ICARUS-FIELD-MANUAL/02_ENUMERATION/01_FTP.md",
-    "🦅ICARUS-FIELD-MANUAL/02_ENUMERATION/15_HTTP.md",
-    "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/01_Users_interaction.md",
-    "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/07_Unquoted_Service_Paths.md",
-    "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/06_Registry.md",
-    "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/05_Scheduled_Tasks.md",
-    "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/02_Groups.md",
-    "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/18_Miscellaneous.md",
-    "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/19 — Citrix & Kiosk Breakout.md",
-    "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/03_Privileges.md",
-    "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/End-Life/Windows-Desktop.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/Other-Wild-Apps.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/PRTG.md",
+    "🦅ICARUS-FIELD-MANUAL/02_ENUMERATION/10_MSSQL.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/Splunk.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps/TOmcat.md",
+    "🦅ICARUS-FIELD-MANUAL/03_WEB/00_WEB_FLOW.md",
+    "🦅ICARUS-FIELD-MANUAL/04_Common-Apps",
+    "Untitled/web-Test.md",
+    "🦅ICARUS-FIELD-MANUAL/03_WEB/01_Information_Gathering.md",
+    "🦅ICARUS-FIELD-MANUAL/03_WEB/19_API_Attacks.md",
+    "🦅ICARUS-FIELD-MANUAL/03_WEB/18Web_Application_Attacks_Fuff.md",
+    "🦅ICARUS-FIELD-MANUAL/03_WEB/API_Attack.md",
+    "dddd/🕸️ 02_Web_Exploitation/Web-Test.md",
+    "dddd/🕸️ 02_Web_Exploitation/Web-Access-Initials.md",
     "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/End-Life",
     "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/Os-Attack",
     "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/Group-Priv",
@@ -238,7 +253,6 @@
     "🦅ICARUS-FIELD-MANUAL/17_REPORTING",
     "🦅ICARUS-FIELD-MANUAL/16_QUICK_REFERENCE",
     "🦅ICARUS-FIELD-MANUAL/15_TOOLKIT",
-    "🦅ICARUS-FIELD-MANUAL/14_EVASION",
     "PivotingandTunnelingVisualized.gif",
     "Pasted image 20260511073214.png",
     "Pasted image 20260425112326.png",
