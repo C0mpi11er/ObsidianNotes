@@ -8,49 +8,35 @@
         "type": "tabs",
         "children": [
           {
-            "id": "6c656e5248089195",
+            "id": "b24b1b99ea36abbb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL/02_ENUMERATION/14_WinRM.md",
-                "mode": "source",
+                "file": "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🪟 Windows Privilege Escalation Checklist.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "14_WinRM"
+              "title": "🪟 Windows Privilege Escalation Checklist"
             }
           },
           {
-            "id": "362307ea4a4d5665",
+            "id": "9b8c71259930f1bb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "dddd/🕸️ 02_Web_Exploitation/Web-Test.md",
-                "mode": "source",
+                "file": "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🎲 18_Miscellaneous.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Web-Test"
-            }
-          },
-          {
-            "id": "ec275f02079b2ce5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/08_LOLBins-FT.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "08_LOLBins-FT"
+              "title": "🎲 18_Miscellaneous"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -84,7 +70,7 @@
             "state": {
               "type": "bookmarks",
               "state": {
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-bookmark",
@@ -108,7 +94,8 @@
               "title": "Search"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -218,44 +205,44 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "ec275f02079b2ce5",
+  "active": "9b8c71259930f1bb",
   "lastOpenFiles": [
-    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/_09_ProtectedFile-Transfer.md",
-    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/01_Linux.md",
-    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/02_Windows.md",
-    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/05_SMB.md",
-    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/08_LOLBins-FT.md",
-    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/07_FTP.md",
-    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/06_HTTP.md",
-    "🦅ICARUS-FIELD-MANUAL/11_FILE_TRANSFER/03_PowerShell.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/12_Hardening_linux.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Perm-PrivEsc/03_Capabilities.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/07_Writable_Directories.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/06_Writable_Files.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/0-Days-LinPeas/_Dirty_Pipe.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/0-Days-LinPeas/_Sudo_CVE.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Internal-Based-PrivEsc/14_Kernel.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Perm-PrivEsc/01_SudoRights Abuse.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Internal-Based-PrivEsc/09_Py_Library_Hijacking.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Internal-Based-PrivEsc/_Shared_Object_Hijacking.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Internal-Based-PrivEsc/_Shared_Lib.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Env-privEsc/18_Restricted_Shells.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Env-privEsc/21_Restricted-Shell.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Svc-PrivEsc/16_LXD.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Svc-PrivEsc/17_Kubernetes(k8).md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Svc-PrivEsc/Untitled.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Perm-PrivEsc/_Groups.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Svc-PrivEsc/05_Services.md",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/0-Days-LinPeas",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Internal-Based-PrivEsc",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Svc-PrivEsc",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Perm-PrivEsc",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/Env-privEsc",
-    "🦅ICARUS-FIELD-MANUAL/06_LINUX_PRIVESC🐧/initial-Enumerate",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🪟 Windows Privilege Escalation Checklist.md",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🎲 18_Miscellaneous.md",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/HyperV-Admins.md",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/📄 Credentials(other-files).md",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/🔑 15_Credentials.md",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum/🧭 Enum(Situation-Aware).md",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum/⚡ 00_QUICK_ENUM.md",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/00_WinPeas_Flow.md",
+    "dddd/🪟 03_Windows_PrivEsc/Windows-PrivEsc.md",
+    "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/00_LinPeas-Flow.md",
+    "dddd/🐧 04_Linux_PrivEsc/LinuxPrivEsc.md",
+    "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/⚡ 00_QUICK_ENUM.md",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum/⚙️ Enum(Process-com).md",
+    "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/🐧 Linux Privilege Escalation Checklist.md",
+    "🦅ICARUS-FIELD-MANUAL/🔀 09_LATERAL_MOVEMENT/🧙‍♂️ 04_WMIexec.md",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🎖️ 03_Privileges.md",
+    "🦅ICARUS-FIELD-MANUAL/🔑 05_CREDENTIALS/🏰 12_NTDS.md",
+    "🦅ICARUS-FIELD-MANUAL/🔑 05_CREDENTIALS/🔓 18_Cracking_Protected-Files.md",
+    "🦅ICARUS-FIELD-MANUAL/🔑 05_CREDENTIALS/🔄 00_Credential_Workflow.md",
+    "🦅ICARUS-FIELD-MANUAL/📤 11_FILE_TRANSFER/🔄 _FT_Flow00.md",
+    "🦅ICARUS-FIELD-MANUAL/📤 11_FILE_TRANSFER/🪟 02_Windows.md",
+    "🦅ICARUS-FIELD-MANUAL/📤 11_FILE_TRANSFER/🥷 08_LOLBins-FT.md",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/💊 Pillaging.md",
+    "🦅ICARUS-FIELD-MANUAL/🔀 09_LATERAL_MOVEMENT/🖥️ 03_RDP.md",
+    "🦅ICARUS-FIELD-MANUAL/⚡ 16_QUICK_REFERENCE/🩸 Bloody-AD.md",
+    "🦅ICARUS-FIELD-MANUAL/⚡ 16_QUICK_REFERENCE/🐧 02_Linux-bash.md.md",
+    "HTB/CAPE/POWER-VIEW 1",
+    "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/🧨 0-Days-LinPeas",
+    "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/⚙️ Internal-Based-PrivEsc",
+    "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/🔄 Svc-PrivEsc",
+    "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc",
+    "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/🌍 Env-privEsc",
+    "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate",
     "🦅ICARUS-FIELD-MANUAL/04_Common-Apps🏢",
-    "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/End-Life",
-    "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/Os-Attack",
-    "🦅ICARUS-FIELD-MANUAL/07_WINDOWS_PRIVESC🪟/Group-Priv",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🦖 End-Life",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack",
     "PivotingandTunnelingVisualized.gif",
     "Pasted image 20260511073214.png",
     "Pasted image 20260425112326.png",
