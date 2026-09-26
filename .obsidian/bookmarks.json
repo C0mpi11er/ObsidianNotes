@@ -239,6 +239,11 @@
       "type": "file",
       "ctime": 1790345411221,
       "path": "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/00_WinPeas_Flow.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1790412915196,
+      "path": "🦅ICARUS-FIELD-MANUAL/🔀 09_LATERAL_MOVEMENT/🖥️03RDesktop.md"
     }
   ]
 }

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🪟 Windows Privilege Escalation Checklist.md",
+                "file": "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🦖 End-Life/🗄️ Windows-Server.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "🪟 Windows Privilege Escalation Checklist"
+              "title": "🗄️ Windows-Server"
             }
           },
           {
@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🎲 18_Miscellaneous.md",
-                "mode": "preview",
+                "file": "🦅ICARUS-FIELD-MANUAL/🔀 09_LATERAL_MOVEMENT/🖥️03RDesktop.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "🎲 18_Miscellaneous"
+              "title": "🖥️03RDesktop"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -94,8 +93,7 @@
               "title": "Search"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
@@ -205,9 +203,15 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "9b8c71259930f1bb",
+  "active": "b24b1b99ea36abbb",
   "lastOpenFiles": [
     "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🪟 Windows Privilege Escalation Checklist.md",
+    "🦅ICARUS-FIELD-MANUAL/🔀 09_LATERAL_MOVEMENT/🖥️03RDesktop.md",
+    "🦅ICARUS-FIELD-MANUAL/🔀 09_LATERAL_MOVEMENT/🖥️ 03_RDP.md",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🦖 End-Life/🗄️ Windows-Server.md",
+    "🦅ICARUS-FIELD-MANUAL/🔍 02_ENUMERATION/🔄 Enum_flow.md",
+    "🦅ICARUS-FIELD-MANUAL/🔀 09_LATERAL_MOVEMENT/🐧 05_PsExec.md",
+    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🦖 End-Life/🖥️ Windows-Desktop.md",
     "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🎲 18_Miscellaneous.md",
     "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/HyperV-Admins.md",
     "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/📄 Credentials(other-files).md",
@@ -227,12 +231,6 @@
     "🦅ICARUS-FIELD-MANUAL/🔑 05_CREDENTIALS/🔓 18_Cracking_Protected-Files.md",
     "🦅ICARUS-FIELD-MANUAL/🔑 05_CREDENTIALS/🔄 00_Credential_Workflow.md",
     "🦅ICARUS-FIELD-MANUAL/📤 11_FILE_TRANSFER/🔄 _FT_Flow00.md",
-    "🦅ICARUS-FIELD-MANUAL/📤 11_FILE_TRANSFER/🪟 02_Windows.md",
-    "🦅ICARUS-FIELD-MANUAL/📤 11_FILE_TRANSFER/🥷 08_LOLBins-FT.md",
-    "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/💊 Pillaging.md",
-    "🦅ICARUS-FIELD-MANUAL/🔀 09_LATERAL_MOVEMENT/🖥️ 03_RDP.md",
-    "🦅ICARUS-FIELD-MANUAL/⚡ 16_QUICK_REFERENCE/🩸 Bloody-AD.md",
-    "🦅ICARUS-FIELD-MANUAL/⚡ 16_QUICK_REFERENCE/🐧 02_Linux-bash.md.md",
     "HTB/CAPE/POWER-VIEW 1",
     "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/🧨 0-Days-LinPeas",
     "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/⚙️ Internal-Based-PrivEsc",
