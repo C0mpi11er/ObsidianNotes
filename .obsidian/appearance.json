@@ -2,7 +2,7 @@
   "theme": "obsidian",
   "interfaceFontFamily": "Source Code Pro",
   "textFontFamily": "Source Code Pro",
-  "baseFontSize": 16,
+  "baseFontSize": 10,
   "baseFontSizeAction": true,
   "enabledCssSnippets": [
     "command-highlight"

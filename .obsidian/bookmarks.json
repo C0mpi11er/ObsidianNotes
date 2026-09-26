@@ -223,12 +223,12 @@
     {
       "type": "file",
       "ctime": 1790344123603,
-      "path": "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/🐧 Linux Privilege Escalation Checklist.md"
+      "path": "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/📜  Linux Privilege Escalation Checklist.md"
     },
     {
       "type": "file",
       "ctime": 1790344236428,
-      "path": "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🪟 Windows Privilege Escalation Checklist.md"
+      "path": "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/📜 Windows Privilege Escalation Checklist.md"
     },
     {
       "type": "file",
@@ -244,6 +244,22 @@
       "type": "file",
       "ctime": 1790412915196,
       "path": "🦅ICARUS-FIELD-MANUAL/🔀 09_LATERAL_MOVEMENT/🖥️03RDesktop.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1790434922586,
+      "path": "🦅ICARUS-FIELD-MANUAL/🏰 08_ACTIVE_DIRECTORY/📜 AD-Checklist.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1790456180042,
+      "path": "oscp.md",
+      "subpath": "#⚔️ OSCP MASTER CHECKLIST"
+    },
+    {
+      "type": "file",
+      "ctime": 1790456199675,
+      "path": "oscp-cheat-sheet.md"
     }
   ]
 }
