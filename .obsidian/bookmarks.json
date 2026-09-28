@@ -2,264 +2,63 @@
   "items": [
     {
       "type": "file",
-      "ctime": 1790274344798,
-      "path": "🦅ICARUS-FIELD-MANUAL/📤 11_FILE_TRANSFER/🪟 02_Windows.md",
-      "subpath": "#DOWNLOAD (Tool Staging)",
-      "title": "File-Download-Powershell"
+      "ctime": 1790602732684,
+      "path": "🦅ICARUS-MANUAL-LIGHT/\"File Transfer\" \"📦\".md",
+      "subpath": "#📦 File Transfer Cheatsheet"
     },
     {
       "type": "file",
-      "ctime": 1790274797411,
-      "path": "🦅ICARUS-FIELD-MANUAL/📤 11_FILE_TRANSFER/🪟 02_Windows.md",
-      "subpath": "#UPLOAD (Exfiltration)",
-      "title": "File-Upload-Powershell"
+      "ctime": 1790602742764,
+      "path": "🦅ICARUS-MANUAL-LIGHT/\"Shells & Upgrades\" \"🐚\".md",
+      "subpath": "#🐚 Shells & Upgrades"
     },
     {
       "type": "file",
-      "ctime": 1790275115589,
-      "path": "🦅ICARUS-FIELD-MANUAL/📤 11_FILE_TRANSFER/🥷 08_LOLBins-FT.md",
-      "subpath": "#🔎 01 — DISCOVERY",
-      "title": "File-Tranfer-LOLBins"
+      "ctime": 1790602749526,
+      "path": "🦅ICARUS-MANUAL-LIGHT/\"COMMON CVEs & EXPLOITS\" \"💥\".md",
+      "subpath": "#💥 COMMON CVEs & EXPLOITS"
     },
     {
       "type": "file",
-      "ctime": 1790278354936,
-      "path": "🦅ICARUS-FIELD-MANUAL/🌉 10_PIVOTING/🔄 00_PIVOT_WORKFLOW.md",
-      "subpath": "#🚇 7.2 Ligolo-NG (Recommended – Layer 3 VPN Tunnel)",
-      "title": "Ligolo-Tunneling"
+      "ctime": 1790602762122,
+      "path": "🦅ICARUS-MANUAL-LIGHT/\"Quick Reference Card\" \"⚡\".md",
+      "subpath": "#⚡ Quick Reference Card"
     },
     {
       "type": "file",
-      "ctime": 1790278907796,
-      "path": "🦅ICARUS-FIELD-MANUAL/🌉 10_PIVOTING/🗺️ 01_Network_Discovery.md",
-      "subpath": "#🎯 2. Active Host Discovery",
-      "title": "Host-Discovery-Fping"
+      "ctime": 1790602796031,
+      "path": "🦅ICARUS-MANUAL-LIGHT/\"Password\" \"🔐\".md",
+      "subpath": "#🔐 🔑 Phase Password Attacks"
     },
     {
       "type": "file",
-      "ctime": 1790285041891,
-      "path": "🦅ICARUS-FIELD-MANUAL/🔀 09_LATERAL_MOVEMENT/🧙‍♂️ 04_WMIexec.md",
-      "title": "Wmi-Exec"
+      "ctime": 1790602935014,
+      "path": "🦅ICARUS-MANUAL-LIGHT/🔀 Phase Pivoting & Tunneling.md",
+      "subpath": "#⚔️ 🔀 Phase Pivoting & Tunneling"
     },
     {
       "type": "file",
-      "ctime": 1790285071449,
-      "path": "🦅ICARUS-FIELD-MANUAL/🔀 09_LATERAL_MOVEMENT/🐧 05_PsExec.md",
-      "title": "Ps-Exec"
+      "ctime": 1790603012263,
+      "path": "🦅ICARUS-MANUAL-LIGHT/\"MSSQL\" \"🗄️\".md",
+      "subpath": "#🗄️ Mssql — Rce & Lateral Movement"
     },
     {
       "type": "file",
-      "ctime": 1790285133509,
-      "path": "🦅ICARUS-FIELD-MANUAL/🔀 09_LATERAL_MOVEMENT/🖥️ 03_RDP.md",
-      "title": "Rdp-Login"
+      "ctime": 1790603413161,
+      "path": "🦅ICARUS-MANUAL-LIGHT/\"Standalone Linux Box Methodology\" \"🐧\".md",
+      "subpath": "#🐧 Standalone Linux Box Methodology"
     },
     {
       "type": "file",
-      "ctime": 1790286935679,
-      "path": "🦅ICARUS-FIELD-MANUAL/12_SHELLS_PAYLOADS/04_PHP.md",
-      "subpath": "#EXPLOIT — Reverse Shell",
-      "title": "php-Rev_shell--use pentestmonkeys revshell"
+      "ctime": 1790603432265,
+      "path": "🦅ICARUS-MANUAL-LIGHT/\"Standalone Windows Box Methodology\" \"🪟\".md",
+      "subpath": "#🪟 Standalone Windows Box Methodology"
     },
     {
       "type": "file",
-      "ctime": 1790287134042,
-      "path": "🦅ICARUS-FIELD-MANUAL/12_SHELLS_PAYLOADS/04_PHP.md",
-      "subpath": "#EXPLOIT",
-      "title": "php-Web-Shell"
-    },
-    {
-      "type": "file",
-      "ctime": 1790287648035,
-      "path": "🦅ICARUS-FIELD-MANUAL/🐚 12_SHELLS_PAYLOADS/🕸️ 03_Web_Shells.md",
-      "subpath": "#EXPLOIT",
-      "title": "ASpx-Webshell"
-    },
-    {
-      "type": "file",
-      "ctime": 1790287676353,
-      "path": "🦅ICARUS-FIELD-MANUAL/🐚 12_SHELLS_PAYLOADS/🕸️ 03_Web_Shells.md",
-      "subpath": "#EXPLOIT — Minimal PHP Shell"
-    },
-    {
-      "type": "file",
-      "ctime": 1790288206741,
-      "path": "🦅ICARUS-FIELD-MANUAL/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
-      "subpath": "#msfvenom Payload Generation",
-      "title": "msvenom-Psyload-Gen"
-    },
-    {
-      "type": "file",
-      "ctime": 1790288239997,
-      "path": "🦅ICARUS-FIELD-MANUAL/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
-      "subpath": "#💻 Phase 2 Reverse Shell One-Liners",
-      "title": "Reverse-Shells"
-    },
-    {
-      "type": "file",
-      "ctime": 1790288810450,
-      "path": "🦅ICARUS-FIELD-MANUAL/📤 11_FILE_TRANSFER/🔄 _FT_Flow00.md",
-      "subpath": "#To Linux Targets",
-      "title": "FT-Linux-Targets"
-    },
-    {
-      "type": "file",
-      "ctime": 1790288833141,
-      "path": "🦅ICARUS-FIELD-MANUAL/📤 11_FILE_TRANSFER/🔄 _FT_Flow00.md",
-      "subpath": "#To Windows Targets",
-      "title": "FT-Windows-Target"
-    },
-    {
-      "type": "file",
-      "ctime": 1790288853445,
-      "path": "🦅ICARUS-FIELD-MANUAL/📤 11_FILE_TRANSFER/🔄 _FT_Flow00.md",
-      "subpath": "#Impacket SMB Server (The Windows MVP)",
-      "title": "FT-From-Windows-Target"
-    },
-    {
-      "type": "file",
-      "ctime": 1790291371873,
-      "path": "🦅ICARUS-FIELD-MANUAL/⚡ 16_QUICK_REFERENCE/🩸 Bloody-AD.md",
-      "subpath": "#🎭 Phase 7 AD ACL Abuse Techniques",
-      "title": "BloodAd-ACL-Abuse"
-    },
-    {
-      "type": "file",
-      "ctime": 1790319180632,
-      "path": "🦅ICARUS-FIELD-MANUAL/⚡ 16_QUICK_REFERENCE/🩸 Bloody-AD.md",
-      "subpath": "#🔑 Phase 6 DCSync Attack Path",
-      "title": "BloodAd-Dcsync"
-    },
-    {
-      "type": "file",
-      "ctime": 1790319245143,
-      "path": "🦅ICARUS-FIELD-MANUAL/⚡ 16_QUICK_REFERENCE/🩸 Bloody-AD.md",
-      "subpath": "#🔨 Phase 5 User & Credential Manipulation",
-      "title": "BloodAd-CredManipulation"
-    },
-    {
-      "type": "file",
-      "ctime": 1790319299385,
-      "path": "🦅ICARUS-FIELD-MANUAL/⚡ 16_QUICK_REFERENCE/🩸 Bloody-AD.md",
-      "subpath": "#⚙️ Phase 3 Account Management Attacks",
-      "title": "BloodAd-Accnt-Managment-Attk"
-    },
-    {
-      "type": "file",
-      "ctime": 1790327300963,
-      "path": "🦅ICARUS-FIELD-MANUAL/⚡ 16_QUICK_REFERENCE/🐈 09_Hashcat.md",
-      "title": "hashcat-crack-modes"
-    },
-    {
-      "type": "file",
-      "ctime": 1790331137073,
-      "path": "🦅ICARUS-FIELD-MANUAL/🏰 08_ACTIVE_DIRECTORY/🔄 00-AD-Flow.md",
-      "subpath": "#BloodHound Data Collection"
-    },
-    {
-      "type": "file",
-      "ctime": 1790331166789,
-      "path": "🦅ICARUS-FIELD-MANUAL/🏰 08_ACTIVE_DIRECTORY/🔄 00-AD-Flow.md",
-      "subpath": "#LLMNR/NBT-NS Poisoning & NTLM Relay"
-    },
-    {
-      "type": "folder",
-      "ctime": 1790337075865,
-      "path": "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt"
-    },
-    {
-      "type": "file",
-      "ctime": 1790337170622,
-      "path": "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/🕵️ Credential Hunting — Privilege Escalation & Lateral Movement.md",
-      "title": "Lin-CredHunt"
-    },
-    {
-      "type": "folder",
-      "ctime": 1790337223690,
-      "path": "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC"
-    },
-    {
-      "type": "folder",
-      "ctime": 1790337233158,
-      "path": "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC"
-    },
-    {
-      "type": "file",
-      "ctime": 1790337269940,
-      "path": "🦅ICARUS-FIELD-MANUAL/🔍 02_ENUMERATION/🔄 Enum_flow.md",
-      "subpath": "#🔍 Phase 1 Port Scanning Methodology"
-    },
-    {
-      "type": "file",
-      "ctime": 1790337337977,
-      "path": "🦅ICARUS-FIELD-MANUAL/🔍 02_ENUMERATION/📁 01_FTP.md",
-      "subpath": "#01 — FTP Enumeration"
-    },
-    {
-      "type": "file",
-      "ctime": 1790337392863,
-      "path": "🦅ICARUS-FIELD-MANUAL/🔍 02_ENUMERATION/💻 14_WinRM.md",
-      "subpath": "#14 — WinRM Enumeration & Attacks",
-      "title": "winrm-Enum"
-    },
-    {
-      "type": "file",
-      "ctime": 1790337413416,
-      "path": "🦅ICARUS-FIELD-MANUAL/🔍 02_ENUMERATION/🖥️ 13_RDP.md",
-      "subpath": "#13 — RDP Enumeration & Attacks"
-    },
-    {
-      "type": "file",
-      "ctime": 1790337429726,
-      "path": "🦅ICARUS-FIELD-MANUAL/🔍 02_ENUMERATION/🔐 02_SSH.md",
-      "subpath": "#02 — SSH Enumeration & Attacks"
-    },
-    {
-      "type": "file",
-      "ctime": 1790342522710,
-      "path": "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/🎲 18_Miscellaneous.md",
-      "subpath": "#NEXT",
-      "title": "SAM-SySTEM DECrypt"
-    },
-    {
-      "type": "file",
-      "ctime": 1790344123603,
-      "path": "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/📜  Linux Privilege Escalation Checklist.md"
-    },
-    {
-      "type": "file",
-      "ctime": 1790344236428,
-      "path": "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/📜 Windows Privilege Escalation Checklist.md"
-    },
-    {
-      "type": "file",
-      "ctime": 1790345348064,
-      "path": "🦅ICARUS-FIELD-MANUAL/🐧 06_LINUX_PRIVESC/00_LinPeas-Flow.md"
-    },
-    {
-      "type": "file",
-      "ctime": 1790345411221,
-      "path": "🦅ICARUS-FIELD-MANUAL/🪟 07_WINDOWS_PRIVESC/00_WinPeas_Flow.md"
-    },
-    {
-      "type": "file",
-      "ctime": 1790412915196,
-      "path": "🦅ICARUS-FIELD-MANUAL/🔀 09_LATERAL_MOVEMENT/🖥️03RDesktop.md"
-    },
-    {
-      "type": "file",
-      "ctime": 1790434922586,
-      "path": "🦅ICARUS-FIELD-MANUAL/🏰 08_ACTIVE_DIRECTORY/📜 AD-Checklist.md"
-    },
-    {
-      "type": "file",
-      "ctime": 1790456180042,
-      "path": "oscp.md",
-      "subpath": "#⚔️ OSCP MASTER CHECKLIST"
-    },
-    {
-      "type": "file",
-      "ctime": 1790456199675,
-      "path": "oscp-cheat-sheet.md"
+      "ctime": 1790603456191,
+      "path": "🦅ICARUS-MANUAL-LIGHT/\"Universal Enumeration Framework\" \"🔎\".md",
+      "subpath": "#🔎 UNIVERSAL ENUMERATION FRAMEWORK"
     }
   ]
 }
