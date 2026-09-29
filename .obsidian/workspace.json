@@ -13,15 +13,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/Trigger Based Report PlayBook.md",
+                "file": "🦅ICARUS-MANUAL-LIGHT/🔀 Phase Pivoting & Tunneling.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🔀 Phase Pivoting & Tunneling"
+            }
+          },
+          {
+            "id": "3d54e8d5f2e8a3d8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🔄 00_WORKFLOW_CME.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🔄 00_WORKFLOW_CME"
+            }
+          },
+          {
+            "id": "19f210edf6698717",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🕵️ John.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Trigger Based Report PlayBook"
+              "title": "🕵️ John"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -68,7 +97,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "path:\"🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/\"query",
+                "query": "path:\"🦅ICARUS-FIELD-MANUAL-Heavy/\"john",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -189,34 +218,34 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "72bfc683410647ab",
+  "active": "19f210edf6698717",
   "lastOpenFiles": [
-    "🦅ICARUS-MANUAL-LIGHT/\"Quick Reference Card\" \"⚡\".md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🕵️ 01_Credential_Hunting.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🕵️ John.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🐈 09_Hashcat.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🗝️ 04_Hash_Cracking(John).md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🔓 18_Cracking_Protected-Files.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🎟️ 14_Pass_The_Ticket.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🌲 _Xross_Forest_Abuse.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/💦 02_Password_Spraying.md",
+    "🦅ICARUS-MANUAL-LIGHT/\"Password\" \"🔐\".md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🔄 00_WORKFLOW_CME.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🐧 05_PsExec.md",
+    "🦅ICARUS-MANUAL-LIGHT/🔀 Phase Pivoting & Tunneling.md",
+    "🦅ICARUS-MANUAL-LIGHT/\"Active Directory Attack Chains\" \"🏰\".md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🌲 _Xross_Forest_Abuse Linux.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🖥️ 06_IPMI.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🖥️ 03_RDP.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🖥️ 13_RDP.md",
     "🦅ICARUS-MANUAL-LIGHT/\"Universal Enumeration Framework\" \"🔎\".md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🛰️ 01_RECON/🔄 Recon_flow.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/Trigger Based Report PlayBook.md",
+    "🦅ICARUS-MANUAL-LIGHT/\"Quick Reference Card\" \"⚡\".md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🛰️ 01_RECON/🔄 Recon_flow.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/01_Finding_Template.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/04_Attack_Path.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/05_Command_Log.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/Report Method explanation.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/06_Final_Report.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/README.md",
-    "CPTS-PREP-OFFSec/00_Methodology_and_Reporting/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/H3 - LLMNR&NBT-NS Response Spoofing.md",
-    "CPTS-PREP-OFFSec/00_Methodology_and_Reporting/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Findings/H10 - Command Injection.md",
-    "CPTS-PREP-OFFSec/00_Methodology_and_Reporting/documentation-reporting/reporting-tips-and-tricks.md",
-    "CPTS-PREP-OFFSec/00_Methodology_and_Reporting/documentation-reporting/notetaking-organization.md",
-    "CPTS-PREP-OFFSec/00_Methodology_and_Reporting/documentation-reporting/components-of-a-report.md",
-    "CPTS-PREP-OFFSec/00_Methodology_and_Reporting/documentation-reporting/how-to-write-up-a-finding.md",
-    "🦅ICARUS-MANUAL-LIGHT/\"Exam Day Tips\" \"⏱️\".md",
-    "🦅ICARUS-MANUAL-LIGHT/\"Exam Structure & Strategy\" \"🧭\".md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/02_Evidence.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/03_Screenshots.md",
-    "oscp.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🌿 _living_of_land.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/⚡ 0_AD_QUICKSTART.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/👥 02_User_Enumeration.md.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🔄 00-AD-Flow.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/📜 AD-Checklist.md",
     "🦅ICARUS-MANUAL-LIGHT",
     "HTB/CAPE/POWER-VIEW 1",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🧨 0-Days-LinPeas",
