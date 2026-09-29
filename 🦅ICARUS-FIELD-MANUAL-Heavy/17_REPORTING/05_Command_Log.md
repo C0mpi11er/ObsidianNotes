@@ -22,4 +22,6 @@
 
 
 ## ALTERNATIVE
-
+=={blue}impacket-wmiexec htb-student:'HTB_@cademy_stdnt!'@10.129.192.55==
+=={green}impacket-psexec htb-student:'HTB_@cademy_stdnt!'@10.129.192.55==
+==impacket-psexec htb-student:'HTB_@cademy_stdnt!'@10.129.129.55==

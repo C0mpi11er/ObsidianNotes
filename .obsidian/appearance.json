@@ -1,14 +1,15 @@
 {
   "theme": "obsidian",
-  "interfaceFontFamily": "Source Code Pro",
-  "textFontFamily": "Source Code Pro",
-  "baseFontSize": 15,
+  "interfaceFontFamily": "hack",
+  "textFontFamily": "hack",
+  "baseFontSize": 14,
   "baseFontSizeAction": true,
   "enabledCssSnippets": [
     "command-highlight"
   ],
-  "cssTheme": "PLN",
-  "accentColor": "",
+  "cssTheme": "Fancy-a-Story",
+  "accentColor": "#686b6e",
   "nativeMenus": true,
-  "showRibbon": true
+  "showRibbon": true,
+  "monospaceFontFamily": "hack"
 }
