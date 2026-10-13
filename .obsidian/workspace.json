@@ -4,53 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "e99790e4d3299de3",
+        "id": "5dd9b2bf98eba119",
         "type": "tabs",
         "children": [
           {
-            "id": "72bfc683410647ab",
+            "id": "c199f5391b88df63",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🦅ICARUS-MANUAL-LIGHT/🔀 Phase Pivoting & Tunneling.md",
+                "file": "CPTS-PREP-OFFSec/02_Web_Exploitation/file-inclusion/php-wrappers-rce.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "🔀 Phase Pivoting & Tunneling"
-            }
-          },
-          {
-            "id": "3d54e8d5f2e8a3d8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🔄 00_WORKFLOW_CME.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "🔄 00_WORKFLOW_CME"
-            }
-          },
-          {
-            "id": "19f210edf6698717",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🕵️ John.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "🕵️ John"
+              "title": "php-wrappers-rce"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -84,7 +55,7 @@
             "state": {
               "type": "bookmarks",
               "state": {
-                "showSearch": true,
+                "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-bookmark",
@@ -97,7 +68,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "path:\"🦅ICARUS-FIELD-MANUAL-Heavy/\"john",
+                "query": "path:\"🦅ICARUS-FIELD-MANUAL-Heavy/\"sqlit",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -218,34 +189,34 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "19f210edf6698717",
+  "active": "c199f5391b88df63",
   "lastOpenFiles": [
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🕵️ 01_Credential_Hunting.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🕵️ John.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🐈 09_Hashcat.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🗝️ 04_Hash_Cracking(John).md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🔓 18_Cracking_Protected-Files.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🎟️ 14_Pass_The_Ticket.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🌲 _Xross_Forest_Abuse.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/💦 02_Password_Spraying.md",
-    "🦅ICARUS-MANUAL-LIGHT/\"Password\" \"🔐\".md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🔄 00_WORKFLOW_CME.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🐧 05_PsExec.md",
-    "🦅ICARUS-MANUAL-LIGHT/🔀 Phase Pivoting & Tunneling.md",
-    "🦅ICARUS-MANUAL-LIGHT/\"Active Directory Attack Chains\" \"🏰\".md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🌲 _Xross_Forest_Abuse Linux.md",
+    "CPTS-PREP-OFFSec/02_Web_Exploitation/file-inclusion/log-poisoning-techniques.md",
+    "CPTS-PREP-OFFSec/02_Web_Exploitation/file-inclusion/basic-lfi-techniques.md",
+    "CPTS-PREP-OFFSec/02_Web_Exploitation/file-inclusion/remote-file-inclusion.md",
+    "CPTS-PREP-OFFSec/01_Recon_and_Enum/footprinting.md",
+    "CPTS-PREP-OFFSec/01_Recon_and_Enum/web-enumeration/web-information-gathering.md",
+    "oscp-cheat-sheet.md",
+    "oscp.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🗄️ 05_NFS.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🖥️ 06_IPMI.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🖥️ 03_RDP.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🖥️ 13_RDP.md",
-    "🦅ICARUS-MANUAL-LIGHT/\"Universal Enumeration Framework\" \"🔎\".md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/Trigger Based Report PlayBook.md",
-    "🦅ICARUS-MANUAL-LIGHT/\"Quick Reference Card\" \"⚡\".md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🛰️ 01_RECON/🔄 Recon_flow.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/01_Finding_Template.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/04_Attack_Path.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/05_Command_Log.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/Report Method explanation.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/06_Final_Report.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
+    "CPTS-PREP-OFFSec/01_Recon_and_Enum/services/email-enumeration.md",
+    "CPTS-PREP-OFFSec/01_Recon_and_Enum/services/smtp-enumeration.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📧 03_SMTP.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔐 02_SSH.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/📤 11_FILE_TRANSFER/🔄 _FT_Flow00.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📁 01_FTP.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🐬 11_MySQL.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🌐 15_HTTP.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📊 04_SNMP.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🧨 0-Days-LinPeas/👮 13_Polkit.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/⚙️ Service-Internal-Enum.md",
+    "🦅ICARUS-MANUAL-LIGHT/\"Shells & Upgrades\" \"🐚\".md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/⚡ 00_QUICK_ENUM.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/📜  Linux Privilege Escalation Checklist.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🧨 0-Days-LinPeas/_Sudo_CVE.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/🕵️ Credential Hunting — Privilege Escalation & Lateral Movement.md",
     "🦅ICARUS-MANUAL-LIGHT",
     "HTB/CAPE/POWER-VIEW 1",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🧨 0-Days-LinPeas",

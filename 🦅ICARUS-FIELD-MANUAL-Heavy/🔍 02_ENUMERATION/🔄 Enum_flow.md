@@ -1,3 +1,32 @@
+---
+tags:
+  - oscp
+  - cpts
+  - penetration-testing
+  - service-enumeration
+  - network-enumeration
+type: field-manual
+status: reference
+difficulty: intermediate
+---
+
+> [!TLDR] Mission Flow — Enumerate → Validate → Prioritise → Exploit → Document
+> 1. **Discover:** scan all TCP ports, then targeted UDP ports; preserve raw output.
+> 2. **Fingerprint:** identify service, version, hostname, domain, TLS certificate, and likely platform.
+> 3. **Enumerate:** test anonymous/default access, enumerate users/shares/routes/endpoints, and inspect exposed files.
+> 4. **Correlate:** compare version evidence with configuration weaknesses and known CVEs; do not treat banners as proof of vulnerability.
+> 5. **Validate:** perform the smallest safe proof that confirms impact; avoid destructive actions and persistence.
+> 6. **Pivot carefully:** reuse credentials only within the authorised scope and record where each credential worked.
+> 7. **Report:** save commands, timestamps, output, evidence, impact, remediation, and cleanup actions.
+
+> [!WARNING] Scope and operational safety
+> Run active scans, password testing, exploit modules, file writes, and command execution **only against explicitly authorised systems**. High `--min-rate` scans, broad vulnerability scripts, password spraying, relay attacks, and proof-of-concept RCE can disrupt services or lock accounts. Tune intensity to the rules of engagement.
+
+> [!INFO] Placeholder conventions
+> - `<IP>` = target address; `<ATTACKER-IP>` = your authorised callback/VPN address.
+> - `<ports>` / `<port,list>` = discovered ports, e.g. `22,80,445`; `<DOMAIN>` = AD/DNS domain.
+> - Replace every placeholder before execution. Commands are reference patterns; verify syntax against the installed tool version.
+
 
 
 ---
@@ -509,4 +538,399 @@ Service Exploitation Triage
 - [ ] Bypass WebDAV extension filtering using the `curl -X MOVE` technique.
 - [ ] Mount an NFS share with `no_root_squash` and execute a SUID binary to get root.
 - [ ] Dump GPP `cpassword` from SYSVOL via an SMB null session and decrypt it.
-```
+
+
+---
+
+# Phase 4 — Expanded Field Notes & Missing Enumeration Paths
+
+> [!ABSTRACT] How to use this supplement
+> The original command reference above is retained in full. The sections below add practical checks, alternative command forms, validation steps, and service families that are commonly missed during timed labs. Treat output as leads to verify, not automatic proof of exploitability.
+
+## 1. Scan Quality, Host Discovery & TLS
+
+> [!EXAMPLE] Reusable scan workflow
+> ```bash
+> # Host discovery on a lab subnet
+> sudo nmap -sn 192.168.1.0/24 -oA discovery
+>
+> # Full TCP scan with service-friendly timing; save all formats
+> sudo nmap -Pn -p- -T4 --reason -oA nmap_full_tcp <IP>
+>
+> # Target only discovered ports; add -sV and default scripts
+> sudo nmap -Pn -sC -sV --reason -p 22,80,443,445 -oA nmap_targeted <IP>
+>
+> # UDP: begin with common ports, then investigate any findings
+> sudo nmap -Pn -sU --top-ports 100 -sV --reason -oA nmap_udp <IP>
+>
+> # Service-specific scripts and vulnerability checks (review results manually)
+> sudo nmap -Pn -sV --script safe -p <ports> -oA nmap_safe_scripts <IP>
+>
+> # Show only open ports from grepable output
+> grep -E '/open/' nmap_full_tcp.gnmap
+>
+> # TLS certificate, supported protocols and cipher suites
+> nmap -p 443 --script ssl-cert,ssl-enum-ciphers <IP>
+> openssl s_client -connect <IP>:443 -servername <HOSTNAME> -showcerts
+> curl -k -I https://<IP>/
+> ```
+
+> [!CHECK] Before moving on
+> - [ ] Scan all TCP ports, not only Nmap's default top 1,000.
+> - [ ] Review UDP separately; `open|filtered` is inconclusive, not proof of an open service.
+> - [ ] Re-scan discovered ports with service detection and save outputs.
+> - [ ] Record hostnames, certificate names, redirects, and alternate web ports.
+> - [ ] Check `/etc/hosts` or local DNS only when name-based services require it; do not assume an IP-only request exposes every virtual host.
+
+## 2. FTP / TFTP — Additional Checks
+
+> [!EXAMPLE] FTP evidence collection
+> ```bash
+> # Service banner and supported commands
+> nmap -sV -p 21 --script ftp-syst,ftp-anon <IP>
+>
+> # Connect and inspect directory permissions
+> ftp <IP>
+> # At the FTP prompt: status, pwd, ls -la, passive, get <file>, mget *
+>
+> # TLS support
+> nmap -p 21 --script ssl-enum-ciphers,ftp-syst <IP>
+>
+> # Search downloaded files for likely secrets
+> grep -RniE 'password|passwd|secret|token|api[_-]?key|private key' ./ftp_dump/
+> ```
+
+> [!WARNING] FTP notes
+> FTP is not SFTP. Credentials and data may be plaintext unless FTPS is correctly configured. Validate write access only with a harmless uniquely named test file and remove it immediately. TFTP has no authentication; test `get`/`put` only where authorised.
+
+## 3. SMB — More Share, File & Domain Enumeration
+
+> [!EXAMPLE] Share discovery and targeted review
+> ```bash
+> # Enumerate shares with Nmap scripts
+> nmap -p 139,445 --script smb-protocols,smb-os-discovery,smb-enum-shares,smb-enum-users <IP>
+>
+> # List shares; connect to a specific share
+> smbclient -L //<IP>/ -N
+> smbclient //<IP>/<SHARE> -N
+> smbclient //<IP>/<SHARE> -U '<DOMAIN>/<USER>'
+>
+> # List files recursively (authenticated)
+> smbmap -H <IP> -u <USER> -p '<PASSWORD>' -R
+> netexec smb <IP> -u <USER> -p '<PASSWORD>' --shares
+>
+> # Enumerate local/domain information where permitted
+> netexec smb <IP> -u <USER> -p '<PASSWORD>' --users --groups --pass-pol
+> impacket-lookupsid '<DOMAIN>/<USER>:<PASSWORD>@<IP>'
+>
+> # Download a file using smbclient prompt
+> smbclient //<IP>/<SHARE> -U '<USER>%<PASSWORD>'
+> # At the prompt: ls, cd <dir>, get <file>, recurse ON, prompt OFF, mget *
+>
+> # Search collected files for secrets
+> find ./smb_dump -type f -printf '%p\n'
+> grep -RniE 'password|passwd|cpassword|secret|token|connectionString' ./smb_dump/
+> ```
+
+> [!CAUTION] SMB interpretation
+> Disabled SMB signing is a potential relay condition, not by itself proof that relay is feasible. Confirm protocol/signing state, relay target requirements, and scope. A successful share listing does not establish read or write access; test permissions per share and document the exact effective rights.
+
+## 4. NFS / Rsync — Permission and Exposure Checks
+
+> [!EXAMPLE] NFS and rsync enumeration
+> ```bash
+> # NFS exports and service scripts
+> showmount -e <IP>
+> nmap -sV -p 111,2049 --script nfs-showmount,nfs-ls,nfs-statfs <IP>
+>
+> # Mount an exported path for read-only inspection first
+> sudo mkdir -p /mnt/nfs
+> sudo mount -t nfs -o ro,nolock <IP>:/<EXPORT> /mnt/nfs
+> find /mnt/nfs -maxdepth 4 -type f -ls
+>
+> # Rsync modules and listing
+> nmap -sV -p 873 --script rsync-list-modules <IP>
+> rsync rsync://<IP>/
+> rsync --list-only rsync://<IP>/<MODULE>/
+> rsync -av rsync://<IP>/<MODULE>/ ./rsync_dump/
+> ```
+
+> [!WARNING] NFS
+> `no_root_squash` is an export-side configuration; verify it from authoritative configuration or by a safe, permitted test. A client-side `cat /etc/exports` shows the attacker's exports file, not the target's. Do not infer target export options from that command.
+
+## 5. Web Enumeration — Content, Parameters, APIs & Frameworks
+
+> [!EXAMPLE] Web baseline
+> ```bash
+> # Follow redirects and capture headers
+> curl -sS -D headers.txt -o page.html -L http://<HOSTNAME>/
+> whatweb http://<HOSTNAME>/
+> httpx -u http://<HOSTNAME>/ -status-code -title -tech-detect -follow-redirects
+>
+> # TLS/virtual-host clues
+> curl -k -I https://<HOSTNAME>/
+> openssl s_client -connect <IP>:443 -servername <HOSTNAME> </dev/null
+> ffuf -u http://<IP>/ -H 'Host: FUZZ.<DOMAIN>' -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt -ac
+>
+> # Directory and extension discovery (preferred)
+> feroxbuster -u http://<HOSTNAME>/ -w /usr/share/seclists/Discovery/Web-Content/raft-medium-directories.txt -x php,asp,aspx,jsp,txt,bak,zip,old,conf -o ferox.txt
+>
+> # Discover files and parameters with ffuf
+> ffuf -u http://<HOSTNAME>/FUZZ -w /usr/share/seclists/Discovery/Web-Content/raft-medium-files.txt -fc 404 -ac
+> ffuf -u 'http://<HOSTNAME>/search.php?FUZZ=test' -w /usr/share/seclists/Discovery/Web-Content/burp-parameter-names.txt -fs <BASELINE_SIZE>
+>
+> # Inspect robots, sitemap, methods and common metadata
+> curl -sS http://<HOSTNAME>/robots.txt
+> curl -sS http://<HOSTNAME>/sitemap.xml
+> curl -i -X OPTIONS http://<HOSTNAME>/
+> curl -sS http://<HOSTNAME>/.well-known/security.txt
+>
+> # Common exposed repository/config artefacts
+> for p in .git/HEAD .svn/entries .env backup.zip backup.tar.gz phpinfo.php server-status; do
+>   printf '%-24s ' "$p"
+>   curl -s -o /dev/null -w '%{http_code} %{size_download}\n' "http://<HOSTNAME>/$p"
+> done
+> ```
+
+> [!CHECK] Web application checklist
+> - [ ] Browse manually before fuzzing; note redirects, cookies, authentication, and application roles.
+> - [ ] Test both IP and discovered hostnames; add authorised virtual hosts to the hosts file if needed.
+> - [ ] Review JavaScript bundles, source maps, API routes, comments, backup files, and exposed `.git`/`.svn` metadata.
+> - [ ] Inspect parameters for IDOR, path traversal, injection, file upload, SSRF, and authentication logic flaws.
+> - [ ] Use Burp Suite to capture requests and compare authenticated versus unauthenticated responses.
+> - [ ] Record false positives: `200 OK` can be a soft-404; compare response size/body and verify manually.
+
+## 6. CMS, Git & Common Web Platforms
+
+> [!EXAMPLE] Fingerprinting and targeted enumeration
+> ```bash
+> # WordPress
+> curl -sS http://<HOSTNAME>/wp-json/wp/v2/users
+> curl -sS http://<HOSTNAME>/wp-login.php
+> wpscan --url http://<HOSTNAME>/ --enumerate p,t,u --plugins-detection passive
+>
+> # Drupal clues
+> curl -sS http://<HOSTNAME>/CHANGELOG.txt
+> curl -sS http://<HOSTNAME>/core/CHANGELOG.txt
+>
+> # Joomla clues
+> curl -sS http://<HOSTNAME>/administrator/
+> curl -sS http://<HOSTNAME>/README.txt
+>
+> # Git repository recovery (only when .git is exposed)
+> git-dumper http://<HOSTNAME>/.git/ ./git_dump
+> cd ./git_dump && git log --oneline --all && git branch -a && git grep -niE 'password|secret|token|key' $(git rev-list --all)
+>
+> # Search source/config files for credentials and endpoints
+> grep -RniE 'password|passwd|secret|token|api[_-]?key|jdbc:|mongodb://|redis://' ./web_dump/
+> ```
+
+> [!WARNING] CMS tools
+> Scanner findings are leads. Confirm the installed version, enabled plugins/modules, exposure, and actual vulnerable code path before reporting a CVE. Avoid brute-force or intrusive CMS scans unless the rules of engagement permit them.
+
+## 7. Databases — Authentication, Metadata & Safe Validation
+
+> [!EXAMPLE] Database enumeration patterns
+> ```bash
+> # MSSQL: service info and NTLM data
+> nmap -sV -p 1433 --script ms-sql-info,ms-sql-ntlm-info <IP>
+> impacket-mssqlclient '<DOMAIN>/<USER>:<PASSWORD>@<IP>' -windows-auth
+>
+> # MySQL
+> nmap -sV -p 3306 --script mysql-info,mysql-empty-password <IP>
+> mysql -h <IP> -u <USER> -p
+>
+> # PostgreSQL
+> nmap -sV -p 5432 --script pgsql-info <IP>
+> psql -h <IP> -U <USER> -d <DATABASE>
+>
+> # MongoDB
+> mongosh 'mongodb://<IP>:27017'
+>
+> # Redis
+> redis-cli -h <IP> PING
+> redis-cli -h <IP> INFO server
+> redis-cli -h <IP> CONFIG GET dir
+>
+> # Elasticsearch
+> curl -sS http://<IP>:9200/
+> curl -sS 'http://<IP>:9200/_cat/indices?v'
+>
+> # Oracle listener / SID checks
+> nmap -sV -p 1521 --script oracle-tns-version <IP>
+> odat sidguesser -s <IP> -p 1521
+> ```
+
+> [!CAUTION] Database exploitation
+> RCE features such as `xp_cmdshell`, PostgreSQL `COPY ... PROGRAM`, file writes, and Redis configuration abuse require specific privileges/configuration and can alter the target. First establish identity, grants, database context, and safe proof-of-impact. Never treat a syntax example as universally enabled.
+
+## 8. LDAP / Active Directory — Credential and Directory Clues
+
+> [!EXAMPLE] LDAP checks
+> ```bash
+> # RootDSE and naming contexts
+> ldapsearch -x -H ldap://<DC-IP> -s base namingcontexts defaultNamingContext dnsHostName
+>
+> # Anonymous user search, if allowed
+> ldapsearch -x -H ldap://<DC-IP> -b 'DC=<DOMAIN>,DC=<TLD>' '(objectClass=user)' sAMAccountName description
+>
+> # Authenticated search
+> ldapsearch -x -H ldap://<DC-IP> -D '<USER>@<DOMAIN>' -W -b 'DC=<DOMAIN>,DC=<TLD>' '(objectClass=user)' sAMAccountName memberOf description
+>
+> # NetExec LDAP overview
+> netexec ldap <DC-IP> -u '<USER>' -p '<PASSWORD>' --users --groups --pass-pol --trusted-for-delegation --admin-count
+>
+> # Kerberos user enumeration / password policy checks
+> kerbrute userenum --dc <DC-IP> -d <DOMAIN> users.txt
+> nmap -p 88 --script krb5-enum-users --script-args 'krb5-enum-users.realm=<DOMAIN>' <DC-IP>
+>
+> # DNS discovery for AD hosts and records
+> dig @<DC-IP> _ldap._tcp.dc._msdcs.<DOMAIN> SRV
+> dig @<DC-IP> _kerberos._tcp.<DOMAIN> SRV
+> ```
+
+> [!CHECK] AD follow-through
+> - [ ] Identify the domain, DC hostname, DNS records, naming contexts, and password policy.
+> - [ ] Inspect user descriptions, service accounts, SPNs, group membership, delegation, and readable SYSVOL/NETLOGON content.
+> - [ ] If authorised credentials are found, validate them against expected services without uncontrolled spraying.
+> - [ ] Treat LDAP signing/channel binding and NTLM relay requirements as separate configuration questions.
+
+## 9. SSH, RDP, WinRM, VNC & Telnet
+
+> [!EXAMPLE] Remote access enumeration
+> ```bash
+> # SSH algorithm/banner checks
+> nmap -sV -p 22 --script ssh2-enum-algos,ssh-hostkey <IP>
+> ssh -vvv <USER>@<IP>
+>
+> # Check private key format and permissions locally
+> file id_rsa
+> chmod 600 id_rsa
+> ssh-keygen -y -f id_rsa
+>
+> # RDP service and NLA checks
+> nmap -sV -p 3389 --script rdp-enum-encryption,rdp-ntlm-info <IP>
+> xfreerdp3 /v:<IP> /u:<USER> /p:'<PASSWORD>' /cert:ignore
+>
+> # WinRM
+> nmap -sV -p 5985,5986 <IP>
+> evil-winrm -i <IP> -u <USER> -p '<PASSWORD>'
+>
+> # VNC
+> nmap -sV -p 5900-5905 --script vnc-info,vnc-title <IP>
+> vncviewer <IP>:5900
+>
+> # Telnet: inspect banner; avoid sending secrets over cleartext
+> nmap -sV -p 23 <IP>
+> telnet <IP> 23
+> ```
+
+## 10. SMTP, DNS, SNMP & Mail Services
+
+> [!EXAMPLE] More enumeration patterns
+> ```bash
+> # SMTP capabilities and TLS
+> nmap -sV -p 25,465,587 --script smtp-commands,smtp-ntlm-info,smtp-open-relay <IP>
+> openssl s_client -starttls smtp -connect <IP>:587 -crlf
+>
+> # DNS records and zone transfer
+> dig @<DNS-IP> <DOMAIN> A
+> dig @<DNS-IP> <DOMAIN> MX
+> dig @<DNS-IP> <DOMAIN> TXT
+> dig @<DNS-IP> <DOMAIN> ANY
+> dig axfr @<DNS-IP> <DOMAIN>
+>
+> # SNMP system and process information
+> snmpwalk -v2c -c public <IP> 1.3.6.1.2.1.1
+> snmpwalk -v2c -c public <IP> 1.3.6.1.2.1.25.4.2.1.2
+> snmpwalk -v2c -c public <IP> 1.3.6.1.4.1.77.1.2.25
+>
+> # POP3 / IMAP capability discovery
+> nmap -sV -p 110,143,993,995 --script pop3-capabilities,imap-capabilities <IP>
+> ```
+
+## 11. Other Commonly Missed Services
+
+> [!EXAMPLE] Service-specific probes
+> ```bash
+> # Telnet / alternate SSH / alternate web ports
+> nmap -sV -p 23,2222,8000,8008,8080,8081,8443,8888 <IP>
+>
+> # VNC
+> nmap -sV -p 5900-5910 --script vnc-info <IP>
+>
+> # MQTT (1883 plaintext, 8883 TLS)
+> nmap -sV -p 1883,8883 <IP>
+> mosquitto_sub -h <IP> -t '#' -v
+>
+> # Java RMI / registry
+> nmap -sV -p 1099 --script rmi-dumpregistry <IP>
+>
+> # Docker / container API
+> curl -sS http://<IP>:2375/version
+> curl -sS http://<IP>:2375/containers/json?all=1
+>
+> # Kubernetes API / kubelet (where in scope)
+> curl -k -i https://<IP>:6443/version
+> curl -i http://<IP>:10250/healthz
+>
+> # RPC / NFS helper services
+> rpcinfo -p <IP>
+>
+> # Java application / JMX ports are deployment-specific; scan all ports and fingerprint before testing.
+> ```
+
+## 12. Credential Hygiene, Loot Management & Evidence
+
+> [!EXAMPLE] Keep output reproducible
+> ```bash
+> # Create a consistent per-target structure
+> mkdir -p loot/<TARGET>/{scans,web,smb,ftp,nfs,ldap,creds,hashes,notes,evidence}
+>
+> # Record a command and preserve its output
+> nmap -Pn -sC -sV -p <ports> <IP> -oA loot/<TARGET>/scans/services
+>
+> # Search downloaded material for likely secrets; inspect matches manually
+> grep -RniE 'password|passwd|secret|token|api[_-]?key|private key|cpassword' loot/<TARGET>/ > loot/<TARGET>/notes/secret-hits.txt
+>
+> # Hash evidence files to preserve integrity
+> find loot/<TARGET>/evidence -type f -print0 | sort -z | xargs -0 sha256sum > loot/<TARGET>/evidence/SHA256SUMS.txt
+>
+> # Safely unmount a mounted NFS export when finished
+> sudo umount /mnt/nfs
+> ```
+
+> [!SUCCESS] Minimum evidence standard
+> For each finding, retain: target and port, timestamp, command/request, relevant raw output or screenshot, observed condition, reproducible validation, practical impact, and remediation. Redact unrelated personal data and secrets from the final report; store raw evidence securely.
+
+## 13. Decision Matrix — What to Do With a Finding
+
+| Observation | Next validation step | Avoid this assumption |
+|---|---|---|
+| Anonymous or guest access | Enumerate actual readable/writable resources and sensitivity | “Login succeeded” means critical impact |
+| Service banner matches a CVE | Confirm exact version/build, configuration, and affected component | Banner alone proves vulnerability |
+| SMB signing disabled | Check relay prerequisites and target-side protections | Signing disabled automatically means exploitable |
+| Web directory returns 200 | Compare body/size and confirm real content | Every 200 is a valid resource |
+| Database accepts a connection | Enumerate identity, grants, and reachable schemas | Network reachability means data access or RCE |
+| Redis/Docker/Elasticsearch responds unauthenticated | Determine exposed operations and impact with a read-only first check | Every exposed endpoint allows host takeover |
+| LDAP reveals user records | Check permitted attributes and policy; minimise data collection | User enumeration alone is critical severity |
+| NFS export is visible | Verify export permissions and effective access | `showmount` output proves writable access |
+| SNMP community works | Identify exposed OIDs and sensitive data | `public` always exposes privileged data |
+
+## 14. Final Service Enumeration Checklist
+
+- [ ] All live hosts identified and tracked.
+- [ ] Full TCP scan completed; relevant UDP scan completed.
+- [ ] Service/version scans performed against discovered ports.
+- [ ] All outputs saved in normal, grepable, XML, or `-oA` format as appropriate.
+- [ ] Hostnames, virtual hosts, TLS certificates, and redirects recorded.
+- [ ] Anonymous/default access checked where applicable.
+- [ ] Shares, exports, directories, APIs, database schemas, and identity data enumerated within scope.
+- [ ] Potential credentials validated carefully and recorded with provenance.
+- [ ] CVE hypotheses verified against actual build/configuration.
+- [ ] Findings prioritised by demonstrated impact, not tool severity alone.
+- [ ] Temporary files, mounts, listeners, and test artefacts cleaned up.
+- [ ] Report includes evidence, impact, remediation, and limitations.
+
+> [!ABSTRACT] Field rule
+> **A port is a starting point, not a finding.** Build a chain from exposure → reachable functionality → permission/configuration weakness → validated impact → defensible evidence. When a step is unproven, record it as an enumeration lead rather than claiming exploitation.

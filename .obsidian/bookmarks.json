@@ -2,12 +2,6 @@
   "items": [
     {
       "type": "file",
-      "ctime": 1790602732684,
-      "path": "🦅ICARUS-MANUAL-LIGHT/\"File Transfer\" \"📦\".md",
-      "subpath": "#📦 File Transfer Cheatsheet"
-    },
-    {
-      "type": "file",
       "ctime": 1790602742764,
       "path": "🦅ICARUS-MANUAL-LIGHT/\"Shells & Upgrades\" \"🐚\".md",
       "subpath": "#🐚 Shells & Upgrades"
@@ -64,6 +58,47 @@
       "type": "folder",
       "ctime": 1790603957435,
       "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS"
+    },
+    {
+      "type": "file",
+      "ctime": 1791279798911,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🔄 00_WORKFLOW_CME.md",
+      "subpath": "#CrackMapExec (CME) — The Ultimate Lateral Movement Field Manual"
+    },
+    {
+      "type": "file",
+      "ctime": 1791295793447,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
+      "subpath": "#Phase 2 – Service Enumeration & Exploitation",
+      "title": "Enum-Flow"
+    },
+    {
+      "type": "file",
+      "ctime": 1791804974031,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/📤 11_FILE_TRANSFER/🔄 _FT_Flow00.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1791812285537,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🌪️ 18Web_Application_Attacks_Fuff.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1791812500321,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1791896778562,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
+      "title": "Enum-Flow-Check"
+    },
+    {
+      "type": "file",
+      "ctime": 1791896838827,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
+      "subpath": "#Phase 4 — Expanded Field Notes & Missing Enumeration Paths",
+      "title": "Enumeration-Checklist"
     }
   ]
 }

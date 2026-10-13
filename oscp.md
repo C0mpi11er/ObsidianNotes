@@ -93,11 +93,11 @@
 
 > [!CHECK] **Content Discovery**
 > - [ ] `/robots.txt`
-> - [ ] `/.git/`
-> - [ ] `/.env`
-> - [ ] `/backup/`
-> - [ ] `/config.php`
-> - [ ] `/.htaccess`
+> - [x] `/.git/`
+> - [x] `/.env`
+> - [x] `/backup/`
+> - [x] `/config.php`
+> - [x] `/.htaccess`
 > - [ ] Backup extensions
 > - [ ] Source comments
 > - [ ] Hidden parameters
