@@ -99,6 +99,17 @@
       "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
       "subpath": "#Phase 4 — Expanded Field Notes & Missing Enumeration Paths",
       "title": "Enumeration-Checklist"
+    },
+    {
+      "type": "file",
+      "ctime": 1791971510828,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🔄 00_WEB_FLOW.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1791971719524,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/📂 09_File_Inclusion.md",
+      "title": "lfi"
     }
   ]
 }

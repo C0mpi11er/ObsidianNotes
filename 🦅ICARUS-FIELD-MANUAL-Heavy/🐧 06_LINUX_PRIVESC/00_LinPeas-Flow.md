@@ -398,3 +398,7 @@ sudo ldconfig
 # Place malicious library and trigger
 
 ```
+
+>[!NOTE] worth adding!!! https://morgan-bin-bash.gitbook.io/linux-privilege-escalation/post-eploitation
+
+
