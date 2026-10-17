@@ -4,3 +4,4 @@ Keberos time problem
  timedatectl set-ntp off
  rdate -n $TARGET_IP
 2. rerun kerb comand
+

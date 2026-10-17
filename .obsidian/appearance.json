@@ -10,6 +10,6 @@
   "cssTheme": "Fancy-a-Story",
   "accentColor": "#686b6e",
   "nativeMenus": true,
-  "showRibbon": true,
-  "monospaceFontFamily": "hack"
+  "monospaceFontFamily": "hack",
+  "showRibbon": true
 }
