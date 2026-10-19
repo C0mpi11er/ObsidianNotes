@@ -210,20 +210,20 @@ FFUF WORKFLOW
 
 # ⚡ 07 — QUICK REFERENCE
 
-| Goal | Command |
-|---|---|
-| Help Menu | `ffuf -h` |
-| Basic Dir Fuzzing | `ffuf -w wordlist.txt:FUZZ -u http://IP/FUZZ` |
-| Extension Fuzzing | `ffuf -w wordlist.txt:FUZZ -u http://IP/indexFUZZ` |
-| Recursive Fuzzing | `ffuf -w wordlist.txt:FUZZ -u http://IP/blog/FUZZ -recursion -recursion-depth 1 -e .php -v` |
-| Subdomain/VHost | `ffuf -w wordlist.txt:FUZZ -u https://FUZZ.hackthebox.eu/` |
-| VHost with Filter | `ffuf -w wordlist.txt:FUZZ -u http://IP/ -H 'Host: FUZZ.domain' -fs xxx` |
-| GET Param Fuzzing | `ffuf -w params.txt:FUZZ -u "http://IP/admin.php?FUZZ=key" -fs xxx` |
+| Goal               | Command                                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Help Menu          | `ffuf -h`                                                                                                                             |
+| Basic Dir Fuzzing  | `ffuf -w wordlist.txt:FUZZ -u http://IP/FUZZ`                                                                                         |
+| Extension Fuzzing  | `ffuf -w wordlist.txt:FUZZ -u http://IP/indexFUZZ`                                                                                    |
+| Recursive Fuzzing  | `ffuf -w wordlist.txt:FUZZ -u http://IP/blog/FUZZ -recursion -recursion-depth 1 -e .php -v`                                           |
+| Subdomain/VHost    | `ffuf -w wordlist.txt:FUZZ -u https://FUZZ.hackthebox.eu/`                                                                            |
+| VHost with Filter  | `ffuf -w wordlist.txt:FUZZ -u http://IP/ -H 'Host: FUZZ.domain' -fs xxx`                                                              |
+| GET Param Fuzzing  | `ffuf -w params.txt:FUZZ -u "http://IP/admin.php?FUZZ=key" -fs xxx`                                                                   |
 | POST Param Fuzzing | `ffuf -w params.txt:FUZZ -u "http://IP/admin.php" -X POST -d 'FUZZ=key' -H 'Content-Type: application/x-www-form-urlencoded' -fs xxx` |
-| Value Fuzzing | `ffuf -w ids.txt:FUZZ -u "http://IP/admin.php" -X POST -d 'id=FUZZ' -H 'Content-Type: ...' -fs xxx` |
-| Generate Sequence | `for i in $(seq 1 1000); do echo $i >> ids.txt; done` |
-| Add to /etc/hosts | `sudo sh -c 'echo "SERVER_IP academy.htb" >> /etc/hosts'` |
-| Test POST w/ curl | `curl http://IP/admin.php -X POST -d 'id=key' -H 'Content-Type: application/x-www-form-urlencoded'` |
+| Value Fuzzing      | `ffuf -w ids.txt:FUZZ -u "http://IP/admin.php" -X POST -d 'id=FUZZ' -H 'Content-Type: ...' -fs xxx`                                   |
+| Generate Sequence  | `for i in $(seq 1 1000); do echo $i >> ids.txt; done`                                                                                 |
+| Add to /etc/hosts  | `sudo sh -c 'echo "SERVER_IP academy.htb" >> /etc/hosts'`                                                                             |
+| Test POST w/ curl  | `curl http://IP/admin.php -X POST -d 'id=key' -H 'Content-Type: application/x-www-form-urlencoded'`                                   |
 
 ---
 

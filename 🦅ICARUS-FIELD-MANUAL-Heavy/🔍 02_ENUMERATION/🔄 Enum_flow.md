@@ -555,8 +555,10 @@ Service Exploitation Triage
 > sudo nmap -sn 192.168.1.0/24 -oA discovery
 >
 > # Full TCP scan with service-friendly timing; save all formats
-> sudo nmap -Pn -p- -T4 --reason -oA nmap_full_tcp <IP>
->
+> sudo nmap -Pn -p- --min-rate 2000 --reason -oA nmap_full_tcp <IP>
+> # use this command to make ports a var
+> ports=$(cat nmap_full_tcp.nmap | grep '^[0-9]' | cut -d '/' -f 1 | tr '\n' ',' | sed s/,$//)
+> 
 > # Target only discovered ports; add -sV and default scripts
 > sudo nmap -Pn -sC -sV --reason -p 22,80,443,445 -oA nmap_targeted <IP>
 >
@@ -568,7 +570,7 @@ Service Exploitation Triage
 >
 > # Show only open ports from grepable output
 > grep -E '/open/' nmap_full_tcp.gnmap
->
+>  
 > # TLS certificate, supported protocols and cipher suites
 > nmap -p 443 --script ssl-cert,ssl-enum-ciphers <IP>
 > openssl s_client -connect <IP>:443 -servername <HOSTNAME> -showcerts

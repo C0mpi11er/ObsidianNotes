@@ -110,6 +110,21 @@
       "ctime": 1791971719524,
       "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/📂 09_File_Inclusion.md",
       "title": "lfi"
+    },
+    {
+      "type": "file",
+      "ctime": 1792310642885,
+      "path": "CPTS-PREP-OFFSec/03_Network_and_System_Exploitation/databases/sql-injection-cheatsheet.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1792316692086,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/💉 11_SQL_Injection.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1792316979153,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🕸️ 03_Web_Shells.md"
     }
   ]
 }
