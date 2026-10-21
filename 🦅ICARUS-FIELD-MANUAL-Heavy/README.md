@@ -10,7 +10,7 @@
 4. [[10_Shells]]
 5. Linux/Windows PrivEsc
 6. [[🔄 00_Credential_Workflow]]
-7. [[🔄 00_WORKFLOW_CME]]
+7. [[🍘 CrackMapExec-Flow]]
 8. [[🔄 00_PIVOT_WORKFLOW]]
 9. Repeat enumeration on newly reachable hosts.
 10. Record evidence in [[02_Evidence]].
