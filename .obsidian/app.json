@@ -10,5 +10,6 @@
   "promptDelete": false,
   "openBehavior": "",
   "showLineNumber": false,
-  "showUnsupportedFiles": true
+  "showUnsupportedFiles": true,
+  "defaultViewMode": "preview"
 }

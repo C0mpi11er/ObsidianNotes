@@ -55,6 +55,62 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🔄 Enum_flow"
+            }
+          },
+          {
+            "id": "e749ce7a49f54d91",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/💉 11_SQL_Injection.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "💉 11_SQL_Injection"
+            }
+          },
+          {
+            "id": "d1f6593977b1f348",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PortSwigger_WebSecurity/SSTI/SSTI=========VulnCheck.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SSTI=========VulnCheck"
+            }
+          },
+          {
+            "id": "72798429a940f924",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🔄 00_Shell_Workflow"
+            }
+          },
+          {
+            "id": "e21316ed6bcd9e9b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔝LinPeas-Flow.md",
                 "mode": "preview",
                 "source": false
@@ -64,7 +120,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -232,8 +288,17 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "1d4e493dfaa5bae4",
+  "active": "e21316ed6bcd9e9b",
   "lastOpenFiles": [
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
+    "PortSwigger_WebSecurity/SSTI/SSTI=========VulnCheck.md",
+    "oscp.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/💉 11_SQL_Injection.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🌪️ 18Web_Application_Attacks_Fuff.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🔄 00_WEB_FLOW.md",
+    "CPTS-PREP-OFFSec/03_Network_and_System_Exploitation/databases/sql-injection-cheatsheet.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔝LinPeas-Flow.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔝WinPeas_Flow.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🍘 CrackMapExec-Flow.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🩸 Bloody-AD.md",
@@ -251,15 +316,6 @@
     "CPTS-PREP-OFFSec/04_Active_Directory/active-directory-enumeration-attacks/dcsync-attack.md",
     "CPTS-PREP-OFFSec/04_Active_Directory/active-directory-enumeration-attacks/cross-forest-trust-abuse-windows.md",
     "CPTS-PREP-OFFSec/04_Active_Directory/active-directory-enumeration-attacks/bleeding-edge-vulnerabilities.md",
-    "CPTS-PREP-OFFSec/04_Active_Directory/active-directory-enumeration-attacks/acl-abuse-tactics.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/POWER-VIEW/Enumerating Access Control List.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🍖 11_Kerberoasting.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🪙 Golden-Ticket.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/# 🪜 PrivEsc (Local).md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🪟 _Credentialed_Enum_Windows.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/Seting up BH Cli.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🪟 06_Windows_Credentials.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/📂 17_Share_Credentials.md",
     "New Folder/Icarus_Field_Manual/06_LINUX_PRIVESC",
     "New Folder/Icarus_Field_Manual/16_QUICK_REFERENCE",
     "New Folder/Icarus_Field_Manual/11_FILE_TRANSFER",
