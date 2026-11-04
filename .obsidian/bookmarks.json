@@ -95,13 +95,6 @@
     },
     {
       "type": "file",
-      "ctime": 1791896838827,
-      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
-      "subpath": "#Phase 4 — Expanded Field Notes & Missing Enumeration Paths",
-      "title": "Enumeration-Checklist"
-    },
-    {
-      "type": "file",
       "ctime": 1791971510828,
       "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🔄 00_WEB_FLOW.md"
     },
@@ -125,6 +118,11 @@
       "type": "file",
       "ctime": 1792316979153,
       "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🕸️ 03_Web_Shells.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1793619448281,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/📤 11_FILE_TRANSFER/🥷 08_LOLBins-FT.md"
     }
   ]
 }

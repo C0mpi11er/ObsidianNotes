@@ -392,7 +392,9 @@ You can copy and paste this directly into your vault!
 > [!note] 🔀 Pivot Enumeration (Ligolo-NG / SSH Tunnels)
 > 
 > ```bash
-> nmap -Pn -sS -sC -sV -p- --min-rate 1000 --max-retries 3 --open --disable-arp-ping <IP>
+> nmap -Pn -sS -p- --min-rate 200 --max-retries 2 --open --disable-arp-ping <IP>
+> # run for dicovered ports
+> nmap -Pn -sS -sC -sV -p <port1,port2,port3> --max-retries 2 --open --disable-arp-ping <IP>
 > ```
 > 
 > 💡 **Why this is modified:** Standard Layer-2 discoveries (like automated ARP sweeps) break down entirely across internal pivoting tooling. `--disable-arp-ping` forces raw Layer-3 scanning, preventing Nmap from inaccurately flagging an internal host as offline.
