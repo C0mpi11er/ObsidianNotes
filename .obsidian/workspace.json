@@ -41,16 +41,58 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linux Utils/NoteTaking CallOuts/CallOuts.md",
+                "file": "Linux Utils/COMMANDS/Dalfox.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dalfox"
+            }
+          },
+          {
+            "id": "cc081367e14f43e8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/📄 13_XXE.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CallOuts"
+              "title": "📄 13_XXE"
+            }
+          },
+          {
+            "id": "1f4756b3c378fbf3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🔄 00_Shell_Workflow"
+            }
+          },
+          {
+            "id": "c7c4ea230066f794",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🌉 10_PIVOTING/🔄 00_PIVOT_WORKFLOW.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🔄 00_PIVOT_WORKFLOW"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -97,7 +139,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "path:\"🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/POWER-VIEW/\"spn ",
+                "query": "path:\"🦅ICARUS-FIELD-MANUAL-Heavy/\"php ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -218,11 +260,27 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "fe7f0642be99a203",
+  "active": "c7c4ea230066f794",
   "lastOpenFiles": [
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🌉 10_PIVOTING/🔄 00_PIVOT_WORKFLOW.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🩸 Bloody-AD.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/Gotchas !!.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/📜 13_ACL_Abuse.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/📜 15_ADCS.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🩸 12_BloodHound.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/📄 13_XXE.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🎭 12_XSS.md",
+    "PortSwigger_WebSecurity/XSS/XSS===========Vuln-Check.md",
+    "oscp.md",
+    "Linux Utils/COMMANDS/Dalfox.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/💻 10_Command_Injection.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🔄 00_WEB_FLOW.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📜 Enum-Checklist.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🕵️ 01_Information_Gathering.md",
+    "Linux Utils/NoteTaking CallOuts/CallOuts.md",
     "test.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
-    "Linux Utils/NoteTaking CallOuts/CallOuts.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🕸️ 03_Web_Shells.md",
     "CPTS-PREP-OFFSec/00_Methodology_and_Reporting/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/6. Credentials.md",
     "CPTS-PREP-OFFSec/00_Methodology_and_Reporting/documentation-reporting/HTB_Academy_EXAMPLE/Inlanefreight Penetration Test/Evidence/Notes/7. Web Application Research.md",
@@ -230,22 +288,6 @@
     "CPTS-PREP-OFFSec/06_Privilege_Escalation/windows-priv-esc/weak-permissions.md",
     "CPTS-PREP-OFFSec/06_Privilege_Escalation/windows-priv-esc/vulnerable-services.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🛜 NXC.md",
-    "CPTS-PREP-OFFSec/04_Active_Directory/active-directory-enumeration-attacks/kerberos-double-hop-problem.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/POWER-VIEW/Enumerating AD-Users.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/POWER-VIEW/Enumarating Trust.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/POWER-VIEW/AD Enumeration Toolkit.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/💊 09_DLL_Hijacking.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🚧 _Kerberos_double_hop_issue.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/📂 13_SeTakeOwnership.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/🛡️ 14_UAC.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/📜 Log-Read.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/HyperV-Admins.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/👑 17_BuiltIn_Groups.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 01_Users_interaction.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🏢 19 — Citrix & Kiosk Breakout.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ 03_Privileges.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/🔓 08_Weak_Service_Permissions.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/⚙️ 04_Services.md",
     "New Folder/Icarus_Field_Manual/06_LINUX_PRIVESC",
     "New Folder/Icarus_Field_Manual/16_QUICK_REFERENCE",
     "New Folder/Icarus_Field_Manual/11_FILE_TRANSFER",
