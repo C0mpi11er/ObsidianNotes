@@ -55,7 +55,7 @@ difficulty: intermediate
 > sudo nmap -Pn -p- --reason -T3 <IP> -oA scans/tcp_full 
 > 
 > # 3. Extract ports into a variable for targeted scanning
-> ports=$(cat scans/tcp_full.gnmap | grep '^[0-9]' | cut -d '/' -f 1 | tr '\n' ',' | sed 's/,$//')
+> ports=$(cat scans/tcp_full.nmap | grep '^[0-9]' | cut -d '/' -f 1 | tr '\n' ',' | sed 's/,$//')
 > 
 > # 4. Targeted service/version scan on discovered ports ONLY
 > sudo nmap -Pn -sC -sV --reason -p $ports <IP> -oA scans/tcp_services
