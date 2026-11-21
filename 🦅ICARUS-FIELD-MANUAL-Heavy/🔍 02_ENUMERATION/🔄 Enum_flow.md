@@ -48,6 +48,9 @@ difficulty: intermediate
 
 > [!EXAMPLE] 🛠️ **Host Discovery & Full TCP Scan**
 > ```bash
+> # 0. make dir to make things org
+>  mkdir -p {scans,loot,web,creds,exploits,screenshots,notes}
+> 
 > # 1. Discover live hosts on an authorised lab subnet
 > sudo nmap -sn <SUBNET> -oA scans/discovery
 > 
