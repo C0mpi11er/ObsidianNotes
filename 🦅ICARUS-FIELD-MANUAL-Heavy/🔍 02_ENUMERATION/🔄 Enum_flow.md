@@ -46,6 +46,62 @@ difficulty: intermediate
 > [!ABSTRACT] 🌐 **Phase Objective**  
 > Map the attack surface comprehensively. Speed is secondary to completeness. If a scan is suspiciously empty, check routing/VPN, target reachability, and firewall filtering before assuming no ports are open.
 
+#make cherry tree structuer
+```
+cat > ~/Pentest-Campaign.txt <<'EOF'
+00 - Engagement & Scope
+01 - Reconnaissance
+ Domains & Subdomains
+ DNS & WHOIS
+ OSINT
+ IP Addresses
+02 - Enumeration
+ Hosts & Ports
+ Services
+ Web Applications
+ Directories & Endpoints
+ Technologies
+03 - Credentials & Secrets
+ User Credentials
+ Hashes & Tokens
+ API Keys & Secrets
+ Service Accounts
+04 - Vulnerabilities
+ Critical
+ High
+ Medium
+ Low
+ Informational
+05 - Exploitation
+ Initial Access
+ Privilege Escalation
+ Lateral Movement
+ Impact Validation
+06 - Attack Chains
+ Attack Path 01
+ Attack Path 02
+ Business Impact
+07 - Evidence
+ Screenshots
+ Requests & Responses
+ Tool Output
+ Evidence Index
+08 - Findings & Remediation
+ Finding Register
+ Root Cause
+ Recommendations
+09 - Report
+ Executive Summary
+ Technical Findings
+ Conclusion
+10 - Retesting
+ Fixed
+ Unresolved
+ Retest Evidence
+EOF
+```
+
+
 > [!EXAMPLE] 🛠️ **Host Discovery & Full TCP Scan**
 > ```bash
 > # 0. make dir to make things org
@@ -56,6 +112,8 @@ difficulty: intermediate
 > 
 > # 2. Full TCP scan: all 65,535 ports (Use -T3 for stability)
 > sudo nmap -Pn -p- --reason -T3 <IP> -oA scans/tcp_full 
+> # faster check for labs 
+> nmap -p- --min-rate 1000 -T4 -Pn <target> -oA scans/tcp_all
 > 
 > # 3. Extract ports into a variable for targeted scanning
 > ports=$(cat scans/tcp_full.nmap | grep '^[0-9]' | cut -d '/' -f 1 | tr '\n' ',' | sed 's/,$//')

@@ -148,6 +148,7 @@ nxc ldap <target> -u <u> -p <p> --query '(sAMAccountName=targetuser)' 'sAMAccoun
 nxc smb <target> -u <u> -p <p> --get-file '\\path\\to\\remote.txt' './local.txt' # Get files
 nxc smb <target> -u <u> -p <p> --put-file './test.txt' '\\Windows\\Temp\\test.txt' # Put files (Test only)
 nxc smb <target> -u <u> -p <p> -M spider_plus -o EXCLUDE_DIR=IPC$,print$,NETLOGON,SYSVOL
+#add -o DOWNLOAD_FLAG=True to download files
 ```
 
 > [!WARNING] The "Firehose" Problem

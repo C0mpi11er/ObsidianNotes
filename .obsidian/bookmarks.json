@@ -55,74 +55,1055 @@
       "subpath": "#🔎 UNIVERSAL ENUMERATION FRAMEWORK"
     },
     {
-      "type": "folder",
-      "ctime": 1790603957435,
-      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS"
-    },
-    {
-      "type": "file",
-      "ctime": 1791279798911,
-      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🍘 CrackMapExec-Flow.md",
-      "subpath": "#CrackMapExec (CME) — The Ultimate Lateral Movement Field Manual"
-    },
-    {
-      "type": "file",
-      "ctime": 1791295793447,
-      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
-      "subpath": "#Phase 2 – Service Enumeration & Exploitation",
-      "title": "Enum-Flow"
-    },
-    {
-      "type": "file",
-      "ctime": 1791804974031,
-      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/📤 11_FILE_TRANSFER/🔄 _FT_Flow00.md"
-    },
-    {
-      "type": "file",
-      "ctime": 1791812285537,
-      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🌪️ 18Web_Application_Attacks_Fuff.md"
-    },
-    {
-      "type": "file",
-      "ctime": 1791812500321,
-      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md"
-    },
-    {
-      "type": "file",
-      "ctime": 1791896778562,
-      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
-      "title": "Enum-Flow-Check"
-    },
-    {
-      "type": "file",
-      "ctime": 1791971510828,
-      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🔄 00_WEB_FLOW.md"
-    },
-    {
-      "type": "file",
-      "ctime": 1791971719524,
-      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/📂 09_File_Inclusion.md",
-      "title": "lfi"
-    },
-    {
-      "type": "file",
-      "ctime": 1792310642885,
-      "path": "CPTS-PREP-OFFSec/03_Network_and_System_Exploitation/databases/sql-injection-cheatsheet.md"
-    },
-    {
-      "type": "file",
-      "ctime": 1792316692086,
-      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/💉 11_SQL_Injection.md"
-    },
-    {
       "type": "file",
       "ctime": 1792316979153,
       "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🕸️ 03_Web_Shells.md"
     },
     {
       "type": "file",
-      "ctime": 1793619448281,
-      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/📤 11_FILE_TRANSFER/🥷 08_LOLBins-FT.md"
+      "ctime": 1795873927162,
+      "path": "CPTS-CheatSheet-Commands.md"
+    },
+    {
+      "type": "group",
+      "ctime": 1795873986612,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1795874014838,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/🌽 16_Kernel.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874022472,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/⚙️ 04_Services.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874031951,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/💊 09_DLL_Hijacking.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874038543,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/🛡️ 14_UAC.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874045446,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/🔓 08_Weak_Service_Permissions.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874053719,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/🎭 11_SeImpersonate.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874059503,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/🐛 12_SeDebug.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874064206,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/📂 13_SeTakeOwnership.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874074967,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/👑 17_BuiltIn_Groups.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874082303,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/HyperV-Admins.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874087159,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/🌐 Dns-Admins.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874091750,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/📜 Log-Read.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874097254,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/🗄️ Server-OPs.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874101911,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/🖨️ Print-Ops.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874213399,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🦖 End-Life/🖥️ Windows-Desktop.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874218510,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🦖 End-Life/🦖 Legacy-Os.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874225399,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🦖 End-Life/🗄️ Windows-Server.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874235856,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ 03_Privileges.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874241470,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎲 18_Miscellaneous.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874248447,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🏢 19 — Citrix & Kiosk Breakout.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874254847,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 01_Users_interaction.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874266032,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/📜 Windows Privilege Escalation Checklist.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874703719,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔝WinPeas_Flow.md"
+        }
+      ],
+      "title": "Win-priv-esc"
+    },
+    {
+      "type": "group",
+      "ctime": 1795874296555,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1795874315055,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/🔑 15_Credentials.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874323758,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/📄 Credentials(other-files).md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874329974,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/🕵️ Credentials(Advanced).md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874337630,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/💊 Pillaging.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875811998,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🪟 06_Windows_Credentials.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875849070,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🪟 19_Windows-PAsswords.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875865767,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/📂 17_Share_Credentials.md"
+        }
+      ],
+      "title": "Win-Cred-Hunt"
+    },
+    {
+      "type": "group",
+      "ctime": 1795874388651,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1795874411062,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/⚙️ Internal-Based-PrivEsc/🌽 14_Kernel.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874417542,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/⚙️ Internal-Based-PrivEsc/🐍 09_Py_Library_Hijacking.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874422983,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/⚙️ Internal-Based-PrivEsc/📦 _Shared_Object_Hijacking.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874428431,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/⚙️ Internal-Based-PrivEsc/🔗 _Shared_Lib.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874440759,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🌍 Env-privEsc/⛓️ 18_Restricted_Shells.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874450702,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🌍 Env-privEsc/🃏 11_Wildcards.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874456270,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🌍 Env-privEsc/🛣️ 08_Path_Hijacking.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874473841,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔄 Svc-PrivEsc/☸️ 17_Kubernetes(k8).md.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874479526,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔄 Svc-PrivEsc/⚙️ 05_Services.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874484097,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔄 Svc-PrivEsc/🎲 19_Miscellaneous.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874489135,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔄 Svc-PrivEsc/🐳 15_Docker.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874494334,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔄 Svc-PrivEsc/📜 10_Logrotate.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874499287,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔄 Svc-PrivEsc/📦 16_LXD.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874504248,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔄 Svc-PrivEsc/⏰ 04_Cron.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874515382,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/⚙️ Service-Internal-Enum.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874565000,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/⚡ 00_QUICK_ENUM.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874581383,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🧨 0-Days-LinPeas/👮 13_Polkit.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874586623,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🧨 0-Days-LinPeas/_Sudo_CVE.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874599128,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🧨 0-Days-LinPeas/🚰 _Dirty_Pipe.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874606256,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🧨 0-Days-LinPeas/🧱 20_Netfiltter.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874616742,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc/🆔 02_SUID.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874621766,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc/🦸 01_SudoRights Abuse.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874628552,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc/👥 _Groups.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874637950,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc/🧢 03_Capabilities.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874658535,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔝LinPeas-Flow.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874669729,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ 12_Hardening_linux.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795874678174,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/📜  Linux Privilege Escalation Checklist.md"
+        }
+      ],
+      "title": "Lin-pri-esc"
+    },
+    {
+      "type": "group",
+      "ctime": 1795874536923,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1795874573175,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/🕵️ Credential Hunting — Privilege Escalation & Lateral Movement.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875941990,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🐧 05_Linux_Credentials.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795876011415,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🌐 16_Network_Credentials.md"
+        }
+      ],
+      "title": "Lin-Cred-Hunt"
+    },
+    {
+      "type": "file",
+      "ctime": 1795875066743,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
+      "title": "Reverse-Shells"
+    },
+    {
+      "type": "group",
+      "ctime": 1795875156588,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1795875179046,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🛜 NXC.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875214143,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/💯 Core-AD-Attacks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875221903,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🔏 Persistence.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875230238,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/# 🪜 PrivEsc (Local).md"
+        },
+        {
+          "type": "group",
+          "ctime": 1795875328813,
+          "items": [
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🩸 _Bleeding_Edge_Vuln.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/💯 Core-AD-Attacks.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🔏 Persistence.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/# 🪜 PrivEsc (Local).md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🚶‍♂️➡️🚶‍♀️Pivoting.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🥈 Silver Ticket.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🪙 Golden-Ticket.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🩸 12_BloodHound.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🔭 AD-General-Enumeration.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🎫 AD-Core-Concepts.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/⚡ 0_AD_QUICKSTART.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🌳 19_Trusts Linux.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🌲 _Xross_Forest_Abuse.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🌲 _Xross_Forest_Abuse Linux.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🌳 19_Trusts.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🍖 10_ASREP_Roasting.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🍖 11_Kerberoasting.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🎫 08_Kerberos.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🍖 11_Kerberoasting Linux.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🐧 _Crediatialed_enum_linux.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/👥 03_Group_Enumeration.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/👥 02_User_Enumeration.md.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/💦 09_Password_Spraying Linux.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/💦 09_Password_Spraying.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🌿 _living_of_land.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/📂 05_SMB.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/📖 07_LDAP.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/📜 04_Pass-Pol_Enumeration.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/📖 _Trust_primer.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/📜 13_ACL_Abuse.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/📜 15_ADCS.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🔄 20_DCSync.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/📜 AD-Checklist.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🔄 00-AD-Flow.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/📞 06_RPC.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🕸️ 16_LLMNR_NBTNS Linux.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🚧 _Kerberos_double_hop_issue.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🕸️ 16_LLMNR_NBTNS.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🛡️ _Security_clt_enum.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🤝 14_Delegation.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875324942,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🪟 _Credentialed_Enum_Windows.md"
+            }
+          ],
+          "title": "28 November 2026 15:15"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875628575,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🩸 Bloody-AD.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875649271,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/⚡ Power-View-Flow.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875655415,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🎫  Certpy.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875661215,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🎫  Certipy Quick Ref.md"
+        },
+        {
+          "type": "folder",
+          "ctime": 1795875727878,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/POWER-VIEW"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875781351,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🧂 13_Pass_The_Hash.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875896817,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/📜 15_Pass_The_Certificate.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875949758,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🎟️ 14_Pass_The_Ticket.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875960199,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🏰 12_NTDS.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875968255,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🎫 14_Pass_The_Ticket_Linux.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795876182679,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🍘 CrackMapExec-Flow.md"
+        }
+      ],
+      "title": "Active-Dir"
+    },
+    {
+      "type": "group",
+      "ctime": 1795875352580,
+      "items": [
+        {
+          "type": "group",
+          "ctime": 1795875393363,
+          "items": [
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🔄 17_HTTP_Verb_Tampering.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/GraphQl/GraphQL Vulnerability Prevention & Hardening.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/GraphQl/GraphQL Mutations & Privilege Escalation.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/GraphQl/GraphQL DoS & Batching Attacks.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/GraphQl/Injection Attacks in GraphQL (SQLi & XSS).md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/GraphQl/# GraphQL IDOR & Broken Authorization.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/GraphQl/Discovery.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🎭 12_XSS.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🌪️ 18Web_Application_Attacks_Fuff.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/💉 11_SQL_Injection.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/📂 09_File_Inclusion.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/📄 13_XXE.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/💻 10_Command_Injection.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/📤 08_File_Upload.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🔄 00_WEB_FLOW.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🔢 14_IDOR.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875386838,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🕵️ 01_Information_Gathering.md"
+            }
+          ],
+          "title": "28 November 2026 15:16"
+        }
+      ],
+      "title": "Web-Attacks"
+    },
+    {
+      "type": "group",
+      "ctime": 1795875422988,
+      "items": [
+        {
+          "type": "group",
+          "ctime": 1795875441781,
+          "items": [
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/🦊 GitLab.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/💉 Ldap-Injection.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/❄️ Cold-Fusion.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/🎩 Jenkins.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/🎫 osTicket Attacks.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/🐈 TOmcat.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/🌐 Thick Client Exploitation (Web Vulnerabilities).md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/👻 Splunk.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/📝 WordPress.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/📦 Other-Wild-Apps.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/💧 Drupal.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/📈 PRTG.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/🔠 IIS_Tilde.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/🖥️ Thick-Client-Att&Creds.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795875438382,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/🟢 Joomla.md"
+            }
+          ],
+          "title": "28 November 2026 15:17"
+        }
+      ],
+      "title": "Web-Apps"
+    },
+    {
+      "type": "group",
+      "ctime": 1795875478797,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1793619448281,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/📤 11_FILE_TRANSFER/🥷 08_LOLBins-FT.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875508231,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/📤 11_FILE_TRANSFER/🪟 02_Windows.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875514735,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/📤 11_FILE_TRANSFER/🐧 01_Linux.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875539231,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/📤 11_FILE_TRANSFER/🔄 _FT_Flow00.md"
+        }
+      ],
+      "title": "File-Transfer"
+    },
+    {
+      "type": "file",
+      "ctime": 1795875571367,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🌉 10_PIVOTING/🗺️ 01_Network_Discovery.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1795875580926,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🌉 10_PIVOTING/🔄 00_PIVOT_WORKFLOW.md"
+    },
+    {
+      "type": "group",
+      "ctime": 1795875601621,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1795875614383,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🕵️ John.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875623038,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🐈 09_Hashcat.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875765215,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🗝️ 04_Hash_Cracking(John).md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875888374,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🔓 18_Cracking_Protected-Files.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875911622,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/📚 21_common_world_list.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795875923848,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🐈 04_Hash_Cracking(HASHCAT).md"
+        }
+      ],
+      "title": "Crackers"
+    },
+    {
+      "type": "file",
+      "ctime": 1795875639839,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/💣 Popular-Exploits.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1795875685854,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🗝️ SSH Keys HOOPS.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1795875689838,
+      "path": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🗜️TAR.md"
+    },
+    {
+      "type": "group",
+      "ctime": 1795876061500,
+      "items": [
+        {
+          "type": "group",
+          "ctime": 1795876080357,
+          "items": [
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🛢️ 10_MSSQL.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📂 07_SMB.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📜 Enum-Checklist.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🛢️ Redis.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🌐 15_HTTP.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/💻 14_WinRM.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🐬 11_MySQL.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📊 04_SNMP.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📁 01_FTP.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📖 09_LDAP.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📧 03_SMTP.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔐 02_SSH.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📞 08_RPC.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🖥️ 06_IPMI.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🖥️ 13_RDP.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔴 12_Oracle.md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795876077302,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🗄️ 05_NFS.md"
+            }
+          ],
+          "title": "28 November 2026 15:27"
+        }
+      ],
+      "title": "Enum"
+    },
+    {
+      "type": "group",
+      "ctime": 1795876101461,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1795876126295,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🐧 05_PsExec.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795876139453,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🖥️ 03_RDP.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795876147727,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🖥️03RDesktop.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795876169495,
+          "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🧙‍♂️ 04_WMIexec.md"
+        }
+      ],
+      "title": "Lateral-Move-Logins"
+    },
+    {
+      "type": "file",
+      "ctime": 1795876982008,
+      "path": "Ports-ref.md"
     }
   ]
 }

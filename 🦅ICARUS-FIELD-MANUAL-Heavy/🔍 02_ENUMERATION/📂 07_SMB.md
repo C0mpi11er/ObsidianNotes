@@ -23,7 +23,10 @@ Exploit misconfigured Samba/Windows shares to access sensitive data, enumerate d
 
 ```bash
 # Nmap Service & Script Scan
-nmap -p 139,445 --script smb-os-discovery,smb-enum-shares,smb-vuln-ms17-010,smb-vuln-cve2017-7494 -sV <TARGET_IP> -oA smb_enum
+sudo nmap -p 139,445 \
+--script smb-os-discovery,smb-enum-shares,smb-vuln-ms17-010,smb-vuln-cve-2017-7494 \
+-sV 10.129.106.82 \
+-oA scans/smb_enum
 
 # CrackMapExec (Fast Overview)
 crackmapexec smb <TARGET_IP> --shares -u '' -p ''
