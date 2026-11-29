@@ -1104,6 +1104,35 @@
       "type": "file",
       "ctime": 1795876982008,
       "path": "Ports-ref.md"
+    },
+    {
+      "type": "group",
+      "ctime": 1795928604209,
+      "items": [
+        {
+          "type": "group",
+          "ctime": 1795928643346,
+          "items": [
+            {
+              "type": "file",
+              "ctime": 1795928639476,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum/🧭 Enum(Situation-Aware).md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795928639476,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum/⚙️ Enum(Process-com).md"
+            },
+            {
+              "type": "file",
+              "ctime": 1795928639476,
+              "path": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum/⚡ 00_QUICK_ENUM.md"
+            }
+          ],
+          "title": "29 November 2026 06:03"
+        }
+      ],
+      "title": "Win-Priv-Esc-Enum"
     }
   ]
 }

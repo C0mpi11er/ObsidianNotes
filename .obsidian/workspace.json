@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/📂 09_File_Inclusion.md",
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "📂 09_File_Inclusion"
+              "title": "🔄 00_Shell_Workflow"
             }
           },
           {
@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ports-ref.md",
-                "mode": "source",
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🩸 _Bleeding_Edge_Vuln.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ports-ref"
+              "title": "🩸 _Bleeding_Edge_Vuln"
             }
           },
           {
@@ -105,8 +105,7 @@
               "title": "🛜 NXC"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -140,7 +139,7 @@
             "state": {
               "type": "bookmarks",
               "state": {
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-bookmark",
@@ -153,8 +152,8 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "path:\"🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/\"inve ",
-                "matchingCase": false,
+                "query": "",
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -275,34 +274,34 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "b38db3e963442622",
+  "active": "2ff46458f67857f0",
   "lastOpenFiles": [
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/📂 09_File_Inclusion.md",
+    "oscp.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🩸 _Bleeding_Edge_Vuln.md",
+    "Linux Utils/COMMANDS/MSVenom-Payloads===========Commands.md",
+    "Linux Utils/COMMANDS/MSFConsole-Search=======COMMANDS.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🕸️ 16_LLMNR_NBTNS.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/# 🪜 PrivEsc (Local).md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/📂 17_Share_Credentials.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/🕵️ Credentials(Advanced).md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/💊 Pillaging.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/📄 Credentials(other-files).md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🪟 06_Windows_Credentials.md",
     "CPTS-CheatSheet-Commands.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔝WinPeas_Flow.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/🔑 15_Credentials.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🪟 19_Windows-PAsswords.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum/⚡ 00_QUICK_ENUM.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum/⚙️ Enum(Process-com).md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/📜 Windows Privilege Escalation Checklist.md",
     "Ports-ref.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🧙‍♂️ 04_WMIexec.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🎫 08_Pass_The_Ticket.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🧂 07_Pass_The_Hash.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🖥️03RDesktop.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🖥️ 03_RDP.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/📜 09_Pass_The_Certificate.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🐧 05_PsExec.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📂 07_SMB.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📊 04_SNMP.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🛢️ 10_MSSQL.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🌐 16_Network_Credentials.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🎫 14_Pass_The_Ticket_Linux.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🏰 12_NTDS.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🎟️ 14_Pass_The_Ticket.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🐧 05_Linux_Credentials.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/💦 02_Password_Spraying.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/📚 21_common_world_list.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/📜 15_Pass_The_Certificate.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🔓 18_Cracking_Protected-Files.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🕵️ 01_Credential_Hunting.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/📂 17_Share_Credentials.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🪟 19_Windows-PAsswords.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🪟 06_Windows_Credentials.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🧂 13_Pass_The_Hash.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/GraphQl",
     "New Folder/Icarus_Field_Manual/06_LINUX_PRIVESC",
     "New Folder/Icarus_Field_Manual/16_QUICK_REFERENCE",
