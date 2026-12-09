@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/17_REPORTING/Report Method explanation.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "🔄 00_Shell_Workflow"
+              "title": "Report Method explanation"
             }
           },
           {
@@ -163,12 +163,11 @@
               "title": "Search"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 376.5
+    "width": 372.150390625
   },
   "right": {
     "id": "c12504f04b728176",
@@ -274,44 +273,44 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "2ff46458f67857f0",
+  "active": "ef74286d02297a67",
   "lastOpenFiles": [
-    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/📂 09_File_Inclusion.md",
-    "oscp.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🩸 _Bleeding_Edge_Vuln.md",
-    "Linux Utils/COMMANDS/MSVenom-Payloads===========Commands.md",
-    "Linux Utils/COMMANDS/MSFConsole-Search=======COMMANDS.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🕸️ 16_LLMNR_NBTNS.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/# 🪜 PrivEsc (Local).md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/📂 17_Share_Credentials.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/🕵️ Credentials(Advanced).md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/💊 Pillaging.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/📄 Credentials(other-files).md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🪟 06_Windows_Credentials.md",
-    "CPTS-CheatSheet-Commands.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔝WinPeas_Flow.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/🔑 15_Credentials.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🪟 19_Windows-PAsswords.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum/⚡ 00_QUICK_ENUM.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum/⚙️ Enum(Process-com).md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/📜 Windows Privilege Escalation Checklist.md",
-    "Ports-ref.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🧙‍♂️ 04_WMIexec.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🎫 08_Pass_The_Ticket.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🧂 07_Pass_The_Hash.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🖥️03RDesktop.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🖥️ 03_RDP.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/GraphQl",
-    "New Folder/Icarus_Field_Manual/06_LINUX_PRIVESC",
-    "New Folder/Icarus_Field_Manual/16_QUICK_REFERENCE",
-    "New Folder/Icarus_Field_Manual/11_FILE_TRANSFER",
-    "New Folder/Icarus_Field_Manual/13_POST_EXPLOITATION",
-    "New Folder/Icarus_Field_Manual/01_RECON",
-    "New Folder/Icarus_Field_Manual/10_PIVOTING",
-    "New Folder/Icarus_Field_Manual/12_SHELLS_PAYLOADS",
-    "New Folder/Icarus_Field_Manual/08_ACTIVE_DIRECTORY",
-    "New Folder/Icarus_Field_Manual/17_REPORTING",
+    "PortSwigger_WebSecurity/🍃 NoSQL-Injection/🍃 NoSQL-Injection.md",
+    "PortSwigger_WebSecurity/🍃 NoSQL-Injection",
+    "PortSwigger_WebSecurity/🔑 Authentication/🔑 Authentication.md",
+    "PortSwigger_WebSecurity/🔑 Authentication",
+    "PortSwigger_WebSecurity/🧠 Business-Logic/🧠 Business-Logic.md",
+    "PortSwigger_WebSecurity/🧠 Business-Logic",
+    "PortSwigger_WebSecurity/🎭 CSRF/🎭 CSRF.md",
+    "PortSwigger_WebSecurity/🎭 CSRF",
+    "PortSwigger_WebSecurity/🧪 Prototype-Pollution/🧪 Prototype-Pollution.md",
+    "PortSwigger_WebSecurity/🧬 Insecure-Deserialization/🧬 Insecure-Deserialization.md",
+    "PortSwigger_WebSecurity/🧦 WebSockets/🧦 WebSockets.md",
+    "PortSwigger_WebSecurity/🛰️ SSRF/🛰️ SSRF.md",
+    "PortSwigger_WebSecurity/🚬 HTTP-Request-Smuggling/🚬 HTTP-Request-Smuggling.md",
+    "PortSwigger_WebSecurity/🚪 Access-Control/🚪 Access-Control-&-IDOR.md",
+    "PortSwigger_WebSecurity/🖱️ Clickjacking/🖱️ Clickjacking.md",
+    "PortSwigger_WebSecurity/🖨️ SSTI/🖨️ SSTI.md",
+    "PortSwigger_WebSecurity/🕵️ Information-Disclosure/🕵️ Information-Disclosure.md",
+    "PortSwigger_WebSecurity/📊 GraphQL/📊 GraphQL.md",
+    "PortSwigger_WebSecurity/🔓 OAuth/🔓 OAuth.md",
+    "PortSwigger_WebSecurity/🔌 API/🔌 API-Testing.md",
+    "PortSwigger_WebSecurity/📤 File-Upload/📤 File-Upload.md",
+    "PortSwigger_WebSecurity/📄 XXE/📄 XXE.md",
+    "PortSwigger_WebSecurity/📂 Path-Traversal/📂 Path-Traversal.md",
+    "PortSwigger_WebSecurity/💻 Command-Injection/💻 Command-Injection.md",
+    "PortSwigger_WebSecurity/💉 SQL-Injection/💉 SQL-Injection.md",
+    "PortSwigger_WebSecurity/🏠 HTTP-Host-Header/🏠 HTTP-Host-Header-Attacks.md",
+    "PortSwigger_WebSecurity/🏁 Race-Conditions/🏁 Race-Conditions.md",
+    "PortSwigger_WebSecurity/🎯 XSS/🎯 XSS.md",
+    "PortSwigger_WebSecurity/🌐 CORS/🌐 CORS.md",
+    "PortSwigger_WebSecurity/🎫 JWT/🎫 JWT.md",
+    "PortSwigger_WebSecurity/🧬 Insecure-Deserialization",
+    "PortSwigger_WebSecurity/🧪 Prototype-Pollution",
+    "PortSwigger_WebSecurity/🧦 WebSockets",
+    "PortSwigger_WebSecurity/🛰️ SSRF",
+    "PortSwigger_WebSecurity/🚬 HTTP-Request-Smuggling",
+    "PortSwigger_WebSecurity/🚪 Access-Control",
     "PivotingandTunnelingVisualized.gif",
     "Pasted image 20260511073214.png",
     "Pasted image 20260425112326.png",
