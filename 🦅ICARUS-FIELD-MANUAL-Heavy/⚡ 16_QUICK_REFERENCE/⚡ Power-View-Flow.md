@@ -346,13 +346,13 @@ AD ENUMERATION FLOW
 | **Add to group** | `Add-DomainGroupMember -Identity 'Group' -Members 'User'` |
 | **Find interesting ACLs** | `Find-InterestingDomainAcl -ResolveGUIDs` |
 | **Check object ACL** | `Get-DomainObjectAcl -Identity <Target> -ResolveGUIDs` |
-| **Add fake SPN (Stealth)** | `Set-DomainObject -Identity <User> -Set @{'serviceprincipalname'='fake/spn'}` |
+| **Add fake SPN (Stealth)** | `Set-DomainObject -Identity forend -Set @{'serviceprincipalname'='fake/spn'}` |
 | **Map trusts** | `Get-DomainTrustMapping` |
 | **Find foreign users** | `Get-DomainForeignGroupMember` |
 | **Find local admin access** | `Find-LocalAdminAccess` |
-| **Resolve SID** | `Convert-SidToName <SID>` |
-| **List shares** | `Get-NetShare -ComputerName <TARGET>` |
-| **Check share ACL** | `Get-PathAcl "\\<TARGET>\<SHARE>"` |
+| **Resolve SID** | `Convert-SidToName S-1-5-21-3842939050-3880317879-2865463114` |
+| **List shares** | `Get-NetShare -ComputerName 172.16.5.25` |
+| **Check share ACL** | `Get-PathAcl "\\172.16.5.25\<SHARE>"` |
 
 ---
 

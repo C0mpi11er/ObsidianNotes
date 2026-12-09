@@ -194,7 +194,7 @@ OSTICKET ATTACK CHAIN
 | Public Ticket Path | `/open.php` |
 | Common Default Creds | `admin:admin`, `osticket:osticket` |
 | Search Keywords | `password`, `temp`, `reset`, `vpn`, `wifi`, `credential` |
-| Password Spraying | `netexec smb <IP> -u users.txt -p passwords.txt --no-bruteforce` |
+| Password Spraying | `netexec smb 172.16.5.25 -u users.txt -p passwords.txt --no-bruteforce` |
 | Subdomain Enum | `amass enum -d target.com \| grep -i "support"` |
 
 ---

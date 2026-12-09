@@ -2,7 +2,7 @@
 
 ---
 
-> [!info] 🧩 Core Concept: PowerView vs. SharpView
+> [!INFO] 🧩 Core Concept: PowerView vs. SharpView
 >
 > **PowerView**: Legacy PowerShell AD enumeration tool. Highly monitored by modern EDRs. Outputs native PowerShell objects (easy to pipe/filter).
 > **SharpView**: Modern .NET (C#) port of PowerView. Much more stealthy. Outputs **strings**, meaning you cannot easily use `Select-Object` to filter results.
@@ -14,7 +14,7 @@
 
 ---
 
-> [!tip] 🔧 Misc Helper Functions
+> [!TIP] 🔧 Misc Helper Functions
 >
 > Useful for translating data or preparing for specific attacks (like AS-REP Roasting).
 >
@@ -34,7 +34,7 @@
 
 ---
 
-> [!info] 🌐 Domain / LDAP Enumeration
+> [!INFO] 🌐 Domain / LDAP Enumeration
 >
 > The bread and butter of AD mapping. Used to understand the layout of users, computers, and structure.
 >
@@ -57,7 +57,7 @@
 
 ---
 
-> [!tip] 📜 Group Policy Object (GPO) Enumeration
+> [!TIP] 📜 Group Policy Object (GPO) Enumeration
 >
 > GPOs dictate security rules. Misconfigurations here are a goldmine for privilege escalation.
 >
@@ -76,7 +76,7 @@
 
 ---
 
-> [!info] 💻 Computer Enumeration Functions
+> [!INFO] 💻 Computer Enumeration Functions
 >
 > Used to gather intel on specific local machines rather than the whole domain.
 >
@@ -91,7 +91,7 @@
 
 ---
 
-> [!tip] 🕸️ Threaded 'Meta'-Functions (Automated Hunting)
+> [!TIP] 🕸️ Threaded 'Meta'-Functions (Automated Hunting)
 >
 > Scans the *entire domain* for specific conditions, saving you from manual checks.
 >
@@ -111,7 +111,7 @@
 
 ---
 
-> [!info] 🌍 Domain Trust Functions
+> [!INFO] 🌍 Domain Trust Functions
 >
 > Used in larger environments to find bridges between different domains or forests for lateral movement.
 >
@@ -126,14 +126,14 @@
 
 ---
 
-> [!warning] 🚫 Operational Security (OpSec) Warning
+> [!WARNING] 🚫 Operational Security (OpSec) Warning
 >
 > **Token Impersonation**: PowerView can temporarily run commands as another user without spawning a new process (`Invoke-UserImpersonation`). 
 > ⚠️ **Risk**: This *still generates a Windows logon event*. If you impersonate a high-value target (like a Domain Admin), it will likely trigger security alerts.
 
 ---
 
-> [!info] 🔌 HTB Lab Connection Syntax
+> [!INFO] 🔌 HTB Lab Connection Syntax
 >
 > Use `xfreerdp` to connect to the Active Directory lab targets.
 >
@@ -147,7 +147,7 @@
 
 # 🧠 Mental Model
 
-> [!quote] 🎯 Think Like This
+> [!QUOTE] 🎯 Think Like This
 >
 > ```text
 > Initial Access → Map Domain (LDAP) → Find Weak Users/Shares → Check Local Admin → Lateral Movement

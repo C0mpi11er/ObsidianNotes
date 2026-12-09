@@ -5,7 +5,7 @@
 >
 > **FLOW:** PREPARE INTERFACE → START RESPONDER (Active/Passive) → CAPTURE TRAFFIC → EXTRACT HASHES → CRACK OFFLINE → PIVOT
 >
-> **PRIMARY CHECKS:** `responder -I <interface> -wf` → `/usr/share/responder/logs/` → `hashcat -m 5600`
+> **PRIMARY CHECKS:** `responder -I ens224 -wf` → `/usr/share/responder/logs/` → `hashcat -m 5600`
 >
 > **GOAL:** Poison LLMNR/NBT-NS broadcasts to intercept and capture NTLMv2 challenge/response hashes from legitimate users, enabling offline cracking and initial domain foothold.
 
@@ -102,7 +102,7 @@ sudo responder -I ens224 -wf &
 
 > [!CHECK]  
 > **Key Responder Flags:**
-> - `-I <interface>`: Required. Specifies the network interface.
+> - `-I ens224`: Required. Specifies the network interface.
 > - `-A`: Analyze mode. Passive listening only (no spoofing).
 > - `-w`: Start WPAD rogue proxy server (highly effective for capturing HTTP traffic).
 > - `-f`: Enable fingerprinting (OS version detection).

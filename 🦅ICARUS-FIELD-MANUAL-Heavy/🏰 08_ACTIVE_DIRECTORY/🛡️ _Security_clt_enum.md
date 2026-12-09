@@ -233,7 +233,7 @@ After identifying a bypass or extracting credentials:
 
 # 2. Verify LAPS credential validity
 # Use CrackMapExec or PsExec to test the extracted local admin hash/password
-crackmapexec smb <TARGET_IP> -u Administrator -p '<LAPS_PASSWORD>' --local-auth
+crackmapexec smb 172.16.5.25 -u Administrator -p '<LAPS_PASSWORD>' --local-auth
 ```
 
 > [!SUCCESS]  

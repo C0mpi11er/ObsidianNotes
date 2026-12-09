@@ -160,10 +160,10 @@ AD User Enum -> Count/Export -> Filter for Weak Configs (AS-REP/Kerberos/Delegat
 
 ## 🔗 Related Topics
 
-- [[Kerberoasting]]
-- [[AS-REP Roasting]]
-- [[Active Directory Delegation]]
-- [[Password Spraying Techniques]]
+- [[🍖 11_Kerberoasting]]
+- [[🍖 10_ASREP_Roasting]]
+- [[🤝 14_Delegation]]
+- [[💦 09_Password_Spraying]]
 
 ---
 
@@ -173,4 +173,3 @@ AD User Enum -> Count/Export -> Filter for Weak Configs (AS-REP/Kerberos/Delegat
 - [ ] Identify all AS-REP Roastable users in the HTB lab environment.
 - [ ] Find a user with a password older than 180 days and analyze their group memberships.
 - [ ] Practice translating a PowerView command (e.g., `Get-DomainUser -SPN`) into its SharpView equivalent.
-```

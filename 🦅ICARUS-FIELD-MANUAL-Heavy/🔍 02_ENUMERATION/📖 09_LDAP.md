@@ -23,11 +23,11 @@ Exploit improper input validation in LDAP queries to alter the logical structure
 
 ```bash
 # Identify LDAP backend via Nmap/Web Scan
-nmap -p 389,636 <TARGET_IP>
+nmap -p 389,636 172.16.5.25
 whatweb <TARGET_URL>
 
 # Fuzz for LDAP errors
-ffuf -u "http://<TARGET>/login?user=FUZZ" -w ldap_chars.txt
+ffuf -u "http://172.16.5.25/login?user=FUZZ" -w ldap_chars.txt
 ```
 
 ## Manual

@@ -1858,29 +1858,29 @@ Implement tiered administration
 
 # 🔗 Related Topics
 
-- [[Active Directory Enumeration]]
+- [[🔭 AD-General-Enumeration]]
     
-- [[Active Directory ACL Abuse]]
+- [[📜 13_ACL_Abuse]]
     
-- [[Kerberos Attacks]]
+- [[🎫 08_Kerberos]]
     
-- [[Kerberos Delegation (RBCD & Unconstrained)]]
+- [[🤝 14_Delegation]]
     
-- [[DCSync]]
+- [[🔄 20_DCSync]]
     
-- [[Shadow Credentials & PKINIT]]
+- [[📜 15_Pass_The_Certificate]]
     
-- [[AD CS / Certificate Services]]
+- [[📜 15_ADCS]]
     
-- [[Impacket Toolkit Usage]]
+- **Impacket toolkit**
     
-- [[NetExec / NXC]]
+- [[🛜 NXC]]
     
-- [[BloodHound Attack Paths]]
+- [[🩸 12_BloodHound]]
     
-- [[LAPS]]
+- **LAPS**
     
-- [[Windows Privilege Escalation]]
+- [[📜 Windows Privilege Escalation Checklist]]
     
 
 ---

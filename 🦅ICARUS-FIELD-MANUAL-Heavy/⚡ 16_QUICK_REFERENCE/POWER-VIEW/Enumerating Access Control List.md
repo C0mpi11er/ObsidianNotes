@@ -164,10 +164,10 @@ Identify Target -> Check ACLs (Get-DomainObjectAcl) -> Find Abusable Right (Gene
 
 ## 🔗 Related Topics
 
-- [[Resource-Based Constrained Delegation (RBCD)]]
-- [[Kerberoasting & AS-REP Roasting]]
-- [[Group Policy Object (GPO) Abuse]]
-- [[BloodHound ACL Analysis]]
+- [[🤝 14_Delegation]]
+- [[🍖 11_Kerberoasting]] · [[🍖 10_ASREP_Roasting]]
+- [[GPO Enums]]
+- [[🩸 12_BloodHound]]
 
 ---
 
@@ -177,4 +177,3 @@ Identify Target -> Check ACLs (Get-DomainObjectAcl) -> Find Abusable Right (Gene
 - [ ] Practice adding a fake SPN to a user using `Set-DomainObject` and extracting the hash.
 - [ ] Identify which accounts hold DCSync rights on the domain root using `Get-ObjectACL`.
 - [ ] Check the ACLs of a shared folder using `Get-PathAcl` to see if `BUILTIN\Users` has write access.
-```

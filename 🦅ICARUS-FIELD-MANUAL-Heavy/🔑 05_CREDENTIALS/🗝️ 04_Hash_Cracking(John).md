@@ -214,7 +214,7 @@ history -c
 ```text
 JOHN THE RIPPER WORKFLOW
 │
-├── 1. Identify: `hashid -j <hash>` or let JtR auto-detect
+├── 1. Identify: `hashid -j 2b576acbe6bcfda7294d6bd18041b8fe` or let JtR auto-detect
 ├── 2. Convert: If file, run `*2john file > file.hash`
 ├── 3. Select Mode: 
 │      ├── Context available? → `--single`
@@ -230,7 +230,7 @@ JOHN THE RIPPER WORKFLOW
 
 | Goal | Command |
 |---|---|
-| Identify Hash Format | `hashid -j <hash>` |
+| Identify Hash Format | `hashid -j 2b576acbe6bcfda7294d6bd18041b8fe` |
 | List Supported Formats | `john --list=formats` |
 | Basic Wordlist Attack | `john --wordlist=rockyou.txt hashes.txt` |
 | Wordlist + Rules | `john --wordlist=rockyou.txt --rules hashes.txt` |

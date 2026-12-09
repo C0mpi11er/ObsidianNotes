@@ -7,7 +7,7 @@
 >
 > **FLOW:** IDENTIFY TARGET DC → ATTEMPT NULL/ANONYMOUS ENUMERATION → FALLBACK TO CREDENTIALED ENUMERATION → ANALYZE LOCKOUT/COMPLEXITY RULES
 >
-> **PRIMARY CHECKS:** `rpcclient -U "" -N <IP>` → `enum4linux-ng -P <IP>` → `crackmapexec smb <IP> -u <user> -p <pass> --pass-pol`
+> **PRIMARY CHECKS:** `rpcclient -U "" -N 172.16.5.25` → `enum4linux-ng -P 172.16.5.25` → `crackmapexec smb 172.16.5.25 -u forend -p Klmcargo2 --pass-pol`
 >
 > **GOAL:** Determine the exact lockout threshold, reset window, and complexity requirements to safely plan password spraying attacks without triggering defensive account lockouts.
 

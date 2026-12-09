@@ -281,19 +281,19 @@ LINUX CREDENTIALED ENUMERATION WORKFLOW
 
 | Goal | Command / Syntax |
 |---|---|
-| **CME Enum Users** | `crackmapexec smb <IP> -u <user> -p <pass> --users` |
-| **CME Enum Groups** | `crackmapexec smb <IP> -u <user> -p <pass> --groups` |
-| **CME Logged On** | `crackmapexec smb <IP> -u <user> -p <pass> --loggedon-users` |
-| **CME Spider Plus** | `crackmapexec smb <IP> -u <user> -p <pass> -M spider_plus --share '<Share>'` |
-| **SMBMap Recursive** | `smbmap -u <user> -p <pass> -d <DOMAIN> -H <IP> -R '<Share>' --dir-only` |
-| **rpcclient Connect** | `rpcclient -U "<DOMAIN>\<user>%<pass>" <IP>` |
+| **CME Enum Users** | `crackmapexec smb 172.16.5.25 -u forend -p Klmcargo2 --users` |
+| **CME Enum Groups** | `crackmapexec smb 172.16.5.25 -u forend -p Klmcargo2 --groups` |
+| **CME Logged On** | `crackmapexec smb 172.16.5.25 -u forend -p Klmcargo2 --loggedon-users` |
+| **CME Spider Plus** | `crackmapexec smb 172.16.5.25 -u forend -p Klmcargo2 -M spider_plus --share '<Share>'` |
+| **SMBMap Recursive** | `smbmap -u forend -p Klmcargo2 -d inlanefreight.local -H 172.16.5.25 -R '<Share>' --dir-only` |
+| **rpcclient Connect** | `rpcclient -U "inlanefreight.local\forend%Klmcargo2" 172.16.5.25` |
 | **rpcclient Enum Users** | `rpcclient $> enumdomusers` |
 | **rpcclient Query RID** | `rpcclient $> queryuser <HEX_RID>` |
 | **Decimal to Hex** | `python3 -c "print(hex(<DECIMAL>))"` |
-| **Windapsearch Privs** | `python3 windapsearch.py --dc-ip <IP> -u <user> -p <pass> -PU` |
-| **BloodHound Collect** | `sudo bloodhound-python -u '<user>' -p '<pass>' -ns <IP> -d <DOMAIN> -c all` |
-| **Impacket PSExec** | `psexec.py <DOMAIN>/<user>:'<pass>'@<IP>` |
-| **Impacket WMIExec** | `wmiexec.py <DOMAIN>/<user>:'<pass>'@<IP>` |
+| **Windapsearch Privs** | `python3 windapsearch.py --dc-ip 172.16.5.25 -u forend -p Klmcargo2 -PU` |
+| **BloodHound Collect** | `sudo bloodhound-python -u 'forend' -p 'Klmcargo2' -ns 172.16.5.25 -d inlanefreight.local -c all` |
+| **Impacket PSExec** | `psexec.py inlanefreight.local/forend:'Klmcargo2'@172.16.5.25` |
+| **Impacket WMIExec** | `wmiexec.py inlanefreight.local/forend:'Klmcargo2'@172.16.5.25` |
 
 ---
 

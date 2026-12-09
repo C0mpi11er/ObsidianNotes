@@ -81,13 +81,13 @@ Systematically troubleshoot stagnation by verifying basics, re-examining data, a
 ### ACTION
 ```bash
 # Re-scan with different flags
-nmap -sC -sV -p- -T4 --script=vuln <TARGET_IP>
+nmap -sC -sV -p- -T4 --script=vuln 172.16.5.25
 
 # Check for hidden web content
-ffuf -u http://<TARGET_IP>/FUZZ -w /usr/share/seclists/Discovery/Web-Content/big.txt
+ffuf -u http://172.16.5.25/FUZZ -w /usr/share/seclists/Discovery/Web-Content/big.txt
 
 # Check all UDP ports
-nmap -sU -p- <TARGET_IP>
+nmap -sU -p- 172.16.5.25
 ```
 
 ---
@@ -151,9 +151,9 @@ UNSTUCKING
 
 |Action|Command/Tool|
 |---|---|
-|Re-Scan|`nmap -sC -sV -p- <IP>`|
+|Re-Scan|`nmap -sC -sV -p- 172.16.5.25`|
 |Web Deep Dive|`ffuf`/`gobuster` with big wordlists|
-|Service Check|`nc -nv <IP> <PORT>`|
+|Service Check|`nc -nv 172.16.5.25 <PORT>`|
 |Error Analysis|Read stderr/stdout carefully|
 |Mental Reset|15-min break|
 

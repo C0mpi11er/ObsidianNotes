@@ -281,11 +281,11 @@ WINDOWS CREDENTIALED ENUMERATION WORKFLOW
 | **Load AD Module** | `Import-Module ActiveDirectory` |
 | **Get Domain Info** | `Get-ADDomain` |
 | **Find Kerberoastable** | `Get-ADUser -Filter {ServicePrincipalName -ne "$null"}` |
-| **PowerView User Info** | `Get-DomainUser -Identity <user> \| Select name,admincount,useraccountcontrol` |
+| **PowerView User Info** | `Get-DomainUser -Identity forend \| Select name,admincount,useraccountcontrol` |
 | **Map Trusts** | `Get-DomainTrustMapping` |
 | **Test Local Admin** | `Test-AdminAccess -ComputerName <hostname>` |
-| **SharpView Enum** | `.\SharpView.exe Get-DomainUser -Identity <user>` |
-| **Snaffler Hunt** | `.\Snaffler.exe -s -d <domain> -o snaffler.log -v data` |
+| **SharpView Enum** | `.\SharpView.exe Get-DomainUser -Identity forend` |
+| **Snaffler Hunt** | `.\Snaffler.exe -s -d inlanefreight.local -o snaffler.log -v data` |
 | **SharpHound Collect**| `.\SharpHound.exe -c All --zipfilename <name>` |
 | **BloodHound DA Path**| `MATCH p=shortestPath((m:User)-[*1..]->(n:Group {name:"DOMAIN ADMINS@..."})) RETURN p` |
 

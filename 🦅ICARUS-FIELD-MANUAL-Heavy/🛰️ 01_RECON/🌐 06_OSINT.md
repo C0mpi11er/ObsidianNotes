@@ -23,14 +23,14 @@ Build a profile of the target organization using publicly available data. This h
 
 ```bash
 # Comprehensive Email/Subdomain Harvesting
-theHarvester -d <DOMAIN> -b all -f harvester_output.html
+theHarvester -d inlanefreight.local -b all -f harvester_output.html
 
 # Subdomain Enumeration (Passive)
-subfinder -d <DOMAIN> -silent
+subfinder -d inlanefreight.local -silent
 
 # Tech Stack Identification
-whatweb <DOMAIN>
-builtwith <DOMAIN>
+whatweb inlanefreight.local
+builtwith inlanefreight.local
 ```
 
 ## Manual
@@ -39,7 +39,7 @@ builtwith <DOMAIN>
 
 ```bash
 # Whois Lookup
-whois <DOMAIN>
+whois inlanefreight.local
 
 # DNS History
 securitytrails.com (Web)
@@ -96,7 +96,7 @@ viewdns.info (Web)
 ### CHECK
 ```bash
 # Harvest emails
-theHarvester -d <DOMAIN> -b linkedin,google,bing
+theHarvester -d inlanefreight.local -b linkedin,google,bing
 
 # Generate username patterns
 # Common: first.last, flast, firstl
@@ -123,10 +123,10 @@ Use these lists for **Password Spraying** later.
 ### CHECK
 ```bash
 # Identify CMS/Framework
-whatweb <DOMAIN>
+whatweb inlanefreight.local
 
 # Check for exposed buckets
-awscli s3 ls s3://<DOMAIN>-backup --no-sign-request
+awscli s3 ls s3://inlanefreight.local-backup --no-sign-request
 ```
 
 ### EXPLOIT
@@ -165,7 +165,7 @@ After collection:
 cat subdomains.txt | httpx -silent -status-code
 
 # Verify emails format
-grep "@<DOMAIN>" harvester_output.txt | sort -u
+grep "@inlanefreight.local" harvester_output.txt | sort -u
 ```
 
 > [!SUCCESS]  

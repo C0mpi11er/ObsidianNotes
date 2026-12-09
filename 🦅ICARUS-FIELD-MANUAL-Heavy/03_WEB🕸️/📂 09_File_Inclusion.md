@@ -594,9 +594,3 @@ FILE INCLUSION
 
 > [!TLDR]  
 > **1. Find parameter → 2. Test `../` → 3. Bypass filters if blocked → 4. Use `php://filter` for source code → 5. Use log poisoning or wrappers for RCE → 6. Verify → 7. Cleanup.**
-
----
-
-This completes the **File Inclusion (LFI/RFI)** field manual entry in the Icarus template format.
-
-Would you like me to convert another section (e.g., **SQL Injection**, **XXE**, **SSTI**, or **Command Injection**) into this same operational format?

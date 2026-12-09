@@ -161,10 +161,10 @@ Group Enum -> Identify High-Value/Managed Groups -> Check ACLs (GenericWrite) ->
 
 ## 🔗 Related Topics
 
-- [[Active Directory Delegation]]
-- [[Access Control Mechanisms (ACLs)]]
-- [[Local Privilege Escalation]]
-- [[LAPS (Local Administrator Password Solution)]]
+- [[🤝 14_Delegation]]
+- [[📜 13_ACL_Abuse]]
+- [[📜 Windows Privilege Escalation Checklist]]
+- **LAPS (Local Administrator Password Solution)**
 
 ---
 
@@ -174,4 +174,3 @@ Group Enum -> Identify High-Value/Managed Groups -> Check ACLs (GenericWrite) ->
 - [ ] Use `Find-ManagedSecurityGroups` to find a group with a delegated manager.
 - [ ] Verify if that manager has `GenericWrite` permissions using `Get-DomainObjectAcl`.
 - [ ] Use `Find-LocalAdminAccess` to map out where your current user has local administrative rights.
-```

@@ -111,7 +111,7 @@ Get-Content winter_spray_results
 ```
 
 > [!SUCCESS]  
-> Expected output: `[*] SUCCESS! User:<username> Password:Winter2022`
+> Expected output: `[*] SUCCESS! User:forend Password:Winter2022`
 
 ---
 
@@ -211,7 +211,7 @@ HTB LAB: WINTER2022 SPRAY
 │
 ├── 5. ANALYZE
 │    └── Get-Content winter_results
-│    └── Extract username from "[SUCCESS] User:<username> Password:Winter2022"
+│    └── Extract username from "[SUCCESS] User:forend Password:Winter2022"
 │
 └── 6. ANSWER
      └── Submit the discovered username as the lab answer.

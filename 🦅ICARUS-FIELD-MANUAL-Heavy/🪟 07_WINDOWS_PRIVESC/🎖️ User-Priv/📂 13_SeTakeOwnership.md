@@ -208,8 +208,8 @@ SE TAKE OWNERSHIP
 │
 ├── whoami /priv (Check SeTakeOwnership)
 ├── Enable Privilege (EnableAllTokenPrivs.ps1)
-├── takeown /f <target>
-├── icacls <target> /grant %USERNAME%:F
+├── takeown /f 172.16.5.25
+├── icacls 172.16.5.25 /grant %USERNAME%:F
 └── Read / Modify / Extract
 ```
 
@@ -246,7 +246,7 @@ SE TAKE OWNERSHIP
 > **Ownership is the ultimate trump card in Windows ACLs.** If you own an object, you can change its Discretionary Access Control List (DACL) to give yourself any permission you want. Always pair `takeown` with `icacls`.
 
 > [!TLDR]  
-> **1. Check Privs → 2. Enable Token Privilege → 3. `takeown /f <target>` → 4. `icacls <target> /grant <user>:F` → 5. Access.**
+> **1. Check Privs → 2. Enable Token Privilege → 3. `takeown /f 172.16.5.25` → 4. `icacls 172.16.5.25 /grant forend:F` → 5. Access.**
 
 ---
 

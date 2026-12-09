@@ -225,7 +225,7 @@ ADVANCED FILE HUNTING
 |Query SQLite (PS)|`Invoke-SqliteQuery -Database $db -Query "SELECT Text FROM Note"`|
 |Strings on WAL|`strings plum.sqlite-wal \| grep -i password`|
 |Check Backups|`dir C:\Windows\repair\`|
-|Share Hunting|`.\Snaffler.exe -s -d <domain> -o results.txt`|
+|Share Hunting|`.\Snaffler.exe -s -d inlanefreight.local -o results.txt`|
 |Recursive Search|`Get-ChildItem -Recurse -Include *.txt \| Select-String "password"`|
 |IIS Log Search|`findstr /SI "password=" C:\inetpub\logs\LogFiles\*.log`|
 

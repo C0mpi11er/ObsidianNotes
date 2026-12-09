@@ -67,7 +67,7 @@
 > 3. Why should you include a warning when recommending registry or configuration changes? *(Answer: To show you care about their business stability and to protect yourself from liability if an untested change breaks their environment).*
 
 > [!DONE] Action Item
-> - [ ] Spawn the provided WriteHat target VM (`https://<TARGET_IP>`).
+> - [ ] Spawn the provided WriteHat target VM (`https://172.16.5.25`).
 > - [ ] Log in with `htb-student` / `HTB_@cademy_stdnt!`.
 > - [ ] Practice creating a new finding in the database, filling out all 6 mandatory fields, and generating a sample report to build your muscle memory.
 

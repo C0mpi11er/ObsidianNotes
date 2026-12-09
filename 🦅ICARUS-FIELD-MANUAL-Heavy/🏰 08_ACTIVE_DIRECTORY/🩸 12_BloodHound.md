@@ -1,5 +1,17 @@
+# 🩸 BloodHound Collection
 
-> [!CHECK] **1.3.3 BloodHound Collection**
+> [!TLDR]
+> **WHEN:** You have any valid domain credential (or SYSTEM on a domain host) and want to map attack paths — who can reach Domain Admin, and how.
+>
+> **FLOW:** CHOOSE COLLECTOR → COLLECT (`-c All` / `DCOnly`) → ZIP → INGEST INTO GUI → RUN QUERIES (Shortest Paths to DA)
+>
+> **PRIMARY CHECKS:** `SharpHound.exe -c All` (Windows) · `bloodhound-python -c All` (Linux) · `--CollectionMethod DCOnly` (stealth)
+>
+> **GOAL:** Turn raw AD relationship data into an attack graph so you stop guessing and start following the shortest path to privilege.
+
+---
+
+> [!CHECK] **BloodHound Collection**
 > - [ ] Gather AD relationship data for pathfinding and attack graph analysis.
 > 
 > > [!WARNING] Detection Risk

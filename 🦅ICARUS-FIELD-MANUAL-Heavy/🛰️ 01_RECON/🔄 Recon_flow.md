@@ -26,14 +26,14 @@ Reconnaissance is the critical first step in any penetration test. It is divided
 ### WHOIS, DNS & Certificate Transparency
 ```bash
 # WHOIS lookup – reveals registrar, admin contacts, registration dates, and sometimes physical addresses
-whois <target.com>
+whois inlanefreight.local
 
 # DNS lookup – reveals A, MX, NS, TXT records
-dig <target.com> ANY +noall +answer
-nslookup -type=ANY <target.com>
+dig inlanefreight.local ANY +noall +answer
+nslookup -type=ANY inlanefreight.local
 
 # Discover subdomains passively using certificate transparency logs (No traffic to target!)
-curl -s "https://crt.sh/?q=%25.<target.com>&output=json" | jq '.[].name_value' | sort -u
+curl -s "https://crt.sh/?q=%25.inlanefreight.local&output=json" | jq '.[].name_value' | sort -u
 ```
 
 ### Google Dorking & Shodan
@@ -45,14 +45,14 @@ site:target.com ext:env OR ext:bak OR ext:sql OR ext:old
 ```
 ```bash
 # Shodan – find internet-facing assets, open ports, banners (no traffic to target servers)
-shodan search hostname:<target.com>
-shodan host <IP>
+shodan search hostname:inlanefreight.local
+shodan host 172.16.5.25
 ```
 
 ### Harvesting & Breach Checks
 ```bash
 # theHarvester – aggregate emails, subdomains, IPs from public sources
-theHarvester -d <target.com> -b google,bing,crtsh,dnsdumpster -l 500
+theHarvester -d inlanefreight.local -b google,bing,crtsh,dnsdumpster -l 500
 ```
 > [!TIP] Breach Checks: Always cross-reference the corporate domain against **Have I Been Pwned (HIBP)** or breach databases (like DeHashed) to find leaked employee credentials and password patterns.
 
@@ -66,19 +66,19 @@ theHarvester -d <target.com> -b google,bing,crtsh,dnsdumpster -l 500
 ### Zone Transfers & Subdomain Brute Forcing
 ```bash
 # Zone transfer attempt – if misconfigured, dumps ALL internal DNS records (Critical Finding)
-dig axfr @<ns1.target.com> <target.com>
-dnsrecon -d <target.com> -t axfr
+dig axfr @<ns1.target.com> inlanefreight.local
+dnsrecon -d inlanefreight.local -t axfr
 
 # Subdomain brute force (Active – sends DNS queries to target nameservers)
-dnsrecon -d <target.com> -D /usr/share/wordlists/dnsmap.txt -t brt
-dnsx -d <target.com> -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt
+dnsrecon -d inlanefreight.local -D /usr/share/wordlists/dnsmap.txt -t brt
+dnsx -d inlanefreight.local -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt
 ```
 
 ### Mail & SPF Records
 ```bash
 # Identify mail servers and SPF/DMARC records (Crucial for phishing/spoofing assessments)
-dig <target.com> MX
-dig <target.com> TXT
+dig inlanefreight.local MX
+dig inlanefreight.local TXT
 ```
 > [!CHECK] Look for: Missing or weak SPF (`~all` instead of `-all`), missing DMARC records, and MX records pointing to third-party services (like Mimecast or Proofpoint) which might have specific bypasses.
 
@@ -92,16 +92,16 @@ dig <target.com> TXT
 ### Tech Stack & Historical Data
 ```bash
 # Identify technology stack without sending custom requests
-whatweb <target.com>                  # Fingerprint CMS, server, frameworks
+whatweb inlanefreight.local                  # Fingerprint CMS, server, frameworks
 # Wappalyzer browser extension – visual fingerprinting while browsing
 ```
-> [!TIP] Wayback Machine: Check `https://web.archive.org/web/*/<target.com>` for old pages, exposed endpoints, deprecated APIs, and old developer comments that reveal internal IP ranges or legacy software versions.
+> [!TIP] Wayback Machine: Check `https://web.archive.org/web/*/inlanefreight.local` for old pages, exposed endpoints, deprecated APIs, and old developer comments that reveal internal IP ranges or legacy software versions.
 
 ### Robots & Sitemaps
 ```bash
 # Check robots.txt and sitemap.xml manually for hidden directories
-curl http://<target.com>/robots.txt
-curl http://<target.com>/sitemap.xml
+curl http://inlanefreight.local/robots.txt
+curl http://inlanefreight.local/sitemap.xml
 ```
 
 ---
@@ -201,10 +201,10 @@ Reconnaissance Flow
 ---
 
 ## 🔗 Related Topics
-- [[Initial Enumeration & Scanning]]
-- [[Service Enumeration & Exploitation]]
-- [[Password Attacks]]
-- [[Web Application Attacks]]
+- [[🔄 Enum_flow]]
+- [[🛠️ 03_Service_Enumeration]]
+- [[⚔️ 20_Active Directory Password Attacks]]
+- [[🔄 00_WEB_FLOW]]
 
 ---
 
@@ -213,4 +213,3 @@ Reconnaissance Flow
 - [ ] Perform a DNS zone transfer (`dig axfr`) against a deliberately vulnerable target (like HTB "Sneaky" or "Inlanefreight" labs).
 - [ ] Use the Wayback Machine to find an old, hidden parameter on a web application and test it for SQLi.
 - [ ] Run `theHarvester` against a scope domain and format the output into a clean `.txt` file for Hydra or NetExec.
-```

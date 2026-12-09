@@ -23,21 +23,21 @@ Move beyond "Port 80 is open" to "Apache 2.4.49 is running on Port 80." Precise 
 
 ```bash
 # Standard Service + Version + Default Scripts
-nmap -sV -sC -p <PORTS> <TARGET_IP> -oA nmap_enum
+nmap -sV -sC -p <PORTS> 172.16.5.25 -oA nmap_enum
 
 # Aggressive Scan (OS Detect + Version + Scripts + Traceroute)
-nmap -A -p <PORTS> <TARGET_IP> -oA nmap_aggressive
+nmap -A -p <PORTS> 172.16.5.25 -oA nmap_aggressive
 ```
 
 ## Manual (Banner Grabbing)
 
 ```bash
 # TCP Banner Grab
-nc -nv <TARGET_IP> <PORT>
+nc -nv 172.16.5.25 <PORT>
 # Type: HEAD / HTTP/1.0 [Enter] [Enter]
 
 # SSL/TLS Banner
-openssl s_client -connect <TARGET_IP>:443
+openssl s_client -connect 172.16.5.25:443
 ```
 
 > [!CHECK]  
@@ -88,13 +88,13 @@ openssl s_client -connect <TARGET_IP>:443
 ### CHECK
 ```bash
 # Verify port is still open
-nmap -p <PORT> <TARGET_IP>
+nmap -p <PORT> 172.16.5.25
 ```
 
 ### EXPLOIT
 ```bash
 # Detailed version detection
-nmap -sV --version-intensity 5 -p <PORT> <TARGET_IP>
+nmap -sV --version-intensity 5 -p <PORT> 172.16.5.25
 ```
 
 ### VERIFY
@@ -110,14 +110,14 @@ Check output for `Service Info` or `OS Details`.
 ### ACTION
 ```bash
 # SSH
-ssh -v user@<TARGET_IP> -p <PORT>
+ssh -v user@172.16.5.25 -p <PORT>
 
 # SMTP
-nc -nv <TARGET_IP> 25
+nc -nv 172.16.5.25 25
 EHLO example.com
 
 # FTP
-ftp <TARGET_IP> <PORT>
+ftp 172.16.5.25 <PORT>
 # Or anonymous login attempt
 ```
 
@@ -134,10 +134,10 @@ ftp <TARGET_IP> <PORT>
 ### ACTION
 ```bash
 # Get Certificate Details
-echo | openssl s_client -connect <TARGET_IP>:443 -servername <TARGET_IP> 2>/dev/null | openssl x509 -noout -dates -subject -issuer
+echo | openssl s_client -connect 172.16.5.25:443 -servername 172.16.5.25 2>/dev/null | openssl x509 -noout -dates -subject -issuer
 
 # Check for Weak Ciphers
-nmap --script ssl-enum-ciphers -p 443 <TARGET_IP>
+nmap --script ssl-enum-ciphers -p 443 172.16.5.25
 ```
 
 ### NEXT
@@ -193,11 +193,11 @@ SERVICE ENUM
 
 |Service|Command|
 |---|---|
-|Generic Version|`nmap -sV -p <PORT> <IP>`|
-|HTTP Header|`curl -I http://<IP>:<PORT>`|
-|SSH Version|`ssh -v <IP> -p <PORT>`|
-|SSL Cert|`openssl s_client -connect <IP>:443`|
-|SMB Version|`nmap --script smb-os-discovery -p 445 <IP>`|
+|Generic Version|`nmap -sV -p <PORT> 172.16.5.25`|
+|HTTP Header|`curl -I http://172.16.5.25:<PORT>`|
+|SSH Version|`ssh -v 172.16.5.25 -p <PORT>`|
+|SSL Cert|`openssl s_client -connect 172.16.5.25:443`|
+|SMB Version|`nmap --script smb-os-discovery -p 445 172.16.5.25`|
 |CVE Search|`searchsploit <Service> <Version>`|
 
 ---

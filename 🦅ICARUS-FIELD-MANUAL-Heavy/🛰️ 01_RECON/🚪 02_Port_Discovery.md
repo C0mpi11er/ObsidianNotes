@@ -23,10 +23,10 @@ Discover every open port on target hosts. Missing a single high-numbered port (e
 
 ```bash
 # Rustscan: Fastest initial sweep (finds open ports in seconds)
-rustscan -a <TARGET_IP> --ulimit 5000 -- -sC -sV -oA nmap_rust
+rustscan -a 172.16.5.25 --ulimit 5000 -- -sC -sV -oA nmap_rust
 
 # Masscan: Extreme speed for large subnets (use with caution)
-sudo masscan -p1-65535 <TARGET_IP> --rate=1000 -e tun0
+sudo masscan -p1-65535 172.16.5.25 --rate=1000 -e tun0
 ```
 
 ## Manual (Precision)
@@ -35,14 +35,14 @@ sudo masscan -p1-65535 <TARGET_IP> --rate=1000 -e tun0
 
 ```bash
 # Standard full scan
-nmap -p- -T4 -v <TARGET_IP> -oA nmap_full_tcp
+nmap -p- -T4 -v 172.16.5.25 -oA nmap_full_tcp
 ```
 
 ### Nmap Top Ports
 
 ```bash
 # Quick check of most common 1000 ports
-nmap --top-ports 1000 -T4 <TARGET_IP>
+nmap --top-ports 1000 -T4 172.16.5.25
 ```
 
 > [!CHECK]  
@@ -96,13 +96,13 @@ nmap --top-ports 1000 -T4 <TARGET_IP>
 ### CHECK
 ```bash
 # Verify target is up
-ping -c 1 <TARGET_IP>
+ping -c 1 172.16.5.25
 ```
 
 ### EXPLOIT
 ```bash
 # Rustscan pipeline (Fast find + Nmap detail)
-rustscan -a <TARGET_IP> --ulimit 5000 -- -sC -sV -oA nmap_quick
+rustscan -a 172.16.5.25 --ulimit 5000 -- -sC -sV -oA nmap_quick
 ```
 
 ### VERIFY
@@ -118,7 +118,7 @@ Check `nmap_quick.nmap` for open ports.
 ### EXPLOIT
 ```bash
 # Full port range, aggressive timing
-nmap -p- -T4 -v --min-rate 1000 <TARGET_IP> -oA nmap_full
+nmap -p- -T4 -v --min-rate 1000 172.16.5.25 -oA nmap_full
 ```
 
 > [!WARNING]  
@@ -134,10 +134,10 @@ nmap -p- -T4 -v --min-rate 1000 <TARGET_IP> -oA nmap_full
 ### EXPLOIT
 ```bash
 # Top 100 UDP ports (fast)
-nmap -sU --top-ports 100 -T4 <TARGET_IP> -oA nmap_udp_top
+nmap -sU --top-ports 100 -T4 172.16.5.25 -oA nmap_udp_top
 
 # Specific critical UDP ports
-nmap -sU -p 53,69,161,162,500,514,1900 <TARGET_IP> -oA nmap_udp_crit
+nmap -sU -p 53,69,161,162,500,514,1900 172.16.5.25 -oA nmap_udp_crit
 ```
 
 > [!CHECK]  
@@ -189,11 +189,11 @@ PORT DISCOVERY
 
 |Goal|Command|
 |---|---|
-|Fast Sweep|`rustscan -a <IP> -- -sC -sV`|
-|Full TCP|`nmap -p- -T4 <IP>`|
-|Top 1000|`nmap --top-ports 1000 <IP>`|
-|UDP Top 100|`nmap -sU --top-ports 100 <IP>`|
-|Specific UDP|`nmap -sU -p 53,161 <IP>`|
+|Fast Sweep|`rustscan -a 172.16.5.25 -- -sC -sV`|
+|Full TCP|`nmap -p- -T4 172.16.5.25`|
+|Top 1000|`nmap --top-ports 1000 172.16.5.25`|
+|UDP Top 100|`nmap -sU --top-ports 100 172.16.5.25`|
+|Specific UDP|`nmap -sU -p 53,161 172.16.5.25`|
 |Extract Ports|`grep "open" file.nmap \| cut -d'/' -f1`|
 
 ---

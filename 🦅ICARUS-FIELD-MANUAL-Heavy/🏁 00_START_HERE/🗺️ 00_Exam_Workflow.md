@@ -117,7 +117,7 @@ ip a | grep inet
 nmap -sn <SCOPE_SUBNET>/24 -oN hosts_live.txt
 
 # Targeted Scan
-nmap -sC -sV -p- -T4 -oA nmap_full <TARGET_IP>
+nmap -sC -sV -p- -T4 -oA nmap_full 172.16.5.25
 ```
 
 ---
@@ -170,8 +170,8 @@ WORKFLOW
 |---|---|
 |Start Log|`script -a log.txt`|
 |Persistent Term|`tmux new -s CPTS`|
-|Host Disc|`nmap -sn <SUBNET>`|
-|Full Scan|`nmap -sC -sV -p- <IP>`|
+|Host Disc|`nmap -sn 172.16.5.0/23`|
+|Full Scan|`nmap -sC -sV -p- 172.16.5.25`|
 |Check Space|`df -h`|
 
 ---

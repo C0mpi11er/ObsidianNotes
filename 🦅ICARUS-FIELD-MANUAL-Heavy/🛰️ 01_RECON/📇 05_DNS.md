@@ -23,10 +23,10 @@ Extract information from DNS servers to discover internal IP addresses, hostname
 
 ```bash
 # Comprehensive DNS Recon
-dnsrecon -d <DOMAIN> -t std,axfr,srv,brute -n <DNS_SERVER_IP>
+dnsrecon -d inlanefreight.local -t std,axfr,srv,brute -n <DNS_SERVER_IP>
 
 # Subdomain Brute Force
-gobuster dns -d <DOMAIN> -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt
+gobuster dns -d inlanefreight.local -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt
 ```
 
 ## Manual
@@ -35,13 +35,13 @@ gobuster dns -d <DOMAIN> -w /usr/share/seclists/Discovery/DNS/subdomains-top1mil
 
 ```bash
 # A Record (IP Address)
-dig @<DNS_IP> <DOMAIN> A
+dig @172.16.5.5 inlanefreight.local A
 
 # MX Records (Mail Servers)
-dig @<DNS_IP> <DOMAIN> MX
+dig @172.16.5.5 inlanefreight.local MX
 
 # NS Records (Name Servers)
-dig @<DNS_IP> <DOMAIN> NS
+dig @172.16.5.5 inlanefreight.local NS
 ```
 
 > [!CHECK]  
@@ -90,7 +90,7 @@ dig @<DNS_IP> <DOMAIN> NS
 
 ```bash
 # Test AXFR
-dig axfr @<DNS_IP> <DOMAIN>
+dig axfr @172.16.5.5 inlanefreight.local
 ```
 
 ### EXPLOIT
@@ -99,7 +99,7 @@ If successful, you receive every record in the zone.
 
 ```bash
 # Save and parse
-dig axfr @<DNS_IP> <DOMAIN > zone_dump.txt
+dig axfr @172.16.5.5 <DOMAIN > zone_dump.txt
 grep "A" zone_dump.txt | awk '{print $1, $5}'
 ```
 
@@ -118,10 +118,10 @@ Look for internal hostnames like `dc01.internal.corp` or `fileserver.local`.
 
 ```bash
 # Single PTR lookup
-dig -x <IP> @<DNS_IP>
+dig -x 172.16.5.25 @172.16.5.5
 
 # Bulk Reverse Lookup
-dnsrecon -r <START_IP>-<END_IP> -n <DNS_IP>
+dnsrecon -r <START_IP>-<END_IP> -n 172.16.5.5
 ```
 
 ### EXPLOIT
@@ -139,10 +139,10 @@ Map IPs to hostnames to identify key servers (e.g., `10.10.10.5` → `DC01`).
 
 ```bash
 # Find Domain Controllers
-dig @<DNS_IP> _ldap._tcp.dc._msdcs.<DOMAIN> SRV
+dig @172.16.5.5 _ldap._tcp.dc._msdcs.inlanefreight.local SRV
 
 # Find Kerberos
-dig @<DNS_IP> _kerberos._tcp.<DOMAIN> SRV
+dig @172.16.5.5 _kerberos._tcp.inlanefreight.local SRV
 ```
 
 ### NEXT
@@ -160,7 +160,7 @@ After enumeration:
 ping -c 1 <DISCOVERED_HOSTNAME>
 
 # Cross-reference with Nmap
-nmap -sL <SUBNET> | grep "<DOMAIN>"
+nmap -sL 172.16.5.0/23 | grep "inlanefreight.local"
 ```
 
 > [!SUCCESS]  
@@ -197,11 +197,11 @@ DNS ENUM
 
 |Goal|Command|
 |---|---|
-|Zone Transfer|`dig axfr @<IP> <DOMAIN>`|
-|Reverse Lookup|`dig -x <IP> @<DNS_IP>`|
-|SRV Record|`dig @<IP> _ldap._tcp.<DOMAIN> SRV`|
-|Brute Force|`gobuster dns -d <DOMAIN> -w <WORDLIST>`|
-|Full Recon|`dnsrecon -d <DOMAIN> -n <IP>`|
+|Zone Transfer|`dig axfr @172.16.5.25 inlanefreight.local`|
+|Reverse Lookup|`dig -x 172.16.5.25 @172.16.5.5`|
+|SRV Record|`dig @172.16.5.25 _ldap._tcp.inlanefreight.local SRV`|
+|Brute Force|`gobuster dns -d inlanefreight.local -w <WORDLIST>`|
+|Full Recon|`dnsrecon -d inlanefreight.local -n 172.16.5.25`|
 
 ---
 

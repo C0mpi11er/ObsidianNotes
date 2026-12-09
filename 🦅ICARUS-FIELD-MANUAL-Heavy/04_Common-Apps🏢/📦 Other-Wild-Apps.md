@@ -23,11 +23,11 @@ Provide a rapid reference guide for attacking frequently encountered enterprise 
 
 ```bash
 # Comprehensive service and version detection
-nmap -sV -sC -p- <TARGET_IP>
+nmap -sV -sC -p- 172.16.5.25
 
 # Web application fingerprinting
-whatweb http://<TARGET_IP>:<PORT>
-nikto -h http://<TARGET_IP>:<PORT>
+whatweb http://172.16.5.25:<PORT>
+nikto -h http://172.16.5.25:<PORT>
 ```
 
 ## Manual
@@ -43,7 +43,7 @@ Always test common default credentials first before attempting complex exploits:
 ```bash
 # Search for known exploits based on nmap/whatweb output
 searchsploit <application_name> <version>
-nmap --script vuln <TARGET_IP>
+nmap --script vuln 172.16.5.25
 ```
 
 > [!CHECK]  
@@ -132,7 +132,7 @@ nmap --script vuln <TARGET_IP>
 ### Elasticsearch
 - **Ports:** 9200, 9300
 - **Vectors:** Open instances (no authentication), data exposure, various CVEs.
-- **Exploitation:** Query exposed indexes for sensitive data (credentials, PII) using the REST API (`curl http://<TARGET>:9200/_search`). If vulnerable, exploit RCE CVEs (e.g., Groovy script injection in older versions).
+- **Exploitation:** Query exposed indexes for sensitive data (credentials, PII) using the REST API (`curl http://172.16.5.25:9200/_search`). If vulnerable, exploit RCE CVEs (e.g., Groovy script injection in older versions).
 
 ---
 
@@ -166,7 +166,7 @@ meterpreter > getuid
 # Expected: nt authority\system (common for vCenter/WebLogic)
 
 # Verify data access (e.g., Elasticsearch)
-curl -s http://<TARGET>:9200/_cat/indices?v
+curl -s http://172.16.5.25:9200/_cat/indices?v
 ```
 
 > [!SUCCESS]  

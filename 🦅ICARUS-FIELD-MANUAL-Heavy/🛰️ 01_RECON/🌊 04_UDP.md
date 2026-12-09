@@ -23,23 +23,23 @@ Discover services that do not use TCP handshakes. These are often overlooked but
 
 ```bash
 # Top 100 UDP Ports (Fastest useful scan)
-nmap -sU --top-ports 100 -T4 <TARGET_IP> -oA udp_top100
+nmap -sU --top-ports 100 -T4 172.16.5.25 -oA udp_top100
 
 # Specific Critical Ports
-nmap -sU -p 53,69,161,162,500,514,1900,2049,111 <TARGET_IP> -oA udp_crit
+nmap -sU -p 53,69,161,162,500,514,1900,2049,111 172.16.5.25 -oA udp_crit
 ```
 
 ## Manual (Probing)
 
 ```bash
 # DNS Check
-dig @<TARGET_IP> version.bind CH TXT
+dig @172.16.5.25 version.bind CH TXT
 
 # SNMP Check
-snmpwalk -v2c -c public <TARGET_IP>
+snmpwalk -v2c -c public 172.16.5.25
 
 # NFS Check
-showmount -e <TARGET_IP>
+showmount -e 172.16.5.25
 ```
 
 > [!CHECK]  
@@ -100,17 +100,17 @@ showmount -e <TARGET_IP>
 ### CHECK
 ```bash
 # Test community strings
-onesixtyone -c /usr/share/seclists/Discovery/SNMP/common-snmp-community-strings.txt <TARGET_IP>
+onesixtyone -c /usr/share/seclists/Discovery/SNMP/common-snmp-community-strings.txt 172.16.5.25
 ```
 
 ### EXPLOIT
 ```bash
 # Dump entire MIB tree (if 'public' works)
-snmpwalk -v2c -c public <TARGET_IP> > snmp_dump.txt
+snmpwalk -v2c -c public 172.16.5.25 > snmp_dump.txt
 
 # Extract specific info
-snmpwalk -v2c -c public <TARGET_IP> 1.3.6.1.2.1.25.4.2.1.2 # Running Processes
-snmpwalk -v2c -c public <TARGET_IP> 1.3.6.1.4.1.77.1.2.25 # Windows Users
+snmpwalk -v2c -c public 172.16.5.25 1.3.6.1.2.1.25.4.2.1.2 # Running Processes
+snmpwalk -v2c -c public 172.16.5.25 1.3.6.1.4.1.77.1.2.25 # Windows Users
 ```
 
 ### VERIFY
@@ -126,15 +126,15 @@ Check `snmp_dump.txt` for usernames, processes, or installed software.
 ### CHECK
 ```bash
 # List exported shares
-showmount -e <TARGET_IP>
-rpcinfo -p <TARGET_IP>
+showmount -e 172.16.5.25
+rpcinfo -p 172.16.5.25
 ```
 
 ### EXPLOIT
 ```bash
 # Mount the share locally
 mkdir /tmp/nfs_mount
-sudo mount -t nfs <TARGET_IP>:/shared_folder /tmp/nfs_mount
+sudo mount -t nfs 172.16.5.25:/shared_folder /tmp/nfs_mount
 
 # Check permissions
 ls -la /tmp/nfs_mount
@@ -160,10 +160,10 @@ Writable?
 ### CHECK
 ```bash
 # Check for Zone Transfer (AXFR)
-dig axfr @<TARGET_IP> <DOMAIN>
+dig axfr @172.16.5.25 inlanefreight.local
 
 # Enumerate subdomains
-dnsrecon -d <DOMAIN> -t axfr -n <TARGET_IP>
+dnsrecon -d inlanefreight.local -t axfr -n 172.16.5.25
 ```
 
 ### EXPLOIT
@@ -220,12 +220,12 @@ UDP ENUM
 
 |Service|Port|Command|
 |---|---|---|
-|SNMP|161|`snmpwalk -v2c -c public <IP>`|
-|NFS|2049|`showmount -e <IP>`|
-|DNS|53|`dig axfr @<IP> <DOMAIN>`|
-|TFTP|69|`tftp <IP> GET file`|
-|RPCBind|111|`rpcinfo -p <IP>`|
-|Scan|All|`nmap -sU --top-ports 100 <IP>`|
+|SNMP|161|`snmpwalk -v2c -c public 172.16.5.25`|
+|NFS|2049|`showmount -e 172.16.5.25`|
+|DNS|53|`dig axfr @172.16.5.25 inlanefreight.local`|
+|TFTP|69|`tftp 172.16.5.25 GET file`|
+|RPCBind|111|`rpcinfo -p 172.16.5.25`|
+|Scan|All|`nmap -sU --top-ports 100 172.16.5.25`|
 
 ---
 

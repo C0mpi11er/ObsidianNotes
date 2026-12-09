@@ -112,10 +112,10 @@ searchsploit php 7.4
 ### ACTION
 ```bash
 # Web Probe
-curl -k https://<TARGET>/login.php --data "user=admin&pass=test"
+curl -k https://172.16.5.25/login.php --data "user=admin&pass=test"
 
 # SMB Probe
-smbclient -L //<TARGET> -N
+smbclient -L //172.16.5.25 -N
 ```
 
 ---
@@ -126,7 +126,7 @@ Before full exploitation:
 
 ```bash
 # Verify service responsiveness
-nc -nv <TARGET> <PORT>
+nc -nv 172.16.5.25 <PORT>
 
 # Verify exploit availability
 ls /usr/share/exploits/<CVE>
@@ -168,8 +168,8 @@ ATTACK SURFACE
 |---|---|
 |Find CVEs|`searchsploit <Service> <Version>`|
 |Check Web|`curl`, `burp suite`|
-|Check SMB|`smbclient -L <IP>`|
-|Check SSH|`ssh -v user@<IP>`|
+|Check SMB|`smbclient -L 172.16.5.25`|
+|Check SSH|`ssh -v user@172.16.5.25`|
 |Prioritize|High: Web/CVE → Low: Brute Force|
 
 ---

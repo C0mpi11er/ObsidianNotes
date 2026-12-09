@@ -37,7 +37,7 @@ difficulty: intermediate
 > - [ ] Revisit every service marked `unknown`, `filtered`, `unverified`, or `not checked`.
 
 > [!INFO] 💡 **Placeholder Convention**  
-> `<IP>` = Target IP | `<HOST>` = Hostname | `<DOMAIN>` = Domain | `<PORTS>` = Discovered comma-separated ports | `<USER>` = Authorised username. *Replace placeholders before running commands.*
+> `172.16.5.25` = Target IP | `172.16.5.25` = Hostname | `inlanefreight.local` = Domain | `<PORTS>` = Discovered comma-separated ports | `forend` = Authorised username. *Replace placeholders before running commands.*
 
 ---
 
@@ -108,21 +108,21 @@ EOF
 >  mkdir -p {scans,loot,web,creds,exploits,screenshots,notes}
 > 
 > # 1. Discover live hosts on an authorised lab subnet
-> sudo nmap -sn <SUBNET> -oA scans/discovery
+> sudo nmap -sn 172.16.5.0/23 -oA scans/discovery
 > 
 > # 2. Full TCP scan: all 65,535 ports (Use -T3 for stability)
-> sudo nmap -Pn -p- --reason -T3 <IP> -oA scans/tcp_full 
+> sudo nmap -Pn -p- --reason -T3 172.16.5.25 -oA scans/tcp_full 
 > # faster check for labs 
-> nmap -p- --min-rate 1000 -T4 -Pn <target> -oA scans/tcp_all
+> nmap -p- --min-rate 1000 -T4 -Pn 172.16.5.25 -oA scans/tcp_all
 > 
 > # 3. Extract ports into a variable for targeted scanning
 > ports=$(cat scans/tcp_full.nmap | grep '^[0-9]' | cut -d '/' -f 1 | tr '\n' ',' | sed 's/,$//')
 > 
 > # 4. Targeted service/version scan on discovered ports ONLY
-> sudo nmap -Pn -sC -sV --reason -p $ports <IP> -oA scans/tcp_services
+> sudo nmap -Pn -sC -sV --reason -p $ports 172.16.5.25 -oA scans/tcp_services
 > 
 > # 5. Common UDP ports (expand if clues justify it)
-> sudo nmap -Pn -sU --top-ports 100 -sV --reason <IP> -oA scans/udp_top100
+> sudo nmap -Pn -sU --top-ports 100 -sV --reason 172.16.5.25 -oA scans/udp_top100
 > 
 > # 6. Summarise open ports from grepable output
 > grep -E '/open/' scans/tcp_full.gnmap
@@ -144,20 +144,20 @@ EOF
 > [!EXAMPLE] 🛠️ **Name, DNS, TLS, and Web Clues**
 > ```bash
 > # Reverse lookup and common DNS records
-> dig -x <IP>
-> dig @<DNS-IP> <DOMAIN> A
-> dig @<DNS-IP> <DOMAIN> MX
-> dig @<DNS-IP> <DOMAIN> TXT
-> dig @<DNS-IP> _ldap._tcp.dc._msdcs.<DOMAIN> SRV
+> dig -x 172.16.5.25
+> dig @172.16.5.5 inlanefreight.local A
+> dig @172.16.5.5 inlanefreight.local MX
+> dig @172.16.5.5 inlanefreight.local TXT
+> dig @172.16.5.5 _ldap._tcp.dc._msdcs.inlanefreight.local SRV
 > 
 > # TLS certificate and supported ciphers
-> nmap -p 443 --script ssl-cert,ssl-enum-ciphers <IP>
-> openssl s_client -connect <IP>:443 -servername <HOST> -showcerts </dev/null
+> nmap -p 443 --script ssl-cert,ssl-enum-ciphers 172.16.5.25
+> openssl s_client -connect 172.16.5.25:443 -servername 172.16.5.25 -showcerts </dev/null
 > 
 > # HTTP headers, redirects, and technology clues
-> curl -sS -D headers.txt -o page.html -L http://<HOST>/
-> whatweb http://<HOST>/
-> httpx -u http://<HOST>/ -status-code -title -tech-detect -follow-redirects
+> curl -sS -D headers.txt -o page.html -L http://172.16.5.25/
+> whatweb http://172.16.5.25/
+> httpx -u http://172.16.5.25/ -status-code -title -tech-detect -follow-redirects
 > ```
 > - [ ] Add discovered hostnames to local name resolution (`/etc/hosts`) only when needed and authorised.  
 > - [ ] Check web services on **all discovered HTTP(S) ports**, not only 80/443.  
@@ -183,30 +183,30 @@ EOF
 > [!EXAMPLE] 🛠️ **Core Web Commands**
 > ```bash
 > # Headers and technology
-> curl -sS -D - -o /dev/null -L http://<HOST>/
-> whatweb http://<HOST>/
+> curl -sS -D - -o /dev/null -L http://172.16.5.25/
+> whatweb http://172.16.5.25/
 > 
 > # Directory and file discovery (preferred)
-> feroxbuster -u http://<HOST>/ \
+> feroxbuster -u http://172.16.5.25/ \
 >   -w /usr/share/seclists/Discovery/Web-Content/raft-medium-directories.txt \
 >   -x php,asp,aspx,jsp,html,js,json,txt,bak,old,zip,conf \
 >   -o web/ferox.txt
 > 
 > # Virtual-host discovery (adjust wordlist/domain)
 > # First find baseline size, then:
-> ffuf -u http://<IP>/ -H 'Host: FUZZ.<DOMAIN>' -w <VHOST_WORDLIST> -ac
+> ffuf -u http://172.16.5.25/ -H 'Host: FUZZ.inlanefreight.local' -w <VHOST_WORDLIST> -ac
 > 
 > # Common metadata and exposed artefacts loop
 > for p in robots.txt sitemap.xml .well-known/security.txt .git/HEAD .env backup.zip phpinfo.php; do
 >   printf '%-30s ' "$p"
->   curl -s -o /dev/null -w '%{http_code} %{size_download}\n' "http://<HOST>/$p"
+>   curl -s -o /dev/null -w '%{http_code} %{size_download}\n' "http://172.16.5.25/$p"
 > done
 > ```
 > [!WARNING] ⚠️ **Response Codes are Clues, Not Proof:** A `200 OK` does not mean a file is readable or sensitive. Confirm the actual content safely.
 
 ### 🧩 Web Platform Branches
 > [!NOTE] 📌 **Platform-Specific Focus Areas**  
-> - **WordPress:** Identify core/theme/plugin versions. Review exposed REST routes, login, uploads. Use `wpscan --url http://<HOST>/ --enumerate p,t --plugins-detection passive`.  
+> - **WordPress:** Identify core/theme/plugin versions. Review exposed REST routes, login, uploads. Use `wpscan --url http://172.16.5.25/ --enumerate p,t --plugins-detection passive`.  
 > - **Drupal/Joomla:** Identify version and enabled modules. Check common public metadata paths only as leads.  
 > - **Git/SVN Exposure:** Confirm repository metadata is accessible. Inspect history, branches, deleted files, config, and secrets.  
 > - **IIS/WebDAV:** Fingerprint methods. Establish whether write permissions exist using an approved harmless test only.  
@@ -225,9 +225,9 @@ EOF
 > [!CHECK] 🕵️ **What to Check:** Anonymous access, readable directories, backup archives, source code, configs, keys, and FTPS/TLS support.  
 > [!EXAMPLE] 🛠️ **Commands**
 > ```bash
-> nmap -sV -p 21 --script ftp-syst,ftp-anon <IP>
-> nmap -sU -p 69 --script tftp-enum <IP>
-> ftp <IP> # or lftp <IP>
+> nmap -sV -p 21 --script ftp-syst,ftp-anon 172.16.5.25
+> nmap -sU -p 69 --script tftp-enum 172.16.5.25
+> ftp 172.16.5.25 # or lftp 172.16.5.25
 > ```
 > [!WARNING] ⚠️ **Pitfall:** FTP is not SFTP and may expose credentials/data in cleartext. Do not infer write access from successful login; confirm effective permissions.
 
@@ -235,12 +235,12 @@ EOF
 > [!CHECK] 🕵️ **What to Check:** Null/guest access, share read/write rights, SYSVOL/NETLOGON, scripts, deployment files, SMB dialects, and signing status.  
 > [!EXAMPLE] 🛠️ **Commands**
 > ```bash
-> nmap -p 139,445 --script smb-protocols,smb-os-discovery,smb-security-mode <IP>
-> smbclient -L //<IP>/ -N
-> smbmap -H <IP>
-> enum4linux-ng -A <IP>
-> netexec smb <IP> -u '' -p '' --shares
-> netexec smb <IP> -u '<USER>' -p '<PASSWORD>' --shares --users --groups --pass-pol
+> nmap -p 139,445 --script smb-protocols,smb-os-discovery,smb-security-mode 172.16.5.25
+> smbclient -L //172.16.5.25/ -N
+> smbmap -H 172.16.5.25
+> enum4linux-ng -A 172.16.5.25
+> netexec smb 172.16.5.25 -u '' -p '' --shares
+> netexec smb 172.16.5.25 -u 'forend' -p 'Klmcargo2' --shares --users --groups --pass-pol
 > ```
 > [!WARNING] ⚠️ **Interpretation:** Signing disabled is not proof that relay is feasible. Confirm target protections separately. A share listing does not prove read/write access.
 
@@ -248,11 +248,11 @@ EOF
 > [!CHECK] 🕵️ **What to Check:** Export paths, client restrictions, read/write access, file ownership, and sensitive files.  
 > [!EXAMPLE] 🛠️ **Commands**
 > ```bash
-> rpcinfo -p <IP>
-> showmount -e <IP>
-> nmap -sV -p 111,2049 --script nfs-showmount,nfs-ls,nfs-statfs <IP>
+> rpcinfo -p 172.16.5.25
+> showmount -e 172.16.5.25
+> nmap -sV -p 111,2049 --script nfs-showmount,nfs-ls,nfs-statfs 172.16.5.25
 > sudo mkdir -p /mnt/nfs
-> sudo mount -t nfs -o ro,nolock <IP>:/<EXPORT> /mnt/nfs
+> sudo mount -t nfs -o ro,nolock 172.16.5.25:/<EXPORT> /mnt/nfs
 > find /mnt/nfs -maxdepth 4 -type f -ls
 > sudo umount /mnt/nfs # CLEANUP
 > ```
@@ -261,18 +261,18 @@ EOF
 > [!CHECK] 🕵️ **What to Check:** Module names, anonymous listing, readable paths, backup contents.  
 > [!EXAMPLE] 🛠️ **Commands**
 > ```bash
-> nmap -sV -p 873 --script rsync-list-modules <IP>
-> rsync --list-only rsync://<IP>/<MODULE>/
-> rsync -av rsync://<IP>/<MODULE>/ ./rsync_dump/
+> nmap -sV -p 873 --script rsync-list-modules 172.16.5.25
+> rsync --list-only rsync://172.16.5.25/<MODULE>/
+> rsync -av rsync://172.16.5.25/<MODULE>/ ./rsync_dump/
 > ```
 
 ### 🌍 DNS (TCP/UDP 53)
 > [!CHECK] 🕵️ **What to Check:** A/AAAA, MX, NS, TXT, SRV, reverse DNS, subdomains, zone-transfer exposure, and recursion availability.  
 > [!EXAMPLE] 🛠️ **Commands**
 > ```bash
-> dig @<DNS-IP> <DOMAIN> ANY
-> dig @<DNS-IP> _ldap._tcp.dc._msdcs.<DOMAIN> SRV
-> dig axfr @<DNS-IP> <DOMAIN>
+> dig @172.16.5.5 inlanefreight.local ANY
+> dig @172.16.5.5 _ldap._tcp.dc._msdcs.inlanefreight.local SRV
+> dig axfr @172.16.5.5 inlanefreight.local
 > ```
 > [!INFO] 💡 **Note:** AXFR failure does not mean DNS enumeration is complete. Use certificate names and app references to expand the hostname list.
 
@@ -280,16 +280,16 @@ EOF
 > [!CHECK] 🕵️ **What to Check:** SMTP capabilities, STARTTLS, certificate, auth mechanisms, relay policy, and mailbox access (with authorised creds).  
 > [!EXAMPLE] 🛠️ **Commands**
 > ```bash
-> nmap -sV -p 25,587 --script smtp-commands,smtp-ntlm-info <IP>
-> openssl s_client -starttls smtp -connect <IP>:587 -crlf
+> nmap -sV -p 25,587 --script smtp-commands,smtp-ntlm-info 172.16.5.25
+> openssl s_client -starttls smtp -connect 172.16.5.25:587 -crlf
 > ```
 
 ### 📊 SNMP (UDP 161/162)
 > [!CHECK] 🕵️ **What to Check:** Version, community-string exposure, system details, interfaces, routes, processes, and users.  
 > [!EXAMPLE] 🛠️ **Commands**
 > ```bash
-> snmpwalk -v2c -c 'public' <IP> 1.3.6.1.2.1.1
-> snmpwalk -v2c -c 'public' <IP> 1.3.6.1.2.1.25.4.2.1.2
+> snmpwalk -v2c -c 'public' 172.16.5.25 1.3.6.1.2.1.1
+> snmpwalk -v2c -c 'public' 172.16.5.25 1.3.6.1.2.1.25.4.2.1.2
 > ```
 > [!WARNING] ⚠️ **Pitfall:** Prefer read-only queries. Do not issue SET operations.
 
@@ -297,9 +297,9 @@ EOF
 > [!CHECK] 🕵️ **What to Check:** Domain/DC names, naming contexts, users, groups, descriptions, SPNs, password policy, delegation, and readable SYSVOL/NETLOGON.  
 > [!EXAMPLE] 🛠️ **Commands**
 > ```bash
-> ldapsearch -x -H ldap://<DC-IP> -s base namingcontexts defaultNamingContext
-> ldapsearch -x -H ldap://<IP> -b 'DC=<DOMAIN>,DC=<TLD>' '(objectClass=user)' sAMAccountName description
-> netexec ldap <DC-IP> -u '<USER>' -p '<PASSWORD>' --users --groups --pass-pol --trusted-for-delegation
+> ldapsearch -x -H ldap://172.16.5.5 -s base namingcontexts defaultNamingContext
+> ldapsearch -x -H ldap://172.16.5.25 -b 'DC=inlanefreight.local,DC=<TLD>' '(objectClass=user)' sAMAccountName description
+> netexec ldap 172.16.5.5 -u 'forend' -p 'Klmcargo2' --users --groups --pass-pol --trusted-for-delegation
 > ```
 > [!DANGER] 🚫 **Warning:** Kerberos password testing is policy-sensitive. Do not spray without explicit approval and lockout-policy review.
 
@@ -307,24 +307,24 @@ EOF
 > [!CHECK] 🕵️ **What to Check:** Version, supported algorithms, host keys, auth methods, and exposed private keys/backups.  
 > [!EXAMPLE] 🛠️ **Commands**
 > ```bash
-> nmap -sV -p 22 --script ssh-hostkey,ssh2-enum-algos <IP>
-> ssh -vvv <USER>@<IP>
+> nmap -sV -p 22 --script ssh-hostkey,ssh2-enum-algos 172.16.5.25
+> ssh -vvv forend@172.16.5.25
 > ```
 
 ### 🖥️ RDP / WinRM / VNC / Telnet (TCP 3389, 5985/5986, 5900+, 23)
 > [!CHECK] 🕵️ **What to Check:** RDP NLA, TLS/certificate, WinRM HTTP vs HTTPS, VNC auth, and cleartext protocol risks.  
 > [!EXAMPLE] 🛠️ **Commands**
 > ```bash
-> nmap -sV -p 3389 --script rdp-enum-encryption,rdp-ntlm-info <IP>
-> nmap -sV -p 5985,5986 <IP>
+> nmap -sV -p 3389 --script rdp-enum-encryption,rdp-ntlm-info 172.16.5.25
+> nmap -sV -p 5985,5986 172.16.5.25
 > ```
 
 ### 🗄️ Databases (MSSQL 1433, MySQL 3306, PostgreSQL 5432, Oracle 1521)
 > [!CHECK] 🕵️ **What to Check:** Version, auth mode, TLS, default/anonymous access, current identity, roles/grants, and accessible schemas.  
 > [!EXAMPLE] 🛠️ **Commands**
 > ```bash
-> nmap -sV -p 1433 --script ms-sql-info,ms-sql-ntlm-info <IP>
-> impacket-mssqlclient '<DOMAIN>/<USER>:<PASSWORD>@<IP>' -windows-auth
+> nmap -sV -p 1433 --script ms-sql-info,ms-sql-ntlm-info 172.16.5.25
+> impacket-mssqlclient 'inlanefreight.local/forend:Klmcargo2@172.16.5.25' -windows-auth
 > ```
 > [!WARNING] ⚠️ **Pitfall:** RCE and file read/write require specific privileges. Do not assume they are enabled just because the port is open.
 
@@ -332,9 +332,9 @@ EOF
 > [!CHECK] 🕵️ **What to Check:** Authentication, network exposure, version, data/index names, and effective read/write permissions.  
 > [!EXAMPLE] 🛠️ **Commands**
 > ```bash
-> redis-cli -h <IP> PING
-> redis-cli -h <IP> INFO server
-> curl -sS 'http://<IP>:9200/_cat/indices?v'
+> redis-cli -h 172.16.5.25 PING
+> redis-cli -h 172.16.5.25 INFO server
+> curl -sS 'http://172.16.5.25:9200/_cat/indices?v'
 > ```
 > [!DANGER] 🚫 **Warning:** Do not change Redis config, write SSH keys, or modify DB contents as an enumeration step. Sample only minimum data.
 
@@ -342,10 +342,10 @@ EOF
 > [!CHECK] 🕵️ **When to Check:** When ports 623, 2375, 6443, 1883, 1099, or 5060 are discovered.  
 > [!EXAMPLE] 🛠️ **Commands**
 > ```bash
-> nmap -sU -p 623 --script ipmi-version,ipmi-cipher-zero <IP>
-> curl -sS -i http://<IP>:2375/version # Docker
-> curl -k -i https://<IP>:6443/version # K8s
-> nmap -sV -p 1099 --script rmi-dumpregistry <IP>
+> nmap -sU -p 623 --script ipmi-version,ipmi-cipher-zero 172.16.5.25
+> curl -sS -i http://172.16.5.25:2375/version # Docker
+> curl -k -i https://172.16.5.25:6443/version # K8s
+> nmap -sV -p 1099 --script rmi-dumpregistry 172.16.5.25
 > ```
 
 ---
@@ -362,14 +362,14 @@ EOF
 
 > [!EXAMPLE] 🛠️ **Organise and Search Authorised Loot**
 > ```bash
-> mkdir -p loot/<TARGET>/{scans,web,smb,ftp,nfs,ldap,db,creds,notes,evidence}
+> mkdir -p loot/172.16.5.25/{scans,web,smb,ftp,nfs,ldap,db,creds,notes,evidence}
 > 
 > # Search collected files for likely secret indicators
 > grep -RniE 'password|passwd|secret|token|api[_-]?key|private key|cpassword|connectionString' \
->   loot/<TARGET>/ > loot/<TARGET>/notes/secret-hits.txt
+>   loot/172.16.5.25/ > loot/172.16.5.25/notes/secret-hits.txt
 > 
 > # Hash evidence files for integrity
-> find loot/<TARGET>/evidence -type f -print0 | sort -z | xargs -0 -r sha256sum > loot/<TARGET>/evidence/SHA256SUMS.txt
+> find loot/172.16.5.25/evidence -type f -print0 | sort -z | xargs -0 -r sha256sum > loot/172.16.5.25/evidence/SHA256SUMS.txt
 > ```
 
 ---

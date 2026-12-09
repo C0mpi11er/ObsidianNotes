@@ -20,7 +20,7 @@
 > Know where the data lives and how to access it.
 > - [ ] **The Crown Jewels (`ntds.dit`)**: `C:\Windows\NTDS\ntds.dit`. The primary database holding users, groups, computers, GPOs, and NTLM/Kerberos hashes.
 > - [ ] **SAM Database**: `C:\Windows\System32\config\SAM`. Stores *local* account NTLM hashes (separate from the domain database).
-> - [ ] **SYSVOL**: Replicated shared folder (`\\<DOMAIN>\SYSVOL\<DOMAIN>\Policies`) holding GPO templates and scripts. Readable by all authenticated users by default.
+> - [ ] **SYSVOL**: Replicated shared folder (`\\inlanefreight.local\SYSVOL\inlanefreight.local\Policies`) holding GPO templates and scripts. Readable by all authenticated users by default.
 > 
 > > [!DANGER] Critical Target
 > > Gaining access to `ntds.dit` (via VSS, DCSync, or NTDSUtil) is often the definitive "game over" moment in an AD engagement.

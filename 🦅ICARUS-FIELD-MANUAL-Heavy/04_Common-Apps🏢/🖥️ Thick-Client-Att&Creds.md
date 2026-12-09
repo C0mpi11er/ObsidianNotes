@@ -47,7 +47,7 @@ grep -iE "password|api_key|connection|user" strings_output.txt
 ```text
 # Tool: Burp Suite / Wireshark
 1. Configure the thick client to proxy through Burp (if HTTP/HTTPS).
-2. For raw TCP/UDP, use Wireshark with display filter: `ip.addr == <TARGET_IP>`
+2. For raw TCP/UDP, use Wireshark with display filter: `ip.addr == 172.16.5.25`
 3. Look for cleartext authentication, hardcoded tokens, or SQL queries.
 ```
 

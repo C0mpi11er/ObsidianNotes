@@ -26,7 +26,7 @@ Determine which IP addresses are active within the target scope using multiple d
 sudo arp-scan -l --interface=tun0
 
 # Nmap Ping Sweep (Routed Networks)
-nmap -sn -T4 <SUBNET>/24 -oG hosts_live.gnmap
+nmap -sn -T4 172.16.5.0/23/24 -oG hosts_live.gnmap
 ```
 
 ## Manual (Targeted)
@@ -35,10 +35,10 @@ nmap -sn -T4 <SUBNET>/24 -oG hosts_live.gnmap
 
 ```bash
 # Standard ping
-ping -c 3 <TARGET_IP>
+ping -c 3 172.16.5.25
 
 # Parallel ping sweep
-fping -a -g <SUBNET>/24 2>/dev/null
+fping -a -g 172.16.5.0/23/24 2>/dev/null
 ```
 
 ### TCP SYN Probe
@@ -47,7 +47,7 @@ fping -a -g <SUBNET>/24 2>/dev/null
 > Use when ICMP is blocked by firewalls. Common ports: 80, 443, 22, 445.
 
 ```bash
-nmap -sn -PS80,443,22,445 <SUBNET>/24
+nmap -sn -PS80,443,22,445 172.16.5.0/23/24
 ```
 
 ---
@@ -121,7 +121,7 @@ traceroute -m 5 <KNOWN_HOST>
 
 ### EXPLOIT
 ```bash
-nmap -sn -T4 <SUBNET>/24 -oG hosts_icmp.gnmap
+nmap -sn -T4 172.16.5.0/23/24 -oG hosts_icmp.gnmap
 grep "Up" hosts_icmp.gnmap | awk '{print $2}' > live_hosts.txt
 ```
 
@@ -142,7 +142,7 @@ Hosts found?
 ### EXPLOIT
 ```bash
 # Probe common services
-nmap -sn -PS21,22,23,25,53,80,110,139,443,445,3389 <SUBNET>/24 -oG hosts_tcp.gnmap
+nmap -sn -PS21,22,23,25,53,80,110,139,443,445,3389 172.16.5.0/23/24 -oG hosts_tcp.gnmap
 ```
 
 > [!WARNING]  
@@ -195,9 +195,9 @@ HOST DISCOVERY
 |Method|Command|Best For|
 |---|---|---|
 |ARP|`sudo arp-scan -l`|Local segment|
-|ICMP|`nmap -sn <SUBNET>`|Routed networks|
-|TCP SYN|`nmap -sn -PS80,443 <SUBNET>`|ICMP-filtered|
-|Parallel Ping|`fping -a -g <SUBNET>/24`|Fast bulk check|
+|ICMP|`nmap -sn 172.16.5.0/23`|Routed networks|
+|TCP SYN|`nmap -sn -PS80,443 172.16.5.0/23`|ICMP-filtered|
+|Parallel Ping|`fping -a -g 172.16.5.0/23/24`|Fast bulk check|
 |Extract IPs|`grep "Up" *.gnmap \| awk '{print $2}'`|Parsing results|
 
 ---

@@ -69,7 +69,7 @@ sudo nmap -v -A -iL live_hosts.txt -oA /home/htb-student/Documents/host-enum
                           │
                           ▼
                  Phase 2: Active Host Discovery
-                 (fping -asgq <CIDR>)
+                 (fping -asgq 172.16.5.0/23)
                           │
                           ▼
                  Phase 3: Service Enumeration
@@ -242,14 +242,14 @@ INITIAL AD ENUMERATION WORKFLOW
 │    └── Wireshark / Responder -A → Find IPs & Hostnames silently
 │
 ├── 2. ACTIVE DISCOVERY
-│    └── fping -asgq <CIDR> → Filter down to live hosts only
+│    └── fping -asgq 172.16.5.0/23 → Filter down to live hosts only
 │
 ├── 3. SERVICE ENUMERATION
 │    ├── Nmap -A -Pn on DC (Look for 88, 389, 445)
 │    └── Nmap -A -Pn on Legacy (Look for 1433, 80, 445)
 │
 ├── 4. USER ENUMERATION
-│    └── kerbrute userenum -d DOMAIN --dc <IP> wordlist.txt
+│    └── kerbrute userenum -d DOMAIN --dc 172.16.5.25 wordlist.txt
 │
 └── 5. DOCUMENT & PLAN
      ├── Save all outputs (-oA)
@@ -262,12 +262,12 @@ INITIAL AD ENUMERATION WORKFLOW
 
 | Goal | Command / Syntax |
 |---|---|
-| **Passive Responder** | `sudo responder -I <interface> -A` |
+| **Passive Responder** | `sudo responder -I ens224 -A` |
 | **ICMP Sweep** | `fping -asgq 172.16.5.0/23` |
-| **Nmap Aggressive** | `sudo nmap -A -v -Pn <target>` |
-| **Nmap Network Grep** | `sudo nmap -A -Pn -T5 -oG ./nmapOutput <CIDR>` |
+| **Nmap Aggressive** | `sudo nmap -A -v -Pn 172.16.5.25` |
+| **Nmap Network Grep** | `sudo nmap -A -Pn -T5 -oG ./nmapOutput 172.16.5.0/23` |
 | **Compile Kerbrute** | `make all && sudo mv kerbrute_linux_amd64 /usr/local/bin/kerbrute` |
-| **Kerbrute Userenum** | `kerbrute userenum -d <DOMAIN> --dc <DC_IP> <wordlist> -o <output>` |
+| **Kerbrute Userenum** | `kerbrute userenum -d inlanefreight.local --dc 172.16.5.5 /usr/share/wordlists/rockyou.txt -o <output>` |
 | **Extract Open Ports** | `awk '/<PORT>\/open/ {print $2}' nmap_output.gnmap` |
 | **Format Usernames** | `cat valid_users \| cut -d@ -f1 > usernames.txt` |
 

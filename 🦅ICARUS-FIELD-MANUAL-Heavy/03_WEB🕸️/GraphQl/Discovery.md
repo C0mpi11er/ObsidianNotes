@@ -1,7 +1,3 @@
-Here is the simplified, clear, and structured breakdown of the "Information Disclosure" lecture, formatted specifically for your Obsidian vault and OSCP Master Checklist.
-
-***
-
 # Information Disclosure in GraphQL
 
 > [!TLDR] 
@@ -23,7 +19,7 @@ Different GraphQL engines (e.g., Graphene, Apollo, Express-GraphQL) have differe
 > [!NOTE] **Tool: `graphw00f`**
 > This Python tool sends a mix of valid and malformed queries to observe how the backend responds, allowing it to fingerprint the engine.
 > ```bash
-> python3 main.py -d -f -t http://<TARGET_IP>
+> python3 main.py -d -f -t http://172.16.5.25
 > ```
 > **Output Value:** It identifies the engine (e.g., `Graphene`) and provides a direct link to the **GraphQL Threat Matrix**, which tells you exactly what security features are missing (e.g., "Query Depth Limit not supported").
 
@@ -192,7 +188,7 @@ query IntrospectionQuery {
 ## OSCP Master Checklist: GraphQL Information Disclosure
 
 > [!CHECK] **Add these to your Web/API Enumeration Checklist:**
-> - [ ] **Fingerprint Engine:** Run `graphw00f` (`python3 main.py -d -f -t http://<IP>`) to identify the GraphQL engine and consult the GraphQL Threat Matrix for specific weaknesses.
+> - [ ] **Fingerprint Engine:** Run `graphw00f` (`python3 main.py -d -f -t http://172.16.5.25`) to identify the GraphQL engine and consult the GraphQL Threat Matrix for specific weaknesses.
 > - [ ] **Check for GraphiQL:** Navigate to `/graphql` in a browser to see if the interactive IDE is exposed.
 > - [ ] **Test Introspection:** Run a basic `__schema` query to check if introspection is enabled.
 > - [ ] **Map Custom Types:** If enabled, query `__type(name: "UserObject")` (or similar) to hunt for sensitive fields (`password`, `email`, `role`, `token`).

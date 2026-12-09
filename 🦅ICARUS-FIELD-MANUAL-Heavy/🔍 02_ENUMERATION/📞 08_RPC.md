@@ -23,10 +23,10 @@ Leverage the Remote Procedure Call (RPC) service to query the Security Account M
 
 ```bash
 # Nmap RPC Scripts
-nmap -p 135,445 --script msrpc-enum,rpc-grind,rpcinfo <TARGET_IP> -oA rpc_enum
+nmap -p 135,445 --script msrpc-enum,rpc-grind,rpcinfo 172.16.5.25 -oA rpc_enum
 
 # CrackMapExec (RPC Info)
-crackmapexec smb <TARGET_IP> -u '' -p '' --users
+crackmapexec smb 172.16.5.25 -u '' -p '' --users
 ```
 
 ## Manual
@@ -35,10 +35,10 @@ crackmapexec smb <TARGET_IP> -u '' -p '' --users
 
 ```bash
 # Connect via RPCClient (Null Session)
-rpcclient -U "" -N <TARGET_IP>
+rpcclient -U "" -N 172.16.5.25
 
 # If that fails, try with a valid low-priv user
-rpcclient -U "user%password" <TARGET_IP>
+rpcclient -U "user%password" 172.16.5.25
 ```
 
 > [!CHECK]  
@@ -137,11 +137,11 @@ rpcclient $> lookupsid 500
 
 ```bash
 # Impacket Lookupsid (Automated RID Brute)
-impacket-lookupsid ''@<TARGET_IP> 500 1100
+impacket-lookupsid ''@172.16.5.25 500 1100
 
 # Manual Loop (if tools fail)
 for i in $(seq 500 1100); do
-    rpcclient -N -U "" <TARGET_IP> -c "lookupsid $i" | grep -v "unknown"
+    rpcclient -N -U "" 172.16.5.25 -c "lookupsid $i" | grep -v "unknown"
 done
 ```
 
@@ -238,12 +238,12 @@ RPC ENUMERATION
 
 |Goal|Command|
 |---|---|
-|Bind RPC|`rpcclient -U "" -N <IP>`|
+|Bind RPC|`rpcclient -U "" -N 172.16.5.25`|
 |Server Info|`rpcclient $> srvinfo`|
 |List Users|`rpcclient $> enumdomusers`|
 |List Groups|`rpcclient $> enumdomgroups`|
 |User Details|`rpcclient $> queryuser <RID>`|
-|RID Cycle|`impacket-lookupsid ''@<IP> 500 1100`|
+|RID Cycle|`impacket-lookupsid ''@172.16.5.25 500 1100`|
 |Password Policy|`rpcclient $> getdompwinfo`|
 |List Shares|`rpcclient $> netshareenumall`|
 

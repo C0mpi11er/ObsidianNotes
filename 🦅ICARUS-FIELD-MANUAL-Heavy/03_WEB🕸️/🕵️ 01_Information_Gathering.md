@@ -208,7 +208,7 @@ WEB INFO GATHERING
 | Active Subdomains | `amass enum -active -d example.com` |
 | Tech Identification | `whatweb -a 3 https://example.com` |
 | WAF Detection | `wafw00f https://example.com` |
-| Directory Fuzzing | `ffuf -u https://example.com/FUZZ -w <wordlist>` |
+| Directory Fuzzing | `ffuf -u https://example.com/FUZZ -w /usr/share/wordlists/rockyou.txt` |
 | Parameter Discovery | `arjun -u https://example.com/page` |
 | Web Archiving | `echo "example.com" \| waybackurls` |
 | Automated Framework | `./finalrecon.py --full --url https://example.com` |

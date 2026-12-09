@@ -3,9 +3,9 @@
 
 > [!EXAMPLE] Identify Hash Type
 > ```bash
-> hash-identifier <hash>
-> hashid <hash>
-> name-that-hash -t <hash>
+> hash-identifier 2b576acbe6bcfda7294d6bd18041b8fe
+> hashid 2b576acbe6bcfda7294d6bd18041b8fe
+> name-that-hash -t 2b576acbe6bcfda7294d6bd18041b8fe
 > ```
 
 > [!CHECK] Common Hashcat Modes

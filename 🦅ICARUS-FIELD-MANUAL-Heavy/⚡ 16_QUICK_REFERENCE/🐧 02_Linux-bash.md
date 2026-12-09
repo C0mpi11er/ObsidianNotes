@@ -331,7 +331,7 @@ log() {
 
 main() {
   if [[ $# -lt 1 ]]; then
-    echo "Usage: $0 <target>"
+    echo "Usage: $0 172.16.5.25"
     exit 1
   fi
 

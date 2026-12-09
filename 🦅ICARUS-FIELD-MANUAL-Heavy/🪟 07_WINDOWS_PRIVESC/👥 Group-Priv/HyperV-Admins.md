@@ -159,7 +159,7 @@ After extraction:
 ```bash
 # Verify hash extraction on attack machine
 cat secretsdump.out | grep "Administrator"
-# Expected: Administrator:500:aad3b435b51404eeaad3b435b51404ee:<NTLM_HASH>:::
+# Expected: Administrator:500:aad3b435b51404eeaad3b435b51404ee:2b576acbe6bcfda7294d6bd18041b8fe:::
 ```
 
 > [!SUCCESS]  

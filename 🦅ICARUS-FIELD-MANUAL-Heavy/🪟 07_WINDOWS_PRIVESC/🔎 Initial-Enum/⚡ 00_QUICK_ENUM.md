@@ -187,7 +187,7 @@ After initial enumeration:
 ```cmd
 # Confirm findings
 whoami /priv | findstr "Enabled"
-net user <username>
+net user forend
 ```
 
 > [!SUCCESS]  

@@ -117,10 +117,10 @@ Computer Enum -> Export CSV -> Filter for Stale/Old OS -> Check Delegation Flags
 
 ## 🔗 Related Topics
 
-- [[Active Directory Delegation (RBCD & Unconstrained)]]
-- [[Mimikatz & Credential Dumping]]
-- [[Kerberos S4U2Self / S4U2Proxy]]
-- [[LAPS (Local Administrator Password Solution)]]
+- [[🤝 14_Delegation]]
+- [[🪟 06_Windows_Credentials]]
+- [[🤝 14_Delegation]]
+- **LAPS (Local Administrator Password Solution)**
 
 ---
 
@@ -130,4 +130,3 @@ Computer Enum -> Export CSV -> Filter for Stale/Old OS -> Check Delegation Flags
 - [ ] Sort the CSV to identify the oldest active machine in the domain.
 - [ ] Use SharpView to specifically query for computers with `-Unconstrained` delegation.
 - [ ] Identify a machine with `-TrustedToAuth` and note which services it is allowed to delegate to.
-```

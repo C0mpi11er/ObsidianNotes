@@ -193,7 +193,7 @@ history -c
 ```text
 HASHCAT WORKFLOW
 │
-├── 1. Identify: hashid -m <hash> → Get Mode (-m)
+├── 1. Identify: hashid -m 2b576acbe6bcfda7294d6bd18041b8fe → Get Mode (-m)
 ├── 2. Start Simple: -a 0 (Dictionary) + -r best64.rule
 ├── 3. Escalate: -a 6 / -a 7 (Hybrid) with targeted wordlists
 ├── 4. Brute Force: -a 3 (Mask) with custom charsets (?l?u?d?s)

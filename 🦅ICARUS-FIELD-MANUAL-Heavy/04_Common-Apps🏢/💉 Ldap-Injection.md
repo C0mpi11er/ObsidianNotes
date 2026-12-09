@@ -10,7 +10,7 @@
 ## 01 — DISCOVERY
 
 ```
-nmap -Pn -sV -p 389,636,3268,3269 <TARGET_IP>
+nmap -Pn -sV -p 389,636,3268,3269 172.16.5.25
 ```
 
 Look for LDAP-backed login, user search, password reset, or account lookup features.

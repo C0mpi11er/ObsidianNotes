@@ -193,7 +193,7 @@ net group "Enterprise Admins" /domain
 
 :: 4. Enumerate domain users and specific user details
 net user /domain
-net user <username> /domain
+net user forend /domain
 
 :: 5. Local administrators (check for domain users added locally)
 net localgroup administrators
@@ -329,7 +329,7 @@ LIVING OFF THE LAND WORKFLOW
 | **Security** | `netsh advfirewall show allprofiles` | Enumerate firewall state and rules |
 | **Sessions** | `qwinsta` | List active RDP/console sessions |
 | **Domain** | `net group /domain` | List all domain security groups |
-| **Domain** | `net user <user> /domain` | Get detailed info on a specific domain user |
+| **Domain** | `net user forend /domain` | Get detailed info on a specific domain user |
 | **Stealth** | `net1 group /domain` | Evade basic string detection monitoring the `net` command |
 | **WMI** | `wmic ntdomain get DomainName,DomainControllerAddress` | Identify domain trusts and DC IPs |
 | **LDAP** | `dsquery * -filter "(userAccountControl:1.2.840.113556.1.4.803:=8192)"` | Find Domain Controllers |
