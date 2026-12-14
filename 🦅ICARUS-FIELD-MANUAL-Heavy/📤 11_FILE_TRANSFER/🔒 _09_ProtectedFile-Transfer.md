@@ -374,3 +374,8 @@ PROTECTED FILE TRANSFER
 
 > [!WARNING]  
 > **Never exfiltrate real client PII, financial records, or trade secrets unless it is the explicit, documented goal of the engagement.** When testing DLP, *always* use synthetically generated dummy data. A single data leak can result in severe legal, financial, and reputational damage to you, your employer, and the client.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ FT_HUB]]  ·  Manual home → [[README]]
+

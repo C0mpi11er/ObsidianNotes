@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** You have obtained an NTLM hash (via SAM, NTDS.dit, LSASS, or network capture) and need to move laterally without cracking it to plaintext.
 >
@@ -246,3 +244,10 @@ PASS THE HASH WORKFLOW
 > **1. Get Hash → 2. Format (LM:NTLM) → 3. Pick Tool (Mimikatz/Impacket/NetExec) → 4. Execute → 5. Clean up temporary services.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🍘 CrackMapExec-Flow]] · [[🛜 NXC]] · [[🏰 12_NTDS]]

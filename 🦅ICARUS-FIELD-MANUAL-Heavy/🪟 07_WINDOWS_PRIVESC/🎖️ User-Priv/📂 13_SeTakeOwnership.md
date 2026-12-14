@@ -250,3 +250,7 @@ SE TAKE OWNERSHIP
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
+

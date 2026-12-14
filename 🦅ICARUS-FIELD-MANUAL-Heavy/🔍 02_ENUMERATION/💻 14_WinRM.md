@@ -239,3 +239,8 @@ WINRM ATTACKS
 ---
 
 Next: **15_HTTP**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

@@ -323,3 +323,8 @@ DOUBLE HOP WORKAROUND WORKFLOW
 
 > [!WARNING]  
 > **PSSession Configuration and CredSSP introduce massive security risks.** They explicitly cache credentials or allow impersonation, bypassing the Windows security model boundary. Never use these in untrusted environments, and **always** revert the changes (`Unregister-PSSessionConfiguration`) immediately after completing your enumeration to avoid leaving a persistent backdoor for other threat actors.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

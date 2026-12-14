@@ -572,3 +572,8 @@ LINUX CAPABILITIES
 > https://gtfobins.github.io/
 > 
 > Many binaries with capabilities have documented exploitation methods.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

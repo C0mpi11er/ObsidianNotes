@@ -295,3 +295,9 @@ NTDS.dit ATTACK WORKFLOW
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🔄 20_DCSync]] · [[🐈 09_Hashcat]]

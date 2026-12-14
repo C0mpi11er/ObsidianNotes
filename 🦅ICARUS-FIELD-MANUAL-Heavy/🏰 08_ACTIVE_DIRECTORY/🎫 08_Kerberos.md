@@ -44,3 +44,8 @@ The AS exchange returns a **TGT** encrypted with the `krbtgt` key; the TGS excha
 ## ALTERNATIVE
 > [!WARNING]
 > **Clock skew is the #1 silent failure.** `KRB_AP_ERR_SKEW` means sync to the DC and retry. On Linux, always target the **FQDN** (`ACADEMY-EA-DC01.INLANEFREIGHT.LOCAL`), never the IP — Kerberos validates names, and `export KRB5CCNAME=ticket.ccache` must point at your ticket before impacket `-k` calls.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

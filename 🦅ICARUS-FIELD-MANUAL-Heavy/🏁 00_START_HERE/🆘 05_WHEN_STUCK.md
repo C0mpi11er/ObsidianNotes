@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Progress halts, enumeration yields no results, or exploits fail.
 >
@@ -182,3 +180,8 @@ UNSTUCKING
 This completes the **00_START_HERE** section.
 
 Would you like to proceed to **01_RECON**, starting with **01_Host_Discovery**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ START_HUB]]  ·  Manual home → [[README]]
+

@@ -1,4 +1,3 @@
-
 ---
 tags:
   - cpts
@@ -173,3 +172,8 @@ AD User Enum -> Count/Export -> Filter for Weak Configs (AS-REP/Kerberos/Delegat
 - [ ] Identify all AS-REP Roastable users in the HTB lab environment.
 - [ ] Find a user with a password older than 180 days and analyze their group memberships.
 - [ ] Practice translating a PowerView command (e.g., `Get-DomainUser -SPN`) into its SharpView equivalent.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

@@ -54,3 +54,8 @@ Domain user/group lists (with RIDs) and the password policy — exactly what [[�
 ## ALTERNATIVE
 > [!TIP]
 > If null sessions are disabled, modern DCs still usually allow an authenticated low-priv bind — swap `-U "" -N` for `-U 'INLANEFREIGHT/forend%Klmcargo2'`.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

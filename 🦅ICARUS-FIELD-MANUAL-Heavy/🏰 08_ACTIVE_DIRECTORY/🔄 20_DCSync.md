@@ -327,3 +327,10 @@ Get-ObjectAcl "DC=domain,DC=com" -ResolveGUIDs | ? {$_.ObjectAceType -like "*Rep
 
 > [!WARNING]  
 > **DCSync is the point of no return for domain compromise.** Treat extracted `krbtgt` hashes with extreme operational security. While the attack mimics legitimate traffic, a sudden spike in Event ID 4662 from a standard user account is a massive, undeniable Indicator of Compromise (IoC). Always disable reversible encryption immediately upon discovery, as it is functionally equivalent to storing passwords in cleartext.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🏰 12_NTDS]] · [[🪙 Golden-Ticket]] · [[📜 13_ACL_Abuse]]

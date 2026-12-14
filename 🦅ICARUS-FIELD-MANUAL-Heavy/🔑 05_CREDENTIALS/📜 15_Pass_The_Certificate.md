@@ -260,3 +260,7 @@ PASS THE CERTIFICATE (ESC8)
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
+

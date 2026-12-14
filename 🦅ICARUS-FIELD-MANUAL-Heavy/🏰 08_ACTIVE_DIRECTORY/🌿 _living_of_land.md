@@ -362,3 +362,8 @@ LIVING OFF THE LAND WORKFLOW
 
 > [!WARNING]  
 > **Living Off the Land is not invisible.** While it avoids binary uploads, modern EDRs heavily monitor the *behavior* and *command-line arguments* of native tools. Using `net1` instead of `net` is a minor evasion tactic, but PowerShell Script Block Logging (Event ID 4104) will still capture the execution of malicious one-liners unless explicitly downgraded to v2.0 (which itself is a detectable anomaly). Always correlate native enumeration findings with privileged access opportunities.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

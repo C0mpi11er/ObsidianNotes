@@ -258,3 +258,10 @@ HTB LAB: WINTER2022 SPRAY
 
 > [!WARNING]  
 > **Never blindly spray without understanding the lockout policy.** Mass account lockouts are a massive Indicator of Compromise (IoC) and can cause a Denial of Service (DoS) for the client. Always use `-ErrorAction SilentlyContinue` and rely on the tool's built-in safety features to exclude near-lockout accounts. If operating externally, slow down the spray and rotate source IPs to evade rate-limiting and CAPTCHAs.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🍖 10_ASREP_Roasting]] · [[👥 02_User_Enumeration]] · [[📜 04_Pass-Pol_Enumeration]]

@@ -35,3 +35,8 @@ A step-by-step attack path (text + diagram) mapping each hop to its evidence and
 ## ALTERNATIVE
 > [!TIP]
 > Always highlight the **weakest link** — the one fix (patch, config, password) that would have stopped the whole chain. Clients act on that far more than on a flat list of findings.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ REPORT_HUB]]  ·  Manual home → [[README]]
+

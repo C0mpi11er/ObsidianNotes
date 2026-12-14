@@ -242,3 +242,7 @@ DOCKER ESCAPE WORKFLOW
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

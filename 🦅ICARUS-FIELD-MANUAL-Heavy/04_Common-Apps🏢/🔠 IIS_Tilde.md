@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Targeting legacy Microsoft IIS servers (IIS <= 7.5, Windows Server <= 2008) or environments with 8.3 filename generation enabled.
 >
@@ -226,3 +224,8 @@ IIS TILDE ENUMERATION
 This completes the **IIS Tilde Enumeration** entry for your field manual! 
 
 Would you like to proceed to another web enumeration technique (e.g., **Virtual Host Fuzzing**, **API Enumeration**), or move on to a different section like **Active Directory** or **Pivoting**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ APPS_HUB]]  ·  Manual home → [[README]]
+

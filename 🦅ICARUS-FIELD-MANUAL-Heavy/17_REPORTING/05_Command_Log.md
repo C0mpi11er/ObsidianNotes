@@ -39,3 +39,8 @@ Per-session `.log` files with timing — a defensible, replayable record.
 ## ALTERNATIVE
 > [!WARNING]
 > Keep logs **off** the target (local to your attack box). Writing your command log onto the victim both pollutes evidence and hands a blue team your entire playbook.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ REPORT_HUB]]  ·  Manual home → [[README]]
+

@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Encountering non-standard enterprise applications (App Servers, Monitoring, Search, or CMS platforms) during internal or external assessments.
 >
@@ -236,4 +234,8 @@ NOTABLE APPS ATTACK FLOW
 > **1. Fingerprint → 2. Test Defaults → 3. Check CVEs → 4. Abuse Built-in Uploads/APIs → 5. Cleanup.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ APPS_HUB]]  ·  Manual home → [[README]]
 

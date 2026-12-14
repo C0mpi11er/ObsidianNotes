@@ -1390,3 +1390,8 @@ grep -Ei '/auth/|/login|/logout|/register|/session|/token|/mfa' \
 - [Katana README — Crawling modes, scope, authentication and configuration](https://github.com/projectdiscovery/katana/blob/dev/README.md?utm_source=chatgpt.com)
 
 Command reference follows the ProjectDiscovery repository's current documentation. Always check `katana -h` and `katana -h headless` against your installed version before using version-sensitive options.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

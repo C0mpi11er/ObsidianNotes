@@ -1,5 +1,3 @@
-
-
 > [!TLDR] Mission Control
 > You have a foothold as a low-privileged user. Now escalate to SYSTEM or Administrator **on the local box** before moving laterally. The path depends on what's misconfigured: services, registry, tokens, or kernel patches.
 
@@ -108,3 +106,8 @@
 > > list_tokens -u                               # List available delegation tokens
 > > impersonate_token "NT AUTHORITY\SYSTEM"      # Impersonate the SYSTEM token
 > > ```
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

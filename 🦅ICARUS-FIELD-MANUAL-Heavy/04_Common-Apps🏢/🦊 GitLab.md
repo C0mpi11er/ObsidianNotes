@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** A GitLab instance is discovered during internal or external reconnaissance (commonly on ports 80, 443, or 8081).
 >
@@ -242,3 +240,8 @@ GITLAB ATTACK CHAIN
 > **1. Find Instance → 2. Register Account → 3. Enumerate Version/Users → 4. Mine Repos for Secrets → 5. Exploit CVEs (ExifTool) → 6. Cleanup.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ APPS_HUB]]  ·  Manual home → [[README]]
+

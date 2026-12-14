@@ -287,4 +287,9 @@ SUDO CVE EXPLOITATION
 
 > [!WARNING]  
 > **Baron Samedit (CVE-2021-3156) is highly OS and libc dependent.** Running the wrong target ID or running it on an untested kernel/libc combination has a high probability of crashing the `sudo` process or the entire system. Always verify the exact OS and `sudo` version before selecting a target.
-> 
+>
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

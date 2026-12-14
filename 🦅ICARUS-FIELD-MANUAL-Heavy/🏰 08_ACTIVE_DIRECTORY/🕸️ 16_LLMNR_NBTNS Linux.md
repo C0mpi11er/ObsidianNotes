@@ -281,3 +281,8 @@ RESPONDER POISONING WORKFLOW
 
 > [!WARNING]  
 > **Responder is inherently noisy.** Active poisoning generates visible network traffic and can cause service disruption or login prompts (especially with `-F` or `-r` flags). Always verify port availability before starting to avoid crashing critical local services. Remember that **NetNTLMv2 hashes cannot be used for Pass-the-Hash**; they *must* be cracked to cleartext first, or relayed (if SMB signing is disabled).
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

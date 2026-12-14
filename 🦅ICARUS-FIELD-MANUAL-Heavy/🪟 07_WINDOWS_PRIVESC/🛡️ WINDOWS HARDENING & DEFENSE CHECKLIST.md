@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **Mission:** Eliminate local privilege escalation vectors, reduce the attack surface, and establish a resilient, auditable Windows environment.
 > 
@@ -181,3 +179,8 @@ WINDOWS HARDENING LIFECYCLE
 ---
 
 *This module concludes the Windows Hardening defensive posture. A strong defense directly informs offensive methodology: by understanding how systems are hardened, penetration testers can better identify the rare misconfigurations that slip through the cracks.*
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
+

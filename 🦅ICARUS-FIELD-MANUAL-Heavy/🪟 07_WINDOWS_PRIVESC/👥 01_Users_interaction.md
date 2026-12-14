@@ -1,4 +1,3 @@
-
 > [!TLDR]
 > **WHEN:** Direct technical privilege escalation is blocked, but you have write access to a shared folder or can monitor local processes.
 >
@@ -262,4 +261,8 @@ USER INTERACTION ATTACKS
 > **1. Find Share → 2. Plant .LNK/.SCF → 3. Run Responder → 4. Capture Hash → 5. Crack/Relay → 6. Clean Up.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
 

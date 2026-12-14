@@ -275,3 +275,8 @@
 > > nltest /domain_trusts                        # Native: List domain trusts
 > > whoami /priv                                 # Native: Check current user's enabled privileges (e.g., SeBackupPrivilege)
 > > ```
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

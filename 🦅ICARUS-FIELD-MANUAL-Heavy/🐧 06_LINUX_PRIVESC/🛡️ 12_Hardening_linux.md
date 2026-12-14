@@ -343,3 +343,8 @@ When hardening for enterprise or regulated environments, align configurations wi
 
 > [!WARNING]  
 > **Always test hardening changes in a staging environment first.** Removing a critical SUID binary, altering `sudoers` incorrectly, or mounting `/tmp` as `noexec` can break legitimate applications or lock out administrators. Use configuration management tools (Ansible, Puppet, Chef) to ensure consistent, reversible deployments.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

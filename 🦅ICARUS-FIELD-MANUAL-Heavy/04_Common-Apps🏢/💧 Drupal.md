@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Target is identified as a Drupal CMS (commonly versions 7.x, 8.x, or 9.x).
 >
@@ -289,3 +287,8 @@ DRUPAL ATTACK CHAIN
 > **1. Check `CHANGELOG.txt` → 2. Exploit Drupalgeddon (if applicable) OR Brute Force → 3. Enable PHP Filter / Upload Malicious Module → 4. RCE → 5. Cleanup.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ APPS_HUB]]  ·  Manual home → [[README]]
+

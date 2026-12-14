@@ -290,3 +290,8 @@ MSSQL ATTACKS
 ---
 
 Next: **11_MySQL**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

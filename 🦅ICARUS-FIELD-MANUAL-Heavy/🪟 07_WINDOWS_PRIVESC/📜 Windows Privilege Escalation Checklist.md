@@ -1,15 +1,35 @@
+# 🪟 WINDOWS PRIVILEGE ESCALATION — CHECKLIST
 
+> [!TLDR] The Loop
+> `IDENTITY → PRIVS → SERVICES → TASKS → FILES → REGISTRY → CREDS → TOKENS → KERNEL`
+>
+> **Rule:** open with `whoami /priv` and `systeminfo`. SeImpersonate + missing patches solve 70% of Windows boxes.
+> 🗂️ Section cockpit → [[🗂️ WINPE_HUB]]  ·  🔝 Auto-enum → [[🔝WinPeas_Flow]]
 
 ---
 
-# 🪟 04 — WINDOWS PRIVILEGE ESCALATION
+## 🎖️ `whoami /priv` → PLAY (check this first)
 
-> [!TLDR]
-> **The Windows PrivEsc Loop:**
-> 
-> `IDENTITY → PRIVS → SERVICES → TASKS → FILES → REGISTRY → CREDS → TOKENS → KERNEL`
-> 
-> **Rule:** Always start with `whoami /priv` and `systeminfo`. SeImpersonate and missing patches solve 70% of Windows boxes.
+> [!DANGER] The reflex table that ends Windows boxes
+> | Privilege | Reflex |
+> | :--- | :--- |
+> | `SeImpersonate` / `SeAssignPrimaryToken` | 🥔 PrintSpoofer / Potato → SYSTEM — [[🎭 11_SeImpersonate]] |
+> | `SeDebugPrivilege` | Dump LSASS / inject — [[🐛 12_SeDebug]] |
+> | `SeTakeOwnership` | Seize a protected file — [[📂 13_SeTakeOwnership]] |
+> | `SeBackup` / `SeRestore` | Read SAM+SYSTEM / NTDS — [[🔑 15_Credentials]] |
+
+## 🧭 FINDING → LANE (triage)
+
+> [!question]- Enum gave me X → go here (expand)
+> | Finding | Lane |
+> | :--- | :--- |
+> | Writable service binary/path | Phase 2 → [[🔓 08_Weak_Service_Permissions]] |
+> | Missing/hijackable DLL | Phase 2 → [[💊 09_DLL_Hijacking]] |
+> | `AlwaysInstallElevated = 1` | Phase 5 (instant SYSTEM) |
+> | Privileged group membership | Phase 7 → [[👑 17_BuiltIn_Groups]] |
+> | Creds in files/registry | Phase 6 → [[🔑 15_Credentials]] |
+> | Local admin, non-elevated | Phase 8 UAC bypass → [[🛡️ 14_UAC]] |
+> | Only missing patches | Phase 9 (last resort) → [[🌽 16_Kernel]] |
 
 ---
 
@@ -45,7 +65,7 @@
 ---
 
 > [!CHECK] **Phase 5: Registry & System Misconfigurations**
-> - [ ] Check "AlwaysInstallElevated": 
+> - [ ] Check "AlwaysInstallElevated":
 >   - `reg query HKCU\SOFTWARE\Policies\Microsoft\Windows\Installer /v AlwaysInstallElevated`
 >   - `reg query HKLM\SOFTWARE\Policies\Microsoft\Windows\Installer /v AlwaysInstallElevated`
 >   - *(If both are `0x1`, generate a malicious `.msi` and run it for SYSTEM!)*
@@ -90,10 +110,10 @@
 > ```powershell
 > # 1. WinPEAS
 > winpeas.exe cmd fast
-> 
+>
 > # 2. PowerUp
 > powershell -ep bypass -c "Import-Module .\PowerUp.ps1; Invoke-AllChecks"
-> 
+>
 > # 3. PrivescCheck
 > powershell -ep bypass -c ". .\PrivescCheck.ps1; Invoke-PrivescCheck"
 > ```
@@ -112,7 +132,10 @@
 > - [ ] `whoami` → `nt authority\system`
 > - [ ] Capture `local.txt` / `user.txt`
 > - [ ] Capture `proof.txt` / `root.txt`
-> - [ ] Record exact exploitation path
-> - [ ] Take proof screenshot
+> - [ ] Record exact exploitation path → [[05_Command_Log]]
+> - [ ] Take proof screenshot → [[📸 04_Evidence_Collection]]
 
 ---
+
+## 🔗 Related
+🗂️ [[🗂️ WINPE_HUB]] · [[🔝WinPeas_Flow]] · [[🎖️ 03_Privileges]] · [[🎭 11_SeImpersonate]] · [[💊 Pillaging]] · [[🆘 05_WHEN_STUCK]]

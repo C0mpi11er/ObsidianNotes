@@ -1,15 +1,29 @@
-Here is your Linux Privilege Escalation notes, fully restructured into the **OSCP MASTER CHECKLIST** format. I have mapped your phases into the standardized callouts, checklists, and actionable blocks to match your field manual perfectly.
+# 🐧 LINUX PRIVILEGE ESCALATION — CHECKLIST
+
+> [!TLDR] The Loop
+> `WHOAMI → SUDO → SUID → CAPABILITIES → CRON → SERVICES → FILES → CREDS → CONTAINERS → KERNEL`
+>
+> **Rule:** always open with `sudo -l` and `id`. 80% of easy paths live there.
+> 🗂️ Section cockpit → [[🗂️ LINPE_HUB]]  ·  🔝 Auto-enum → [[🔝LinPeas-Flow]]
 
 ---
 
-# 🐧 03 — LINUX PRIVILEGE ESCALATION
+## 🧭 FINDING → LANE (triage)
 
-> [!TLDR]
-> **The Linux PrivEsc Loop:**
-> 
-> `WHOAMI → SUDO → SUID → CAPABILITIES → CRON → SERVICES → FILES → CREDS → CONTAINERS → KERNEL`
-> 
-> **Rule:** Always start with `sudo -l` and `id`. 80% of easy privesc paths are found here.
+> [!question]- Enum gave me X → go here (expand)
+>
+> | Finding | Lane |
+> | :--- | :--- |
+> | `sudo -l` entry | Phase 3 → [[🦸 01_SudoRights Abuse]] → GTFOBins |
+> | SUID binary | Phase 3 → [[🆔 02_SUID]] → GTFOBins |
+> | Capability (`cap_setuid`) | Phase 3 → [[🧢 03_Capabilities]] |
+> | Writable cron/script | Phase 4 → [[⏰ 04_Cron]] |
+> | Writable service unit | Phase 4 → [[⚙️ 05_Services]] |
+> | Writable `$PATH` dir | Phase 5 → [[🛣️ 08_Path_Hijacking]] |
+> | Wildcard in root cmd | Phase 5 → [[🃏 11_Wildcards]] |
+> | `docker`/`lxd` group | Phase 6 → [[🐳 15_Docker]] · [[📦 16_LXD]] |
+> | Creds in files/history | Phase 2 → [[🕵️ Credential Hunting — Privilege Escalation & Lateral Movement]] |
+> | Only an old kernel | Phase 7 (last resort) |
 
 ---
 
@@ -67,9 +81,9 @@ Here is your Linux Privilege Escalation notes, fully restructured into the **OSC
 
 > [!DANGER] **Phase 7: Kernel Exploits & 0-Days (Last Resort)**
 > **Warning:** Kernel exploits can crash the system. Use only when all other paths are exhausted.
-> - [ ] Check for Dirty Pipe: `uname -r` *(Vulnerable: 5.8 to 5.16.11)*
-> - [ ] Check for Polkit (PwnKit): `pkexec --version` *(Vulnerable: < 0.105)*
-> - [ ] Check for Netfilter (nftables) UAF: `uname -r` *(Vulnerable: 5.16 to 5.18)*
+> - [ ] Check for Dirty Pipe: `uname -r` *(Vulnerable: 5.8 to 5.16.11)* → [[🚰 _Dirty_Pipe]]
+> - [ ] Check for Polkit (PwnKit): `pkexec --version` *(Vulnerable: < 0.105)* → [[👮 13_Polkit]]
+> - [ ] Check for Netfilter (nftables) UAF: `uname -r` *(Vulnerable: 5.16 to 5.18)* → [[🧱 20_Netfiltter]]
 > - [ ] Check for Overlayfs (CVE-2021-3493): `uname -r` *(Vulnerable: Ubuntu 20.04, 20.10, 21.04)*
 > - [ ] Run searchsploit: `searchsploit linux kernel $(uname -r)`
 
@@ -79,10 +93,10 @@ Here is your Linux Privilege Escalation notes, fully restructured into the **OSC
 > ```bash
 > # 1. LinPEAS
 > curl -L https://github.com/carlospolop/PEASS-ng/releases/latest/download/linpeas.sh | sh
-> 
+>
 > # 2. Linux Smart Enumeration (LSE)
 > curl -s https://raw.githubusercontent.com/diego-treitos/linux-smart-enumeration/master/lse.sh | bash -s -- -l1
-> 
+>
 > # 3. pspy (Monitor hidden cron jobs / root processes in real-time)
 > ./pspy64
 > ```
@@ -101,8 +115,10 @@ Here is your Linux Privilege Escalation notes, fully restructured into the **OSC
 > - [ ] `whoami` → root
 > - [ ] Capture `local.txt` / `user.txt`
 > - [ ] Capture `proof.txt` / `root.txt`
-> - [ ] Record exact exploitation path
-> - [ ] Take proof screenshot
+> - [ ] Record exact exploitation path → [[05_Command_Log]]
+> - [ ] Take proof screenshot → [[📸 04_Evidence_Collection]]
 
 ---
 
+## 🔗 Related
+🗂️ [[🗂️ LINPE_HUB]] · [[🔝LinPeas-Flow]] · [[⚡ 00_QUICK_ENUM]] · [[🦸 01_SudoRights Abuse]] · [[🆔 02_SUID]] · [[🆘 05_WHEN_STUCK]]

@@ -1,7 +1,3 @@
-
-
----
-
 # Phase 1 – Reconnaissance & Footprinting
 
 > [!ABSTRACT] Goal
@@ -213,3 +209,8 @@ Reconnaissance Flow
 - [ ] Perform a DNS zone transfer (`dig axfr`) against a deliberately vulnerable target (like HTB "Sneaky" or "Inlanefreight" labs).
 - [ ] Use the Wayback Machine to find an old, hidden parameter on a web application and test it for SQLi.
 - [ ] Run `theHarvester` against a scope domain and format the output into a clean `.txt` file for Hydra or NetExec.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ RECON_HUB]]  ·  Manual home → [[README]]
+

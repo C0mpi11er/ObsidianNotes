@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** You have extracted password hashes (e.g., from SAM, NTDS.dit, `/etc/shadow`, or web databases) and need to recover the plaintext passwords.
 >
@@ -239,3 +237,8 @@ HASHCAT WORKFLOW
 > **1. `hashid` → 2. `-a 0` + Rules → 3. `-a 6`/`-a 7` Hybrid → 4. `-a 3` Mask (Custom Charsets) → 5. `--show`.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
+

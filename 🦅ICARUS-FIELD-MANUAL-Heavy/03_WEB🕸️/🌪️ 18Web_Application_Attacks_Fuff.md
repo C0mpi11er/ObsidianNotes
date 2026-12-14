@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Rapid discovery of hidden directories, virtual hosts, parameters, or specific input values is required.
 >
@@ -247,4 +245,8 @@ FFUF WORKFLOW
 > **1. Baseline → 2. Pick Vector (Dir/VHost/Param/Value) → 3. Load SecList → 4. Filter Noise (`-fs`) → 5. Verify Hits.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WEB_HUB]]  ·  Manual home → [[README]]
 

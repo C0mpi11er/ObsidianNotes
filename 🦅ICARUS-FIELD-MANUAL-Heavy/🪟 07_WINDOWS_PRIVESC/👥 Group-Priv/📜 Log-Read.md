@@ -220,3 +220,7 @@ EVENT LOG READERS EXPLOITATION
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
+

@@ -1,5 +1,3 @@
-
-
 🔓 Password Cracking (John the Ripper Edition)
 
 > [!EXAMPLE] Identify Hash Type
@@ -49,3 +47,8 @@
 > - [ ] **Jumbo version:** Make sure you're using `john` (Jumbo) — the community version has way fewer formats. Check with `john --list=formats | wc -l` (Jumbo has 400+).
 > - [ ] **Rules are powerful:** Use `--rules=Single` or `--rules=RockYou` to apply mangling rules on top of your wordlist for way more hits.
 > - [ ] **Combine with Hashcat:** Many pros use Hashcat for raw GPU speed on simple hashes, and John for complex formats or when they need rules/mangling. Both write to the same `.pot` file style!
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

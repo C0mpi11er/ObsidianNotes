@@ -233,3 +233,8 @@ OSINT
 ---
 
 Next: **07_Attack_Surface**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ RECON_HUB]]  ·  Manual home → [[README]]
+

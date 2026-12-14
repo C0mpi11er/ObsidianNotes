@@ -341,3 +341,8 @@ RESTRICTED SHELL ESCAPE
 
 > [!WARNING]  
 > **If one method fails, immediately try the next.** Restricted shells are often configured with multiple overlapping restrictions, but administrators frequently forget to remove *all* potential escape vectors (e.g., leaving `awk` or `less` available).
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

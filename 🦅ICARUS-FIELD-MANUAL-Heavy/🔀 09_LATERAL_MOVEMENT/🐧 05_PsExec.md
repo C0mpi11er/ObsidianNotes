@@ -37,3 +37,8 @@ An interactive shell running as **NT AUTHORITY\SYSTEM** on the target.
 ## ALTERNATIVE
 > [!WARNING]
 > PsExec is the loudest option. Prefer **[[🧙‍♂️ 04_WMIexec]]** (no service) or **smbexec** in monitored environments. NetExec can run the same PtH: `nxc smb 172.16.5.25 -u forend -H 2b576acbe6bcfda7294d6bd18041b8fe -x whoami`.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LATERAL_HUB]]  ·  Manual home → [[README]]
+

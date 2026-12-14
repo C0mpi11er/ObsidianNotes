@@ -321,3 +321,8 @@ LINUX CREDENTIALED ENUMERATION WORKFLOW
 
 > [!WARNING]  
 > **Always check `badpwdcount` before password spraying.** CME's `--users` output provides this critical metric. Spraying a password against an account that is already at 4/5 failed attempts (if the lockout threshold is 5) will immediately lock the account, alerting the blue team and ruining your operational security. Furthermore, BloodHound data collection is **extremely noisy**; perform it early in the engagement or during approved testing windows to avoid triggering SOC alerts.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

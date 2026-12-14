@@ -261,3 +261,8 @@ LDAP INJECTION
 ---
 
 Next: **10_MSSQL**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

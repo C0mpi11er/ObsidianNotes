@@ -289,3 +289,9 @@ PASS THE TICKET WORKFLOW
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🪙 Golden-Ticket]] · [[🤝 14_Delegation]]

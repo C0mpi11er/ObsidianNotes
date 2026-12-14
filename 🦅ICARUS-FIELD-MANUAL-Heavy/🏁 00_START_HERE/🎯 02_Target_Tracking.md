@@ -192,3 +192,8 @@ TARGET TRACKING
 ---
 
 Next: **03_Time_Management**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ START_HUB]]  ·  Manual home → [[README]]
+

@@ -1,5 +1,3 @@
-
-
 ---
 
 > [!TLDR] Mission Control: The "Meat" of the Report
@@ -73,3 +71,8 @@
 
 --- 
 Let me know if you want to tackle the next section (Reporting Tips/Tricks) or if you need to drill down into any of these checklist items!
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ REPORT_HUB]]  ·  Manual home → [[README]]
+

@@ -1,4 +1,3 @@
-
 ***
 
 # GraphQL IDOR & Broken Authorization
@@ -99,3 +98,8 @@ Now that you can access other users' records, you need to know *what* sensitive 
 
 > [!DONE] **Lecture Complete**
 > You now understand how to identify IDORs in GraphQL, leverage introspection to find hidden sensitive fields, and craft exploit queries to extract unauthorized data, directly mapping to real-world HTB and OSCP scenarios.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WEB_HUB]]  ·  Manual home → [[README]]
+

@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** You have just gained initial access to a Windows system and need to map the environment before attempting exploitation.
 >
@@ -250,4 +248,8 @@ SITUATIONAL AWARENESS
 > **1. Network (ipconfig/route) → 2. Security (Defender/AppLocker) → 3. Context (whoami /all) → 4. Plan Attack.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
 

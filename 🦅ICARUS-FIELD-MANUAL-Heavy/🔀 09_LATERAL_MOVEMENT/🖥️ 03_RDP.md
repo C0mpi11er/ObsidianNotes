@@ -43,3 +43,8 @@ rdesktop -u forend -p 'Klmcargo2' -g 1280x720 -r disk:share=/tmp 172.16.5.25
 ```
 > [!WARNING]
 > Interactive RDP logons are high-visibility (Event ID 4624 type 10) and can disconnect a logged-in user. Prefer a shell-based exec unless you specifically need the GUI.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LATERAL_HUB]]  ·  Manual home → [[README]]
+

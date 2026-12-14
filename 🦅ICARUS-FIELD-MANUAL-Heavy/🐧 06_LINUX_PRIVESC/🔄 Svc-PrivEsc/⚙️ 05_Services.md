@@ -345,3 +345,8 @@ VULNERABLE SERVICES
 
 > [!WARNING]  
 > **Always verify the exact version.** Exploits are highly version-dependent. Running a kernel or service exploit against an unpatched but version-mismatched target can crash the service or the entire system.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

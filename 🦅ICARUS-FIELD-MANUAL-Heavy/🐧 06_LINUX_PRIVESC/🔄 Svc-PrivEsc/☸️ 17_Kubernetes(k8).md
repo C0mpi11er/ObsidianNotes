@@ -321,3 +321,8 @@ KUBERNETES ESCALATION
 
 > [!WARNING]  
 > **Always verify the API server IP and port.** When using `kubectl` with an extracted token, ensure you are targeting the correct Control Plane endpoint (`https://172.16.5.25:6443`), not the worker node's Kubelet port.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

@@ -337,3 +337,7 @@ $doc->substituteEntities = false;
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WEB_HUB]]  ·  Manual home → [[README]]
+

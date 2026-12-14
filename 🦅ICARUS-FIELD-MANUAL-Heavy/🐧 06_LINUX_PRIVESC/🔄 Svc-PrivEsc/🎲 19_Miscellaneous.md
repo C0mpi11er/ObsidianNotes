@@ -270,3 +270,8 @@ MISCELLANEOUS PRIVESC WORKFLOW
 > **1. Check NFS (`showmount`) → 2. Check Tmux (`ps aux`) → 3. Check Network (`tcpdump`) → 4. Exploit Misconfiguration → 5. Cleanup.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

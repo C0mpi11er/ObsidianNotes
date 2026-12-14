@@ -290,3 +290,8 @@ KERNEL EXPLOITATION
 
 > [!WARNING]  
 > **Kernel exploits are weapons of last resort.** They carry a high risk of crashing the target system (Kernel Panic). Always attempt user-space misconfigurations (SUID, Cron, Sudo, Groups) before resorting to kernel exploitation. **Never** run untested kernel exploits against production systems without explicit, documented authorization and a verified backup/rollback plan.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

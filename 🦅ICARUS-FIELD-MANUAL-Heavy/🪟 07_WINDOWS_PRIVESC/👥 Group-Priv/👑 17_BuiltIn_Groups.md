@@ -283,3 +283,8 @@ SEBACKUP PRIVILEGE
 ---
 
 Would you like to proceed to **08_ACTIVE_DIRECTORY**, starting with **00_AD_QUICKSTART**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
+

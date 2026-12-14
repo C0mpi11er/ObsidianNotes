@@ -294,3 +294,10 @@ WINDOWS KERBEROASTING WORKFLOW
 
 > [!WARNING]  
 > **Encryption Type dictates your success.** RC4 (Type 23) cracks in seconds. AES256 (Type 18) can take days or weeks on standard hardware. Always check `msDS-SupportedEncryptionTypes` and attempt `/tgtdeleg` to force RC4, but remember this fails on Windows Server 2019 Domain Controllers. Use `/delay` and `/jitter` in Rubeus to avoid triggering behavioral alerts on Event ID 4769.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🐈 09_Hashcat]] · [[🔄 20_DCSync]] · [[🩸 12_BloodHound]] · [[🎟️ 14_Pass_The_Ticket]]

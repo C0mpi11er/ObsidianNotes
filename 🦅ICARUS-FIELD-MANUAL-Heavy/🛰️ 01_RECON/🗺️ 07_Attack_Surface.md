@@ -198,3 +198,8 @@ ATTACK SURFACE
 This completes the **01_RECON** section.
 
 Would you like to proceed to **02_ENUMERATION**, starting with **01_FTP**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ RECON_HUB]]  ·  Manual home → [[README]]
+

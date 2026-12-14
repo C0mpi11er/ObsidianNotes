@@ -236,3 +236,8 @@ WEB INFO GATHERING
 > **1. Passive DNS → 2. Active DNS → 3. Tech ID → 4. Fuzz Directories/Params → 5. Check Archives → 6. Correlate & Plan.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WEB_HUB]]  ·  Manual home → [[README]]
+

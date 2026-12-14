@@ -36,3 +36,8 @@
 > > [!QUESTION] Golden vs. Silver Ticket?
 > > - **Golden Ticket** = Forges a **TGT** (requires `krbtgt` hash) → Grants access to *any* service in the domain.
 > > - **Silver Ticket** = Forges a **TGS** (requires *service account* hash) → Grants access to *one specific service* on *one specific host*. No DC contact required.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

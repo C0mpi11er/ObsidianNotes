@@ -236,3 +236,7 @@ HYPER-V ADMINISTRATORS
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
+

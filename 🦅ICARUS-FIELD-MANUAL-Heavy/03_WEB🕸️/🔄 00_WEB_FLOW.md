@@ -1,5 +1,3 @@
-
-
 > [!ABSTRACT] Goal
 > Identify and exploit web application vulnerabilities following the OWASP Top 10 methodology. Test all inputs, headers, cookies, and API endpoints to achieve maximum impact (RCE, Account Takeover, Data Exfiltration).
 
@@ -295,3 +293,8 @@ Web App Testing Flow
 - [ ] Bypass a file upload filter using Magic Bytes and an `.htaccess` configuration file.
 - [ ] Crack a weak JWT secret using `hashcat` and forge an admin token.
 - [ ] Exploit an IDOR vulnerability by writing a bash loop to enumerate and download 500 hidden invoices.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WEB_HUB]]  ·  Manual home → [[README]]
+

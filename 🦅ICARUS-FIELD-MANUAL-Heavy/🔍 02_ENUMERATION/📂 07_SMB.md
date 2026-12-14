@@ -297,3 +297,8 @@ SMB ENUMERATION
 ---
 
 Next: **08_RPC**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

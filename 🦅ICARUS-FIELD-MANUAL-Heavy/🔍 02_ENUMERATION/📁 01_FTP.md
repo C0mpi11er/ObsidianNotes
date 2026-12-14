@@ -289,3 +289,8 @@ FTP ENUMERATION
 ---
 
 Ready for **02_SSH** when you are.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

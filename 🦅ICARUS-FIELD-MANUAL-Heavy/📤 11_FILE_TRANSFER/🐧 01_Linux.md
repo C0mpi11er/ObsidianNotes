@@ -369,3 +369,8 @@ LINUX FILE TRANSFER
 
 > [!WARNING]  
 > **Beware of shell character limits and terminal corruption.** If you are copying and pasting a Base64 string via a restricted web shell, it may truncate silently, corrupting the file. For anything larger than a few kilobytes, use a network protocol. Always use `-k` (cURL) or handle SSL appropriately to avoid certificate validation hangs.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ FT_HUB]]  ·  Manual home → [[README]]
+

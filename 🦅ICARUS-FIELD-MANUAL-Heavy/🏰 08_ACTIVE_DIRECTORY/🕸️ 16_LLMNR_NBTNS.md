@@ -312,3 +312,10 @@ INVEIGH POISONING WORKFLOW
 
 > [!WARNING]  
 > **Inveigh requires elevated privileges** (Local Admin or SYSTEM) to bind to low-level network sockets and spoof responses. The C# version is more likely to trigger AV/EDR alerts due to its packet sniffing behavior, so operational security (obfuscation, renaming, or using the PowerShell version) may be required in heavily monitored environments. Always remove newline characters from captured hashes before passing them to Hashcat, or the crack will fail silently.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🐈 09_Hashcat]] · [[🧂 13_Pass_The_Hash]]

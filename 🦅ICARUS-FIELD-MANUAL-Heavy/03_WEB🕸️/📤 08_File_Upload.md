@@ -307,3 +307,10 @@ FILE UPLOAD EXPLOITATION
 This completes the **08_File_Upload.md** entry for your `03_WEB` directory! 
 
 Would you like to proceed with formatting another web vulnerability (e.g., **09_Command_Injection**, **10_SQL_Injection**, **11_SSTI**), or move to a different section of your manual?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WEB_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🕸️ 03_Web_Shells]]

@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Live hosts identified; need to map open ports and services.
 >
@@ -219,3 +217,8 @@ PORT DISCOVERY
 ---
 
 Next: **03_Service_Enumeration**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ RECON_HUB]]  ·  Manual home → [[README]]
+

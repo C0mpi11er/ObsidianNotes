@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Gaining access, escalating privileges, or finding flags.
 >
@@ -201,3 +199,8 @@ EVIDENCE
 ---
 
 Next: **05_WHEN_STUCK**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ START_HUB]]  ·  Manual home → [[README]]
+

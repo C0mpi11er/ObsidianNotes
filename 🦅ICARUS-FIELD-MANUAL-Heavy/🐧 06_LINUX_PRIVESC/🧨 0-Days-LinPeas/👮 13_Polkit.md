@@ -253,3 +253,8 @@ PWNKIT EXPLOITATION WORKFLOW
 > **1. `which pkexec` → 2. Clone PoC → 3. `gcc` compile → 4. `./poc` → 5. Root.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

@@ -259,3 +259,8 @@ LINUX EXTRASIDS WORKFLOW
 
 > [!WARNING]  
 > **Automation carries risk.** While `impacket-raiseChild` is highly effective, it performs multiple aggressive actions (DCSync, service creation) in rapid succession, generating significant noise. Understand the manual process first. Furthermore, the **only** definitive remediation for a suspected ExtraSids/Golden Ticket attack is to reset the child domain's KRBTGT account password **twice** to invalidate the forged ticket's cryptographic signature.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

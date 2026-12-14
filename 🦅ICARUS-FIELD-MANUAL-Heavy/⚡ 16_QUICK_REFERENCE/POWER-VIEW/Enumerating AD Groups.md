@@ -1,4 +1,3 @@
-
 ---
 tags:
   - cpts
@@ -174,3 +173,8 @@ Group Enum -> Identify High-Value/Managed Groups -> Check ACLs (GenericWrite) ->
 - [ ] Use `Find-ManagedSecurityGroups` to find a group with a delegated manager.
 - [ ] Verify if that manager has `GenericWrite` permissions using `Get-DomainObjectAcl`.
 - [ ] Use `Find-LocalAdminAccess` to map out where your current user has local administrative rights.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

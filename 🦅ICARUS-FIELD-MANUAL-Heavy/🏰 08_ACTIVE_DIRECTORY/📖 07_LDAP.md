@@ -55,3 +55,8 @@ windapsearch -d inlanefreight.local -u forend -p Klmcargo2 --privileged-users
 # GSSAPI/Kerberos bind when simple bind is refused
 ldapsearch -Y GSS-SPNEGO -H ldap://ACADEMY-EA-DC01.INLANEFREIGHT.LOCAL ...
 ```
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

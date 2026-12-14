@@ -1,4 +1,3 @@
-
 	-97642
 					iu f s \ m   < O
 ---
@@ -80,3 +79,8 @@
 > - [ ] Install SysReptor locally or on a VPS before the exam.
 > - [ ] Load the official HTB CPTS template.
 > - [ ] Print or keep this checklist open on a second monitor during the exam to execute the triggers flawlessly.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ REPORT_HUB]]  ·  Manual home → [[README]]
+

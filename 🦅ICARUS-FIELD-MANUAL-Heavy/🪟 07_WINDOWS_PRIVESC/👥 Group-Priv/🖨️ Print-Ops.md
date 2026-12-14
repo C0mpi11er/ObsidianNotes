@@ -228,3 +228,8 @@ PRINT OPERATORS / SELOADDRIVER
 This completes the **Print Operators** note! 
 
 We have covered the major Windows Privilege Escalation and Post-Exploitation vectors. Would you like to proceed to **08_ACTIVE_DIRECTORY** (e.g., `00_AD_QUICKSTART`, `01_Kerberoasting`, `02_AS-REP_Roasting`), or is there another specific topic you'd like to tackle?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
+

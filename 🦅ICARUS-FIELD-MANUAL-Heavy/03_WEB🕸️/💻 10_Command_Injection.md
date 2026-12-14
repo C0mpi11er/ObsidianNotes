@@ -341,3 +341,9 @@ COMMAND INJECTION
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WEB_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🔄 00_Shell_Workflow]]

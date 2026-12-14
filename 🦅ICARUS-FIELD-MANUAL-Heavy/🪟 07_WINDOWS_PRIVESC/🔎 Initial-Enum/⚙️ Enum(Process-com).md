@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** You need to identify privilege escalation paths through running services, localhost bindings, or inter-process communication (IPC).
 >
@@ -255,4 +253,8 @@ PROCESS & PIPE ANALYSIS
 > **1. netstat (find localhost) → 2. tasklist (map PID) → 3. Enumerate Pipes → 4. Check ACLs (accesschk) → 5. Exploit.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
 

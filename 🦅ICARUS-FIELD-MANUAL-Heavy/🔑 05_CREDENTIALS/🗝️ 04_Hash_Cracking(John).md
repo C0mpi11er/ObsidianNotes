@@ -267,3 +267,7 @@ JOHN THE RIPPER WORKFLOW
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
+

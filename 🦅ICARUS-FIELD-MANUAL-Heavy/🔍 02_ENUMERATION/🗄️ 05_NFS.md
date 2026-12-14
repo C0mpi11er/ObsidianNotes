@@ -276,3 +276,8 @@ NFS ATTACKS
 ---
 
 Next: **06_IPMI**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

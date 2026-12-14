@@ -272,3 +272,8 @@ NETWORK CREDENTIAL HUNTING
 > **1. Run Pcredz → 2. Filter Wireshark (HTTP/FTP/SNMP) → 3. Follow TCP Stream → 4. Decode Base64 → 5. Verify & Pivot.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
+

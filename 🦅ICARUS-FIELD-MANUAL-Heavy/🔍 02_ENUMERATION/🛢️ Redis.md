@@ -1,5 +1,3 @@
-
-
 ---
 
 
@@ -120,4 +118,8 @@
 2. **Actionable Checklists**: Replaced dense paragraphs with `- [ ]` checkboxes for rapid, step-by-step execution during an exam or engagement.
 3. **Cleaned Up Examples**: Removed redundant or overly complex scripts (like the massive Python brute forcer) and kept only the high-yield, copy-paste-ready commands.
 4. **Strict Callout Usage**: Applied your preferred `[!TLDR]`, `[!CHECK]`, `[!DANGER]`, `[!ATTENTION]`, `[!WARNING]`, `[!EXAMPLE]`, `[!QUESTION]`, `[!SUCCESS]`, and `[!DONE]` format consistently for rapid visual scanning in Obsidian.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
 

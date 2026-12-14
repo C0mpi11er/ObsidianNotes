@@ -271,3 +271,8 @@ LINUX CROSS-FOREST WORKFLOW
 
 > [!WARNING]  
 > **DNS configuration is critical.** `bloodhound-python` and `impacket` tools rely on proper FQDN resolution. Always backup your original `/etc/resolv.conf` before modifying it for a target domain, and restore it immediately after the engagement to prevent breaking legitimate network connectivity. Cross-forest authentication is highly visible; always verify if Selective Authentication is enabled, as it will silently block these attacks and generate immediate security alerts.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

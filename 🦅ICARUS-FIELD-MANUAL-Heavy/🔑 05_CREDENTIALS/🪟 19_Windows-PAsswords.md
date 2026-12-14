@@ -270,3 +270,8 @@ WINDOWS CREDENTIAL EXTRACTION
 > **1. Admin Access → 2. Dump (SAM/LSASS) → 3. Transfer (SMB) → 4. Extract (secretsdump/pypykatz) → 5. PtH or Crack.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
+

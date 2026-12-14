@@ -342,3 +342,8 @@ PYTHON LIBRARY HIJACKING
 
 > [!WARNING]  
 > **Always include dummy return values in your hijacked functions.** If the privileged script expects a specific object or value from the imported function and your payload doesn't return it, the script will crash with an `AttributeError` *before* or *during* your payload execution, potentially ruining the exploit. Use a fake class (e.g., `class FakeMemory:`) to satisfy the script's expectations.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

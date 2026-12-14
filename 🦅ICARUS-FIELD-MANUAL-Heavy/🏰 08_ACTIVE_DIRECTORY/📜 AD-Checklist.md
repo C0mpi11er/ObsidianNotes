@@ -1,7 +1,3 @@
-
-
----
-
 # 🏰 Active Directory Exploitation Checklist (No Creds → Domain Dominance)
 
 ## 🌐 Phase 1: External Recon & Initial Foothold (No Credentials)
@@ -90,4 +86,8 @@
 5. **Use `--no-bruteforce` in CME:** When spraying with a user file and password file, this flag tests *one password against all users* before moving to the next password, preventing mass account lockouts.
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
 

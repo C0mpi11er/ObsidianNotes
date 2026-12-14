@@ -1,4 +1,3 @@
-
 #
 
 > [!TLDR]
@@ -286,4 +285,8 @@ NETWORK SHARE HUNTING WORKFLOW
 > **1. Enumerate Shares → 2. Prioritize High-Value Targets → 3. Automate (Snaffler/NetExec) → 4. Manual Refinement (`Select-String "DOMAIN\"`) → 5. Validate & Chain Credentials.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
 

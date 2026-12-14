@@ -372,3 +372,8 @@ WINDOWS FILE TRANSFER
 
 > [!WARNING]  
 > **Beware the `cmd.exe` 8,191 character limit.** If you are copying and pasting a Base64 string via a restricted web shell or standard command prompt, it will truncate silently, corrupting the file. For anything larger than a few kilobytes, use PowerShell or a network protocol. Always use `-UseBasicParsing` with `Invoke-WebRequest` on older Windows systems to avoid IE configuration hangs.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ FT_HUB]]  ·  Manual home → [[README]]
+

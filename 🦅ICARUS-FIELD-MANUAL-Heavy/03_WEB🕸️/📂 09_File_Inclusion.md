@@ -594,3 +594,10 @@ FILE INCLUSION
 
 > [!TLDR]  
 > **1. Find parameter → 2. Test `../` → 3. Bypass filters if blocked → 4. Use `php://filter` for source code → 5. Use log poisoning or wrappers for RCE → 6. Verify → 7. Cleanup.**
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WEB_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🕸️ 03_Web_Shells]] · [[🔄 00_Shell_Workflow]]

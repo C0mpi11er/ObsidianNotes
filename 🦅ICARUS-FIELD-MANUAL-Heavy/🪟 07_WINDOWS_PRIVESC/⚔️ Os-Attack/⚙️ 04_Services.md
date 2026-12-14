@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Standard OS privilege escalation vectors are patched, but third-party software is installed.
 >
@@ -237,4 +235,8 @@ VULNERABLE SERVICES
 > **1. Enumerate Software → 2. Check Service Context → 3. Find CVE → 4. Execute PoC → 5. Verify SYSTEM.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
 

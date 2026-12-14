@@ -295,3 +295,8 @@ Verify that the BloodHound container is running and that host port `8080` is lis
 > ./bloodhound-cli logs
 > ./bloodhound-cli down
 > ```
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

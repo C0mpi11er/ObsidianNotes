@@ -261,3 +261,8 @@
 > > privilege::debug
 > > misc::skeleton                                  # Installs the skeleton key. All users can now auth with 'mimikatz' as their password.
 > > ```
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

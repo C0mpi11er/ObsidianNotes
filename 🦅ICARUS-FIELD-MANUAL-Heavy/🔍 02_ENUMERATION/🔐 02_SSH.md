@@ -301,3 +301,8 @@ SSH ATTACKS
 ---
 
 Next: **03_SMTP**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

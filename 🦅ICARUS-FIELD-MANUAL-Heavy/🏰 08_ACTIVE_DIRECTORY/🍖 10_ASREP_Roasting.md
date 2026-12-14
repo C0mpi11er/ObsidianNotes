@@ -47,3 +47,10 @@ A `$krb5asrep$23$mmorgan@INLANEFREIGHT.LOCAL:...` hash. Cracking yields the acco
 > Set-DomainObject -Identity mmorgan -XOR @{useraccountcontrol=4194304} -Verbose
 > # ...roast, then unset the same bit to clean up
 > ```
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[💦 09_Password_Spraying]] · [[🐈 09_Hashcat]] · [[👥 02_User_Enumeration]]

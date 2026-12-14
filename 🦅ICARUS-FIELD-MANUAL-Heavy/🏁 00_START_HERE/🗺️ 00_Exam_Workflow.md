@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Starting the CPTS exam.
 >
@@ -197,3 +195,8 @@ WORKFLOW
 ---
 
 Next: **01_Attack_Methodology**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ START_HUB]]  ·  Manual home → [[README]]
+

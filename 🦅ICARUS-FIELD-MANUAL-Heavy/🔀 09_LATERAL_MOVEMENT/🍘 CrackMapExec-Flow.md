@@ -422,3 +422,10 @@ Add this to your `Active Directory/Enumeration/LDAP` notes:
 - [ ] **NetExec (Specific Users/Attrs):** `nxc ldap 172.16.5.25 -u forend -p Klmcargo2 -M query -o QUERY="(sAMAccountName=targetuser)" ATTR=*`
 - [ ] **NetExec (All Users/All Attrs):** `nxc ldap 172.16.5.25 -u forend -p Klmcargo2 -M query -o QUERY="(objectClass=user)" ATTR=*`
 - [ ] **Rule of Thumb:** Never just run a raw dump to the terminal. Always output to a file (`> dump.txt`) or grep for keywords (`info`, `desc`, `pass`, `admin`) to filter out the noise of standard AD metadata.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LATERAL_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🧂 13_Pass_The_Hash]] · [[🛜 NXC]]

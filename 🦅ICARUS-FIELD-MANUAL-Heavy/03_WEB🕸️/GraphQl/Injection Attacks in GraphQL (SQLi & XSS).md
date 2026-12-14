@@ -165,3 +165,8 @@ While `sqlmap` is the king of SQLi, sometimes its JSON handling can be clunky. I
 
 > [!DONE] **Pro Tip**
 > On the OSCP exam, if you find a GraphQL SQLi, **manual exploitation using `GROUP_CONCAT` is often faster and more reliable** than configuring `sqlmap` to play nicely with JSON. Keep `sqlmap` as a backup for massive data dumps once you've confirmed the injection works manually.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WEB_HUB]]  ·  Manual home → [[README]]
+

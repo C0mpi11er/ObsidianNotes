@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** An external or internal osTicket support portal is discovered during reconnaissance.
 >
@@ -219,4 +217,8 @@ OSTICKET ATTACK CHAIN
 > **1. Find Portal → 2. Gain Staff Access (OSINT/Defaults) → 3. Search Closed Tickets → 4. Extract Credentials → 5. Pivot to Internal Network.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ APPS_HUB]]  ·  Manual home → [[README]]
 

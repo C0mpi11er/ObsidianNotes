@@ -1,5 +1,3 @@
-
-
 > [!TLDR] Credential Hunting — Windows Field Manual  
 > **WHEN:** During an authorized assessment, after initial access, when investigating exposed passwords, hashes, tokens, connection strings, or cached credentials.
 > 
@@ -725,3 +723,8 @@ The highest-yield locations depend on the machine's role:
 > **ASSESS → ENUMERATE → SEARCH → INSPECT → VALIDATE → DOCUMENT → REMEDIATE**
 > 
 > The objective is not to collect as many secrets as possible. It is to identify credential exposure that creates a demonstrable security risk, prove that risk within the authorized scope, and preserve evidence responsibly.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
+

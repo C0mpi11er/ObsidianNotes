@@ -428,3 +428,8 @@ sudo ldconfig
 > - Linux distributions frequently backport patches; kernel/package version strings alone can create false positives.
 > - GTFOBins examples require the exact binary and matching sudo, SUID, capability, or permission condition.
 > - The linked post-exploitation guide is a candidate reference, not a verified addition. Validate each technique against the target OS and scope before incorporating it.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

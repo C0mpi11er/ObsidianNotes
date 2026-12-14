@@ -36,3 +36,8 @@ Annotated images where the proof and its context live in a single frame.
 ## ALTERNATIVE
 > [!TIP]
 > Put date/time and host in the shell prompt (`PS1`) so **every** screenshot is self-dating. Redact with solid boxes, never blur — blur can be reversed.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ REPORT_HUB]]  ·  Manual home → [[README]]
+

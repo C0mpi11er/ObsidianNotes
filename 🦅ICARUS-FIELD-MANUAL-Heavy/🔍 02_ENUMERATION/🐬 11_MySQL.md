@@ -319,3 +319,8 @@ MYSQL ENUMERATION
 ---
 
 Next: **12_Oracle**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

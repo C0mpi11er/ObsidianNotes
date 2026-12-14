@@ -330,3 +330,8 @@ PATH HIJACKING
 
 > [!WARNING]  
 > **Always use absolute paths in your own scripts.** If you are writing a script that will be run with elevated privileges, never rely on `$PATH`. Always specify the full path (e.g., `/bin/tar`, `/usr/bin/id`) to prevent your own code from becoming a privilege escalation vector.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

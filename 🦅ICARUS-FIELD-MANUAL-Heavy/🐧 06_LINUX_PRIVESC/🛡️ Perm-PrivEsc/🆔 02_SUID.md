@@ -349,3 +349,10 @@ SUID / SGID EXPLOITATION
 
 > [!WARNING]  
 > **Always cross-reference with GTFOBins:** If you find an unfamiliar binary with SUID, run `strings` on it first. If it's a known tool, immediately check [gtfobins.github.io](https://gtfobins.github.io/) for the SUID-specific exploitation method, as standard execution may differ from SUID execution.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🦸 01_SudoRights Abuse]] · [[🧢 03_Capabilities]]

@@ -1,4 +1,3 @@
-
 # Shells, Payloads & Buffer Overflow Exploitation
 
 > [!ABSTRACT] Goal
@@ -318,3 +317,8 @@ Must Remember
 - [ ] Generate a Windows `.exe` payload with `msfvenom` excluding `\x00`, `\x0a`, and `\x0d`, and verify it executes without AV detection on a test VM.
 - [ ] Execute the `Invoke-ConPtyShell` one-liner against a Windows target and verify that tab-completion and `cls` work natively.
 - [ ] Complete a full 8-step Buffer Overflow against a vulnerable app (like VulnServer or SLMail) using Immunity Debugger and Mona, from fuzzing to EIP control to shell.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ SHELLS_HUB]]  ·  Manual home → [[README]]
+

@@ -74,3 +74,7 @@ certipy-ad req \
 
 >[!NOTE] use -account to manage user or machine
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

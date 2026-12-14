@@ -54,3 +54,8 @@ nxc smb 172.16.5.25 -u forend -H 2B576ACBE6BCFDA7294D6BD18041B8FE
 # Kerberos auth when NTLM is disabled (needs a ticket in KRB5CCNAME)
 nxc smb ACADEMY-EA-DC01.INLANEFREIGHT.LOCAL -u forend -p Klmcargo2 -k
 ```
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

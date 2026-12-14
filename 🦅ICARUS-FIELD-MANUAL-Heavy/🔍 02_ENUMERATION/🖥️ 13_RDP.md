@@ -260,3 +260,8 @@ RDP ATTACKS
 ---
 
 Next: **14_WinRM**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

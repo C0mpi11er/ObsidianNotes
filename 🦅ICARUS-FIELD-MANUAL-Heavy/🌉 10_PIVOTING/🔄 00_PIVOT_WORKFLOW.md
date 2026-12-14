@@ -1,4 +1,3 @@
-
 # 🌍  – Pivoting & Tunnelling
 
 > [!ABSTRACT] Goal
@@ -170,4 +169,8 @@
 
 ---
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ PIVOT_HUB]]  ·  Manual home → [[README]]
 

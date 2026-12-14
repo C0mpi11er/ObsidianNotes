@@ -318,3 +318,8 @@ LOGROTATE EXPLOITATION
 
 > [!WARNING]  
 > **Timing is critical.** If the cron job runs daily, you may need to wait or find a way to artificially inflate the log file size to trigger an early rotation if the configuration allows it. Always verify the `create` vs `compress` mode before running the exploit.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

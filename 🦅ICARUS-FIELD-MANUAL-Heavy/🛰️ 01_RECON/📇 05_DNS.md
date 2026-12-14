@@ -226,3 +226,8 @@ DNS ENUM
 ---
 
 Next: **06_OSINT**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ RECON_HUB]]  ·  Manual home → [[README]]
+

@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** You have a shell as a service account (e.g., `IIS APPPOOL`, `NT AUTHORITY\NETWORK SERVICE`) with `SeImpersonatePrivilege` or `SeAssignPrimaryTokenPrivilege`.
 >
@@ -265,3 +263,9 @@ SEIMPERSONATE PRIVESC
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🎖️ 03_Privileges]] · [[🔄 00_Shell_Workflow]]

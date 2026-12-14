@@ -198,3 +198,8 @@ query IntrospectionQuery {
 
 > [!DONE] **Lecture Complete**
 > You now know how to identify the GraphQL engine, leverage the GraphiQL interface, and use introspection queries to completely map out the backend schema for targeted attacks.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WEB_HUB]]  ·  Manual home → [[README]]
+

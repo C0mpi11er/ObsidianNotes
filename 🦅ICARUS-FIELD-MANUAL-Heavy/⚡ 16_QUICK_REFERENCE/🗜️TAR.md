@@ -18,3 +18,8 @@ tar -tzvf archive_name.tar.gz                      # list contents WITHOUT extra
 
 > [!TIP]
 > Mnemonic: **"e**X**tract **Z**ee **V**ault **F**ile" = `xzvf`. Drop `z` for a plain `.tar`.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

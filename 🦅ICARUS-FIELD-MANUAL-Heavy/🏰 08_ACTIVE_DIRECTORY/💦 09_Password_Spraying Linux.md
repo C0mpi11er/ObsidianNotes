@@ -345,3 +345,8 @@ LINUX PASSWORD SPRAYING WORKFLOW
 
 > [!WARNING]  
 > **Never blindly spray without understanding the lockout policy.** Mass account lockouts are a massive Indicator of Compromise (IoC) and can cause a Denial of Service (DoS) for the client. Always space attempts based on the lockout duration + buffer, and **never** target high-value administrative accounts during initial spraying phases. Use `--local-auth` in CME when spraying local administrator hashes to prevent accidental domain account lockouts.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

@@ -262,3 +262,8 @@ USER ENUMERATION WORKFLOW
 
 > [!WARNING]  
 > **Never spray a raw, unfiltered enumeration list.** Machine accounts (`$`) and built-in accounts (`krbtgt`, `guest`) will waste spray attempts and may trigger alerts. Always clean your list using `grep` and `awk` before initiating any password spraying campaign. Respect the lockout policy above all else.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

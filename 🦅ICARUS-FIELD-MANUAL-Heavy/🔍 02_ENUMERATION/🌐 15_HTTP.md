@@ -48,3 +48,8 @@ A tech fingerprint + a list of paths, vhosts, and parameters. Default panels/cre
 ## ALTERNATIVE
 > [!TIP]
 > Always check the **favicon hash** and HTML comments/JS source first — they frequently reveal the exact product+version and sometimes credentials, saving a long fuzz.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

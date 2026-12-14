@@ -1,4 +1,3 @@
-
 # File Transfer Techniques & Data Exfiltration
 
 > [!ABSTRACT] Goal
@@ -236,3 +235,8 @@ Must Remember
 - [ ] Transfer a file using OpenSSL encrypted sockets (`s_server` / `s_client`) to bypass an IDS that inspects raw TCP payloads.
 - [ ] Write a Windows `.bat` script that uses the native `ftp.exe` client to automatically log in and download a payload from your `pyftpdlib` server.
 - [ ] Exfiltrate the contents of `/etc/passwd` using a bash loop that encodes the file into hex and sends it out via DNS `nslookup` queries.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ FT_HUB]]  ·  Manual home → [[README]]
+

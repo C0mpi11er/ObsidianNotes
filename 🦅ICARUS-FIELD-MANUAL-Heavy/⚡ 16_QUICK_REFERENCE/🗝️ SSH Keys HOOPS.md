@@ -95,3 +95,8 @@ You must crack it before you can use the key.
 1. **Drop the `-a`**: Use `>` or a Heredoc (`cat << 'EOF'`) to guarantee a clean file.
 2. **Lock it down**: Always run `chmod 600 id_rsa` immediately after creation.
 3. **Expect a prompt**: Prepare to supply or crack the passphrase due to the `ENCRYPTED` header.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

@@ -52,3 +52,10 @@ Rubeus.exe asktgt /user:administrator /certificate:cert.pfx /ptt
 ```
 > [!TIP]
 > Certificate auth **ignores password changes** — a stolen/forged cert stays valid until it expires or is revoked, which makes ADCS excellent persistence.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🎫  Certipy Quick Ref]] · [[📜 13_ACL_Abuse]]

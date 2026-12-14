@@ -1,4 +1,3 @@
-
 ---
 
 
@@ -280,4 +279,8 @@ JENKINS EXPLOITATION CHAIN
 > **1. Enumerate Version → 2. Test `admin:admin` / Anonymous → 3. Access `/script` → 4. Execute Groovy Shell → 5. Harvest Creds / Escalate → 6. Cleanup.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ APPS_HUB]]  ·  Manual home → [[README]]
 

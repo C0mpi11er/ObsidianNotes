@@ -265,3 +265,8 @@ IPMI ATTACKS
 ---
 
 Next: **07_SMB**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

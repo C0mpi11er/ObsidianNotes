@@ -266,3 +266,8 @@ SMTP ATTACKS
 ---
 
 Next: **04_SNMP**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

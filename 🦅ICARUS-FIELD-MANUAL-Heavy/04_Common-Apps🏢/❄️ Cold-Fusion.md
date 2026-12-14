@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Encountering Java-based enterprise web applications with `.cfm`/`.cfc` extensions, or services listening on default ColdFusion ports (8500, 5500).
 >
@@ -206,4 +204,8 @@ COLDFUSION ATTACK CHAIN
 > **1. Find Port 8500 / `.cfm` → 2. Locate `/CFIDE/` → 3. Exploit Dir Traversal for `password.properties` OR FCKeditor RCE → 4. Decrypt/Admin Access.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ APPS_HUB]]  ·  Manual home → [[README]]
 

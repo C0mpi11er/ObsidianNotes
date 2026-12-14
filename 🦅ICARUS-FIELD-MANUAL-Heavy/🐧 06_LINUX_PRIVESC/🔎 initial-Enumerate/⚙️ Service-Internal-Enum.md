@@ -397,3 +397,8 @@ LINUX INTERNALS ENUMERATION
 
 > [!WARNING]  
 > **Avoid noisy enumeration in production environments.** Commands like `find / -type f` can generate significant disk I/O and trigger alerts. Prioritize targeted searches (e.g., `find /etc /home /opt`) and use automated tools like `linpeas` judiciously.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

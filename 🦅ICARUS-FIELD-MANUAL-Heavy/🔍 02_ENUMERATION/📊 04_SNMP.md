@@ -277,3 +277,8 @@ SNMP ENUM
 ---
 
 Next: **05_NFS**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

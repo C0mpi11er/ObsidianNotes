@@ -279,3 +279,8 @@ DIRTY PIPE (CVE-2022-0847)
 
 > [!WARNING]  
 > **Dirty Pipe carries a high risk of file corruption.** If the exploit targets the wrong file offset or is interrupted, it can permanently corrupt critical system files (like `/etc/passwd` or the kernel itself), potentially bricking the system. Always have a backup or recovery plan before executing kernel-level exploits in production environments.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

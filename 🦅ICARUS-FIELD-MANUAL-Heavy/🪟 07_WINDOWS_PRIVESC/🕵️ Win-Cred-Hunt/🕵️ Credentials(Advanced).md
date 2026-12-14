@@ -1,5 +1,3 @@
-
-
 ## 🔎 01 — Initial Enumeration
 
 > [!CHECK] Establish the current execution context before searching for credentials.
@@ -355,3 +353,8 @@ Use this pattern whenever you want commands to be colorful in Obsidian:
 The key is the nested callout indentation. The `> [!EXAMPLE]` line and the fenced code block must both remain inside the Markdown blockquote. This allows your Obsidian theme and callout CSS to style the command section separately from the surrounding checklist.
 
 Keep `[!CHECK]` for what to do, `[!EXAMPLE]` for commands, `[!WARNING]` or `[!DANGER]` for hazards, and `[!SUCCESS]` for verification. That preserves the visual hierarchy you established in your Certipy notes.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
+

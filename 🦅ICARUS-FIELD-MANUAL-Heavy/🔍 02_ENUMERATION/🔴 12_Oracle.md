@@ -287,3 +287,8 @@ ORACLE ATTACKS
 ---
 
 Next: **13_RDP**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

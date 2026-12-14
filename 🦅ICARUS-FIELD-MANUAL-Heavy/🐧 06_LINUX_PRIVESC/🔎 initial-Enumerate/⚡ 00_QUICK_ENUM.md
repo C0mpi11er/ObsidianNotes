@@ -269,3 +269,8 @@ LINUX ENUMERATION WORKFLOW
 > **1. Orient → 2. Check Easy Wins (`sudo -l`, `env`) → 3. Fingerprint OS/Kernel → 4. Map Users/FS/Network → 5. Synthesize & Exploit.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

@@ -342,3 +342,8 @@ catch {
     exit 1
 }
 ```
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

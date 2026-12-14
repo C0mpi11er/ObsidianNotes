@@ -296,3 +296,8 @@ INITIAL AD ENUMERATION WORKFLOW
 
 > [!WARNING]  
 > **Operational Security is paramount.** Always start passive. Understand the engagement rules regarding evasive vs. non-evasive testing. Legacy systems (like Windows Server 2008 R2) are highly fragile; aggressive scanning or exploitation can cause immediate denial of service. Always document scan outputs with `-oA` to avoid rescanning and generating unnecessary noise.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

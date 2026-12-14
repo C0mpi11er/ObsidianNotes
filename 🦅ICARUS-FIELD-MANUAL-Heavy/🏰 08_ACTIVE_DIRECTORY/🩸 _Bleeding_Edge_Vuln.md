@@ -284,3 +284,8 @@ BLEEDING EDGE EXPLOITATION WORKFLOW
 
 > [!WARNING]  
 > **These exploits are highly destructive and noisy.** NoPac manipulates core AD objects; PrintNightmare crashes the spooler and triggers AV; PetitPotam generates cross-host authentication flows. Always verify the Rules of Engagement (RoE) before executing bleeding-edge exploits in production environments, as they carry a high risk of service disruption and immediate SOC escalation.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

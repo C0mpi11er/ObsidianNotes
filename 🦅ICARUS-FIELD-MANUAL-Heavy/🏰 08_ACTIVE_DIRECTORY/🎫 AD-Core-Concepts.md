@@ -46,3 +46,8 @@
 > - [ ] **Exchange**: Email systems deeply integrated with AD, historically prone to privilege escalation and mailbox access abuses.
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

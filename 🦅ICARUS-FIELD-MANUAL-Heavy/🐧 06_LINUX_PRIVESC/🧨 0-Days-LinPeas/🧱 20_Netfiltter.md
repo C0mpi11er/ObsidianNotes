@@ -1,4 +1,3 @@
-
 # Netfilter Kernel Exploits — Privilege Escalation
 
 > [!TLDR]
@@ -288,3 +287,8 @@ NETFILTER KERNEL EXPLOITS
 
 > [!WARNING]  
 > **Kernel exploits are weapons of last resort.** They carry a high risk of crashing the target system (Kernel Panic). Always attempt user-space misconfigurations (SUID, Cron, Sudo) before resorting to kernel exploitation. Never run these against production systems without explicit, documented authorization.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

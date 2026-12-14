@@ -1,4 +1,3 @@
-
 > [!TLDR] Linux Credential Hunting — Field Manual  
 > **WHEN:** During an authorized assessment, after initial access, when searching for exposed passwords, SSH keys, database credentials, API tokens, or connection strings.
 > 
@@ -744,3 +743,8 @@ The aim is to identify secrets that are improperly stored or accessible to a low
 > **ENUMERATE → SEARCH → CLASSIFY → VALIDATE IN SCOPE → DOCUMENT → REMEDIATE**
 > 
 > Find the credential exposure, prove the risk with minimum necessary access, and preserve evidence responsibly.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

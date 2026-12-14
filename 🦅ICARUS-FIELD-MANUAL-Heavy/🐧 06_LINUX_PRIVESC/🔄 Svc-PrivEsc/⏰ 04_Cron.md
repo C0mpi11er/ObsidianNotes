@@ -310,3 +310,8 @@ CRON JOB ABUSE
 
 > [!WARNING]  
 > **Always backup the original script before modifying it.** Overwriting a critical system script with a broken payload can crash services, alert defenders, or permanently break the system. Use conditional payloads (`if [ ! -f /tmp/.executed ]`) to prevent multiple concurrent shells from degrading system performance.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

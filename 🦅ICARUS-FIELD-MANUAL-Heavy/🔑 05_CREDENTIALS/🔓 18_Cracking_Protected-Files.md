@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Encrypted files (Office, PDF, Archives, SSH keys, BitLocker VHDs) are discovered during post-exploitation or credential hunting.
 >
@@ -319,4 +317,8 @@ PROTECTED FILE CRACKING WORKFLOW
 > **1. Identify File → 2. Extract Hash (*2john) → 3. Format for Hashcat → 4. Crack (Targeted Wordlists) → 5. Mount/Access → 6. Cleanup.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
 

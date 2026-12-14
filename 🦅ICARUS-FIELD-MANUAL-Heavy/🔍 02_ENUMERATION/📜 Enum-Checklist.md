@@ -1,7 +1,3 @@
-
-
----
-
 # 🔍 01 — RECONNAISSANCE & UNIVERSAL ENUMERATION
 
 > [!TLDR]\
@@ -1350,3 +1346,8 @@ Instead, make it your master index and maintain dedicated, deep-dive notes for:
 The most important principle: your enumeration checklist should tell you what to investigate next, while the individual service cheat sheets tell you exactly how to investigate it.
 
 That separation will make this much more useful under CPTS and OSCP exam pressure.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

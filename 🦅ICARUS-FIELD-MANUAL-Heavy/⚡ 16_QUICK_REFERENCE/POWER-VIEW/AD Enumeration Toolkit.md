@@ -1,5 +1,3 @@
-
-
 ```bash
 # ==========================================
 # ACTIVE DIRECTORY ENUMERATION TOOLKIT
@@ -77,3 +75,8 @@ xfreerdp /v:172.16.5.25 /u:htb-student /p:Klmcargo2
 # All required tools for the exercises are pre-installed in:
 C:\tools\
 ```
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

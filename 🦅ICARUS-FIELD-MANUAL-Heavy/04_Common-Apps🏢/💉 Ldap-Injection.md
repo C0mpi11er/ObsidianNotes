@@ -103,3 +103,8 @@ Document the input, baseline, changed behavior, and evidence.
 
 > [!ABSTRACT]  
 > **Exam sequence:** Discover → Baseline → Test metacharacters → Confirm filter manipulation → Verify impact. Do not confuse LDAP injection with a proven authentication bypass.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ APPS_HUB]]  ·  Manual home → [[README]]
+

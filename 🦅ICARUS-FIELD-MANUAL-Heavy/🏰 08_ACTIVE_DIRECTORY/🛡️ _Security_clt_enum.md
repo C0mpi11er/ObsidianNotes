@@ -330,3 +330,8 @@ SECURITY CONTROLS ASSESSMENT WORKFLOW
 
 > [!WARNING]  
 > **Never execute noisy C2 frameworks or standard enumeration scripts blindly.** A single execution of PowerView in a `FullLanguage` environment with active Defender and AppLocker will result in immediate detection and session death. Always map the environment using native, low-and-slow commands first, and tailor your payload delivery to bypass the specific controls identified.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

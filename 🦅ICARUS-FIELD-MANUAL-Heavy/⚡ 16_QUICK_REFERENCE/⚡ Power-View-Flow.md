@@ -1,6 +1,3 @@
-
----
-
 # PowerView & AD Enumeration — Comprehensive Field Manual
 
 > [!TLDR]
@@ -394,4 +391,8 @@ AD ENUMERATION FLOW
 - [ ] Use `Find-InterestingDomainAcl` to identify a user with `GenericWrite` over another user, then practice adding a fake SPN.
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
 

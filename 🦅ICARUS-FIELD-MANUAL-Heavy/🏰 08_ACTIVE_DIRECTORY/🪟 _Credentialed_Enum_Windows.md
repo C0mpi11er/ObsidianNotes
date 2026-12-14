@@ -314,3 +314,8 @@ WINDOWS CREDENTIALED ENUMERATION WORKFLOW
 
 > [!WARNING]  
 > **BloodHound data collection is extremely noisy.** Running `SharpHound.exe -c All` generates thousands of LDAP queries in seconds, which is a primary trigger for SOC alerts. Always perform comprehensive BloodHound collection during approved testing windows, or use the `--stealth` flag to reduce the footprint. Balance the need for comprehensive data with operational security. Always clean up tools and logs post-engagement.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

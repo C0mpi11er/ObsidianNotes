@@ -314,3 +314,8 @@ LD_PRELOAD ABUSE
 
 > [!WARNING]  
 > **The allowed sudo command does not matter.** Whether it is `apache2 restart`, `find`, or even `ls`, the `LD_PRELOAD` injection occurs *before* the command's intended logic executes. The command merely acts as the trigger for the dynamic linker to load your malicious library.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

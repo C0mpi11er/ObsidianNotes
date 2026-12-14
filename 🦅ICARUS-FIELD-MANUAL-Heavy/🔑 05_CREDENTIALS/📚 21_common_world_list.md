@@ -272,3 +272,8 @@ CUSTOM WORDLIST WORKFLOW
 > **1. OSINT → 2. Base List (`cewl`/`cupp`) → 3. Mutate (`hashcat -r`) → 4. Filter (`grep`) → 5. Attack.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
+

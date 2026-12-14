@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Standard misconfigurations (services, unquoted paths, tokens) are patched or absent.
 >
@@ -291,4 +289,8 @@ MISCELLANEOUS PRIVESC
 > **1. Check Policies → 2. Hunt Tasks/Files → 3. Abuse LOLBAS → 4. Mount/Extract → 5. Cleanup.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
 

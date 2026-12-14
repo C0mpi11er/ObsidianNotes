@@ -1,4 +1,3 @@
-
 ***
  
 
@@ -135,3 +134,8 @@ Because the `role` field is accepted in the `RegisterUserInput` and the backend 
 
 > [!DONE] **Lecture Complete**
 > You now know how to enumerate GraphQL mutations, understand the critical difference between `fields` and `inputFields` in introspection, and can actively exploit Mass Assignment vulnerabilities to achieve Privilege Escalation.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WEB_HUB]]  ·  Manual home → [[README]]
+

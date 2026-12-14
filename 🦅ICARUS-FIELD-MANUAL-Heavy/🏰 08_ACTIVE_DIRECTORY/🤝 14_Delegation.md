@@ -55,3 +55,10 @@ A service ticket **as the impersonated (privileged) user** for the chosen SPN �
 ## ALTERNATIVE
 > [!WARNING]
 > **S4U2Self → S4U2Proxy** is the engine behind constrained/RBCD. If the account you impersonate is in `Protected Users` or marked "sensitive and cannot be delegated", it fails — pick another admin. Linux impacket needs `KRB5CCNAME` set and **FQDN** SPNs.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[📜 13_ACL_Abuse]] · [[🎟️ 14_Pass_The_Ticket]]

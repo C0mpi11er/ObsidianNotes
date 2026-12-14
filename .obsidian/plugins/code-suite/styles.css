@@ -201,6 +201,15 @@ body.ocode-wrap-code .ocode-wrapper.ocode-has-lnum .line .ocode-line-num {
 }
 
 /* ─── Output panel ────────────────────────────── */
+.ocode-run-current-dialog {
+  width: min(900px, 90vw);
+}
+
+.ocode-run-current-modal > .ocode-wrapper {
+  max-height: 70vh;
+  overflow: auto;
+}
+
 .ocode-output {
   border-top: 1px solid var(--ocode-border, #3c3836);
   background-color: var(--ocode-output-bg, #1a1a1a);
@@ -305,6 +314,14 @@ body.ocode-wrap-code .ocode-wrapper.ocode-has-lnum .line .ocode-line-num {
   color: #1a1a1a;
   background-color: #fabd2f;
   font-weight: 600;
+}
+
+/* Age of an output saved by an earlier session (#70) */
+.ocode-saved-badge {
+  flex: 0 0 auto;
+  font-size: 11px;
+  color: var(--ocode-muted, #928374);
+  user-select: none;
 }
 
 .ocode-stdin-echo {
@@ -1341,4 +1358,9 @@ body {
   width: var(--ocode-export-render-width, 700px);
   visibility: hidden;
   pointer-events: none;
+}
+
+/* Path field in the "Move code block to file" dialog. */
+.ocode-move-block-path {
+  width: 100%;
 }

@@ -235,3 +235,8 @@ THICK CLIENT REVERSE ENGINEERING
 > **1. ProcMon for Temp Files → 2. Intercept/Modify Script → 3. x64dbg Memory Dump → 4. de4dot → 5. dnSpy Source Analysis → 6. Extract Credentials.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ APPS_HUB]]  ·  Manual home → [[README]]
+

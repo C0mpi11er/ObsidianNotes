@@ -1,5 +1,3 @@
-
-
 ---
 
 
@@ -130,3 +128,8 @@ Computer Enum -> Export CSV -> Filter for Stale/Old OS -> Check Delegation Flags
 - [ ] Sort the CSV to identify the oldest active machine in the domain.
 - [ ] Use SharpView to specifically query for computers with `-Unconstrained` delegation.
 - [ ] Identify a machine with `-TrustedToAuth` and note which services it is allowed to delegate to.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

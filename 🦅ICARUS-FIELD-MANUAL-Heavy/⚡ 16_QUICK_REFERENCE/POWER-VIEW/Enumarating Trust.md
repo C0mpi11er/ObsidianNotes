@@ -1,4 +1,3 @@
-
 ---
 tags:
   - cpts
@@ -166,3 +165,8 @@ Check for SID Filtering / Foreign Groups / Password Reuse -> Pivot to Target Dom
 - [ ] HTB Machine: Forest / Active (Practice cross-domain enumeration)
 - [ ] Map a multi-domain lab environment using `Get-DomainTrustMapping`
 - [ ] Practice identifying Foreign Group Members in PowerView
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

@@ -234,3 +234,8 @@ LEGACY SERVER 2008 ESCALATION
 > **1. Enumerate Patches → 2. Get Shell → 3. Migrate to x64 → 4. Exploit (MS10-092) → 5. Verify SYSTEM → 6. Cleanup.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
+

@@ -369,3 +369,8 @@ PRIVILEGED GROUPS
 
 > [!WARNING]  
 > **Docker and LXD escalations are effectively root equivalents.** If you are in these groups, you already have the power to modify any file on the host system. Treat these vectors with the same priority as a direct root shell. Always clean up spawned containers to avoid leaving obvious artifacts for defenders.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

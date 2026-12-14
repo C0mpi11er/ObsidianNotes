@@ -1891,3 +1891,8 @@ Implement tiered administration
 > `Find → Understand → Modify → Verify → Chain → Prove Impact → Clean Up`
 > 
 > Do not memorize `bloodyAD` commands in isolation. Memorize **the AD relationship that makes the command useful**.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

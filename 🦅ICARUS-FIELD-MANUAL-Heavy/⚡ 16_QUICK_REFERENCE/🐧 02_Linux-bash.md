@@ -348,3 +348,8 @@ main "$@"
 ---
 
 If you want, I can build you a **Bash scripting cheat sheet specifically for pentesting workflows (automation, recon, brute force pipelines, logging, parallel execution)**—that would align perfectly with your offensive security work.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

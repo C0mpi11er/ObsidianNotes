@@ -332,3 +332,8 @@ KERBEROASTING WORKFLOW
 
 > [!WARNING]  
 > **Stealth is relative.** While Kerberoasting does not trigger account lockouts, requesting tickets for *every* SPN in a large domain will generate a massive, easily detectable spike in Event ID 4769 logs on the Domain Controller. **Always prioritize targeted extraction (`-request-user`) over bulk extraction (`-request`)** to maintain operational security. Furthermore, modern environments utilizing **gMSA (Group Managed Service Accounts)** are immune to this attack, as their passwords are 240-byte random values managed by the domain.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

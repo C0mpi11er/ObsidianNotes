@@ -375,3 +375,8 @@ WEB SHELL DEPLOYMENT WORKFLOW
 
 > [!WARNING]  
 > **Web shells are inherently noisy and unstable.** Command chaining may fail, and automated cleanup routines may delete your payload. Always prioritize upgrading a basic web shell to a stable reverse shell as quickly as possible. **Remove all identifying markers** (ASCII art, author comments, default variables) from Laudanum/Antak shells before deployment to reduce signature-based detection. **Only deploy on authorized targets** with explicit written scope, and ensure complete removal post-engagement.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ SHELLS_HUB]]  ·  Manual home → [[README]]
+

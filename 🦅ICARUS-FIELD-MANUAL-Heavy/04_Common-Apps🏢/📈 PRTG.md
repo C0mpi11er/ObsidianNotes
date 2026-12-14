@@ -193,3 +193,7 @@ PRTG EXPLOITATION CHAIN
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ APPS_HUB]]  ·  Manual home → [[README]]
+

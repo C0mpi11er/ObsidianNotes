@@ -346,3 +346,8 @@ SHARED OBJECT HIJACKING
 
 > [!WARNING]  
 > **Always use `/bin/sh -p` or `/bin/bash -p` in your payload.** Modern systems drop SUID privileges when invoking a shell. The `-p` (privileged) flag tells the shell to preserve the effective UID (root), ensuring your escalation succeeds.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

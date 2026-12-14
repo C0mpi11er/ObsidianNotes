@@ -100,3 +100,8 @@ TRUST DECISION
 
 > [!ABSTRACT]
 > **Direction is inverted from access**, and **the forest is the boundary, not the domain.** Intra-forest trusts don't filter SIDs by default — the single fact that makes child→parent Golden Ticket escalation (ExtraSids) possible. Cross-forest trusts filter SIDs, so pivot to Kerberoasting or foreign-principal ACL abuse.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

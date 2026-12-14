@@ -260,3 +260,8 @@ QUICK ENUMERATION
 This completes the **00_QUICK_ENUM** note! 
 
 Would you like to proceed to **01_Users** (Windows Privilege Escalation) or jump to **08_ACTIVE_DIRECTORY** (`00_AD_QUICKSTART`)?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
+

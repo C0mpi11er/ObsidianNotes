@@ -1,4 +1,3 @@
-
 🔓 Password Cracking
 
 > [!EXAMPLE] Identify Hash Type
@@ -20,3 +19,8 @@
 > hashcat -m 13100 # Kerberoast (TGS-REP)
 > hashcat -m 18200 # AS-REP Roast (KRB5 AS-REP)
 > ```
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

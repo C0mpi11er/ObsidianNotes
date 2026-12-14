@@ -1,4 +1,3 @@
-
 ---
 
 > [!TLDR] Mission Control: The Core Philosophy
@@ -87,4 +86,9 @@
 > - [ ] Download the sample Obsidian vault from the module resources.
 > - [ ] Open it in your local Obsidian app (`Open folder as vault`).
 > - [ ] Practice navigating the pre-populated structure to build muscle memory before your next lab or exam.
-> - [ ] 
+> - [ ]
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ REPORT_HUB]]  ·  Manual home → [[README]]
+

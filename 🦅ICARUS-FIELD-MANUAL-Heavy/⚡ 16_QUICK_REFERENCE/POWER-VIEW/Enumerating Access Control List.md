@@ -1,6 +1,3 @@
-
-
-
 ---
 tags:
   - cpts
@@ -177,3 +174,8 @@ Identify Target -> Check ACLs (Get-DomainObjectAcl) -> Find Abusable Right (Gene
 - [ ] Practice adding a fake SPN to a user using `Set-DomainObject` and extracting the hash.
 - [ ] Identify which accounts hold DCSync rights on the domain root using `Get-ObjectACL`.
 - [ ] Check the ACLs of a shared folder using `Get-PathAcl` to see if `BUILTIN\Users` has write access.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

@@ -273,3 +273,8 @@ LXD CONTAINER ESCAPE WORKFLOW
 This completes the **LXD Container Escape** entry for your field manual! 
 
 Would you like to proceed to another Privilege Escalation topic (e.g., **SUID/SGID Abuse**, **Sudo Misconfigurations**, **Cron Jobs**), or move to a different section like **Pivoting & Tunneling**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

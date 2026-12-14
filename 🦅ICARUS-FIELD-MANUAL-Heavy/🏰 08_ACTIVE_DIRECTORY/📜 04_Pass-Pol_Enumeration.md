@@ -1,5 +1,3 @@
-
-
 # Enumerating & Retrieving Password Policies — AD Reconnaissance
 
 > [!TLDR]
@@ -77,3 +75,8 @@ Get-DomainPolicy
 - Answer a specific HTB Academy lab question based on this text?
 - Generate a custom password spraying wordlist strategy based on a specific policy?
 - Expand on evasion techniques for password spraying?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

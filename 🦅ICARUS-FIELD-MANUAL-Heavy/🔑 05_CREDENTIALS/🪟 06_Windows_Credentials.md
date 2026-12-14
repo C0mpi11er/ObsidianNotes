@@ -293,3 +293,8 @@ CREDENTIAL HUNTING WORKFLOW
 > **1. Assess Context → 2. Run LaZagne → 3. `findstr` for keywords → 4. Check Registry/Apps → 5. Validate Immediately.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
+

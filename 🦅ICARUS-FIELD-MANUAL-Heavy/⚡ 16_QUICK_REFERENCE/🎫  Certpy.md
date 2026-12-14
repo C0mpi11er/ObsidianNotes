@@ -1,7 +1,3 @@
-Here is your **AD CS / Certipy Master Checklist**, completely restructured into your preferred **OSCP MASTER CHECKLIST** format. It is heavily condensed, highly scannable, and optimized for quick lookup during an engagement or exam.
-
----
-
 # 🛡️ OSCP MASTER CHECKLIST: AD CS & Certipy
 
 > [!TLDR]
@@ -158,3 +154,8 @@ Here is your **AD CS / Certipy Master Checklist**, completely restructured into 
 > [!SUCCESS]
 > **Exam Mindset:** Don't start with the exploit. Start with the trust relationship. 
 > `Permission → Certificate → Identity → Authentication → Privilege`. If you can trace that chain, you own the domain.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

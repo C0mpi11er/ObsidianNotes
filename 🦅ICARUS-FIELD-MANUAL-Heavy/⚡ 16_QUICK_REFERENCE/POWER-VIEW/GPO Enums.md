@@ -184,3 +184,8 @@ GPO Abuse -> Enumerate GPOs -> Check ACLs & SYSVOL Scripts -> Exploit (Modify GP
 - [ ] HTB Machine: Forest (GPO / ACL focus)
 - [ ] HTB Machine: Active (GPP Passwords in SYSVOL)
 - [ ] Replicate SharpGPOAbuse locally in a test AD environment
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

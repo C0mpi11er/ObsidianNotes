@@ -310,3 +310,10 @@ ConvertFrom-SddlString $SddlString | Select -ExpandProperty DiscretionaryAcl | W
 
 > [!WARNING]  
 > **CLEANUP ORDER IS CRITICAL.** If you remove the user from the group *before* removing the fake SPN, you lose the `GenericAll` permissions required to clean up the SPN. This leaves a highly detectable artifact (a fake SPN on an admin account) that will trigger immediate alerts and compromise the engagement's stealth. Always document every modification for the client report.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🩸 12_BloodHound]] · [[🔄 20_DCSync]] · [[🤝 14_Delegation]]

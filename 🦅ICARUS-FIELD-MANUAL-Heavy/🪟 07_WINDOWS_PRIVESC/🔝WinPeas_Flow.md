@@ -363,3 +363,8 @@ Windows Privilege Escalation
 > - A listed token privilege does not prove a specific Potato technique works on that build.
 > - A credential file is not necessarily decryptable without the correct user/machine context or DPAPI master key.
 > - A LAPS attribute existing in the schema does not mean the target uses it or that the current account can read it.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
+

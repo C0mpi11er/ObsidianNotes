@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Standard file transfer binaries (`curl`, `wget`, `nc`) are missing, blocked, or monitored, but interpreted programming languages (Python, PHP, Ruby, Perl, JS, VBS, Node.js, Go) are present on the target.
 >
@@ -352,3 +350,8 @@ CODE-BASED FILE TRANSFER
 
 > [!WARNING]  
 > **Always have a fallback.** Environments are unpredictable. A Python one-liner might fail due to a missing library or proxy restriction. The Multi-Language Fallback Script is an invaluable tool to ensure you can always stage your next payload, regardless of the specific language ecosystem present on the target.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ FT_HUB]]  ·  Manual home → [[README]]
+

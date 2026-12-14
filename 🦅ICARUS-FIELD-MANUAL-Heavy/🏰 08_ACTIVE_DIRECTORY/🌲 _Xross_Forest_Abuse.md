@@ -301,3 +301,8 @@ CROSS-FOREST TRUST ABUSE WORKFLOW
 
 > [!WARNING]  
 > **Cross-forest attacks are highly visible.** Authenticating across a forest boundary generates distinct, correlatable logs on both sides of the trust. Always verify if **Selective Authentication** or **SID Filtering** is enabled before attempting SID History abuse or foreign group authentication, as these controls will silently block the attack and generate immediate security alerts.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

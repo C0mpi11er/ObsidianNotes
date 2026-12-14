@@ -1,4 +1,3 @@
-
 ***
 
 # 
@@ -108,3 +107,8 @@ Batching allows you to send a JSON *array* of queries instead of a single query 
 
 > [!DONE] **Lecture Complete**
 > You now understand how to weaponize GraphQL's nested querying for DoS attacks and how to leverage JSON array batching to bypass security rate limits, rounding out your core GraphQL exploitation methodology.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WEB_HUB]]  ·  Manual home → [[README]]
+

@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** You have access to a system with third-party software or custom services that have misconfigured Access Control Lists (ACLs).
 >
@@ -268,4 +266,8 @@ WEAK PERMISSIONS
 > **1. Enumerate (SharpUp/accesschk) → 2. Identify Weakness (File/Service/Registry) → 3. Modify Payload/Path → 4. Restart Service → 5. Cleanup.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
 

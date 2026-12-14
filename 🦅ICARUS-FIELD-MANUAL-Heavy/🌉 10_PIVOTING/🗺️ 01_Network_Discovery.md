@@ -1,4 +1,3 @@
-
 > [!CHECK] Key Objectives
 > 1. **Enumerate internal network** - identify hosts, services, attack vectors.
 > 2. **Document findings** for later use.
@@ -62,4 +61,8 @@
 > - `-s` : Print stats at end of scan  
 > - `-g` : Generate target list from CIDR
 > - `-q` : Quiet (don't show per-target results)
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ PIVOT_HUB]]  ·  Manual home → [[README]]
 

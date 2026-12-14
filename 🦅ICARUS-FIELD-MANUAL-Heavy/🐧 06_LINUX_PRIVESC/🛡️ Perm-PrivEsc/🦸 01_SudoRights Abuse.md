@@ -424,3 +424,10 @@ SUDO ABUSE
 
 > [!WARNING]  
 > **Always check GTFOBins:** If a binary is in `sudo -l`, it is highly likely to have a documented privilege escalation method at [gtfobins.github.io](https://gtfobins.github.io/). Search by the exact binary name.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🆔 02_SUID]]

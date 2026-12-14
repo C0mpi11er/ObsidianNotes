@@ -177,3 +177,8 @@ TIME MANAGEMENT
 ---
 
 Next: **04_Evidence_Collection**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ START_HUB]]  ·  Manual home → [[README]]
+

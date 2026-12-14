@@ -430,3 +430,8 @@ EOF
 > [!TLDR] 🧠 **Final Field Rule**  
 > **Do not move on because you ran a tool.**  
 > Move on when you can explain the service, its exposure, its effective permissions, the evidence you collected, and what remains unknown.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

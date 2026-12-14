@@ -306,3 +306,9 @@ SQL INJECTION WORKFLOW
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WEB_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[🔄 00_Shell_Workflow]] · [[🕸️ 03_Web_Shells]]

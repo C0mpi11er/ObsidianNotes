@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Target is identified as a Joomla installation (commonly versions 3.x or 4.x).
 >
@@ -260,4 +258,8 @@ JOOMLA ATTACK CHAIN
 > **1. Enumerate Version → 2. Check for CVE-2023-23752 (Joomla 4.x) → 3. Gain Admin Access → 4. Inject PHP into Template `error.php` → 5. Execute → 6. Cleanup.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ APPS_HUB]]  ·  Manual home → [[README]]
 

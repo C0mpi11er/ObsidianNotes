@@ -161,3 +161,8 @@
 > 5. `Get-DomainTrust` *(Plan the path to the Domain Admin)*
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ QREF_HUB]]  ·  Manual home → [[README]]
+

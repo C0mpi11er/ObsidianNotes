@@ -1,4 +1,3 @@
-
 ```
 theta@htb[/htb]$ tree
 .
@@ -116,3 +115,8 @@ Look closely at the `Notes` section in your tree. You will see numbered `.md` (M
 > - [ ] Run `tree Practice_Test` to see your own beautiful, organized filing cabinet come to life!
 
 Does this breakdown make the folder structure and the `.md` files make sense now? Let me know if any specific folder still feels confusing!
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ REPORT_HUB]]  ·  Manual home → [[README]]
+

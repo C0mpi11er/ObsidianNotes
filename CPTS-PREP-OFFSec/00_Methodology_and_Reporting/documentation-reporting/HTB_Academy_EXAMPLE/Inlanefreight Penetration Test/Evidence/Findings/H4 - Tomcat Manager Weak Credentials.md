@@ -1,1 +1,0 @@
-It seems that the raw content to format is missing. Please provide the specific details and commands from the raw notes so I can map them into the template structure as requested.

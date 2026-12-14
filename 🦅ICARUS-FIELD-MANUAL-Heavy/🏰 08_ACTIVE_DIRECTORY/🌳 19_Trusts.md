@@ -282,3 +282,8 @@ EXTRASIDS ATTACK WORKFLOW
 
 > [!WARNING]  
 > **This attack grants complete forest compromise.** Once the ExtraSids Golden Ticket is forged and injected, the attacker has the equivalent of Enterprise Admin privileges. Defenders must treat any suspicion of child domain compromise as a potential full-forest breach. The **only** definitive remediation for a suspected Golden Ticket attack is to reset the KRBTGT account password **twice** in the child domain to invalidate the forged ticket's signature.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+

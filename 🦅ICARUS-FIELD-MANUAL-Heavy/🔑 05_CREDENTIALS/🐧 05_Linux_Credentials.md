@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** You have gained initial access to a Linux system and need to pivot, escalate, or move laterally.
 >
@@ -264,4 +262,8 @@ LINUX CREDENTIAL HUNTING
 > **1. Check Env/History/SSH → 2. Run HTB Academy `find`/`grep` loops → 3. Check `/proc/*/environ` → 4. Run Mimipenguin/LinPEAS → 5. Validate & Cleanup.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
 

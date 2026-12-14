@@ -358,3 +358,8 @@ LOL FILE TRANSFERS
 
 > [!WARNING]  
 > **AMSI and EDR solutions increasingly flag known malicious LOLBIN usage patterns** (e.g., `certutil -urlcache`). If a primary LOLBIN is blocked, immediately pivot to a secondary option (e.g., from `certutil` to `bitsadmin` or `certreq`), or employ renaming/copying to bypass simple command-line string matching. Always verify the transferred file's hash before execution.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ FT_HUB]]  ·  Manual home → [[README]]
+

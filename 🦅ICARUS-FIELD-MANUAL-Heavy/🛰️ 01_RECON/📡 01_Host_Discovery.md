@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Mapping a new subnet or identifying live targets in scope.
 >
@@ -223,3 +221,8 @@ HOST DISCOVERY
 ---
 
 Next: **02_Port_Discovery**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ RECON_HUB]]  ·  Manual home → [[README]]
+

@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Executing the penetration test from start to finish.
 >
@@ -229,3 +227,8 @@ METHODOLOGY
 ---
 
 Next: **02_Target_Tracking**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ START_HUB]]  ·  Manual home → [[README]]
+

@@ -271,3 +271,8 @@ RPC ENUMERATION
 ---
 
 Next: **09_LDAP**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ ENUM_HUB]]  ·  Manual home → [[README]]
+

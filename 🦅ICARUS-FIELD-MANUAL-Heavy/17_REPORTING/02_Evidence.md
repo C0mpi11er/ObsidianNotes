@@ -38,3 +38,8 @@ An organized `evidence/` tree (one folder per host/finding) with hashed, timesta
 ## ALTERNATIVE
 > [!TIP]
 > Run `script` or `tmux` logging from the first minute. Re-deriving exact commands and outputs the night before the report is due is the classic avoidable disaster.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ REPORT_HUB]]  ·  Manual home → [[README]]
+

@@ -300,3 +300,8 @@ WILDCARD ABUSE
 
 > [!WARNING]  
 > **Always use `--` when creating or deleting these files.** For example, `touch -- '--checkpoint=1'`. Without `--`, the `touch` or `rm` command will interpret the filename as a command-line flag and fail or behave unexpectedly.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ LINPE_HUB]]  ·  Manual home → [[README]]
+

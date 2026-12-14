@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Standard misconfigurations are patched, but the OS kernel or core services contain unpatched vulnerabilities.
 >
@@ -250,4 +248,8 @@ KERNEL EXPLOITS
 > **1. systeminfo → 2. Watson/Sherlock → 3. Verify Prereqs → 4. Execute Exploit → 5. Cleanup.**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ WINPE_HUB]]  ·  Manual home → [[README]]
 

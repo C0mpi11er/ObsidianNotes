@@ -251,3 +251,8 @@ UDP ENUM
 ---
 
 Next: **05_DNS**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ RECON_HUB]]  ·  Manual home → [[README]]
+

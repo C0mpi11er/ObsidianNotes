@@ -290,3 +290,8 @@ FILE TRANSFER DETECTION
 
 > [!WARNING]  
 > **Blacklisting is a losing battle.** Attackers will always find a new LOLBIN or a new way to encode a payload. Focus on **whitelisting expected behavior** and detecting **deviations from the norm** through behavioral analytics and layered telemetry.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ FT_HUB]]  ·  Manual home → [[README]]
+

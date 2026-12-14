@@ -1,5 +1,3 @@
-
-
 > [!TLDR]
 > **WHEN:** Open ports identified; need to determine exact software, version, and configuration.
 >
@@ -223,3 +221,8 @@ SERVICE ENUM
 ---
 
 Next: **04_UDP**?
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ RECON_HUB]]  ·  Manual home → [[README]]
+

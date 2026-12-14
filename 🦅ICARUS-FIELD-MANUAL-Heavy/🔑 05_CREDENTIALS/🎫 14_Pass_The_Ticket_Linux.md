@@ -1,4 +1,3 @@
-
 > [!TLDR]
 > **WHEN:** You have access to a domain-joined Linux machine and need to move laterally to Windows/AD infrastructure without plaintext passwords.
 >
@@ -281,4 +280,8 @@ LINUX PASS THE TICKET
 > **1. `realm list` → 2. Find Keytab/ccache → 3. `kinit` or `export KRB5CCNAME` → 4. `klist` → 5. Lateral Move (`-k`).**
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
 

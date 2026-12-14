@@ -28,3 +28,9 @@
 > > certipy find 'corp.local/user:pass@10.10.10.10' -bloodhound # Certipy: Collect AD CS data and format it for BloodHound ingestion
 > > ```
 
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+
+> [!NOTE] 🔗 Related
+> [[📜 13_ACL_Abuse]] · [[🤝 14_Delegation]] · [[🍖 11_Kerberoasting]]

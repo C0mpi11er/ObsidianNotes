@@ -93,3 +93,8 @@ hashcat -m 1000 hashes.txt rockyou.txt
 
 > [!TLDR]
 > **Have a list → roast/spray. Have a cred → kerberoast/pass-it. Have admin → dump it. Have DCSync → take everything.**
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ CREDS_HUB]]  ·  Manual home → [[README]]
+

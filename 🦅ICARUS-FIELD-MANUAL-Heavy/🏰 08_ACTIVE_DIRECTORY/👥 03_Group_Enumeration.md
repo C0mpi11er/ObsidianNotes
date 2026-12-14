@@ -44,3 +44,8 @@ A membership map. `-Recurse` matters — a user can be effectively DA through tw
 ## ALTERNATIVE
 > [!TIP]
 > `AdminCount=1` flags accounts/groups that are (or recently were) privileged — a fast way to spot high-value targets even after membership was cleaned up.
+
+---
+> [!INFO] 🗂️ Navigation
+> Section hub → [[🗂️ AD_HUB]]  ·  Manual home → [[README]]
+
