@@ -27,16 +27,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "site mode.md",
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/WEB_FUZZ.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "site mode"
+              "title": "WEB_FUZZ"
+            }
+          },
+          {
+            "id": "386a08ca8bc06d4c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/WEB_FUZZ.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "WEB_FUZZ"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -204,11 +218,20 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "a98ff877c1350140",
+  "active": "386a08ca8bc06d4c",
   "lastOpenFiles": [
+    "Linux Utils/COMMANDS/GOBUSTER========COMMANDS.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🏁 00_START_HERE/🗂️ START_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🏁 00_START_HERE/📸 04_Evidence_Collection.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🏁 00_START_HERE/🗺️ 00_Exam_Workflow.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/WEB_FUZZ.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🌪️ 18Web_Application_Attacks_Fuff.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🗂️ WEB_HUB.md",
+    "Linux Utils/installing Qemu.md",
+    "Linux Utils/mtu.md",
+    "site mode.md",
     "index.html",
     "Ports-ref.md",
-    "site mode.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🌉 10_PIVOTING/🗂️ PIVOT_HUB.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🗂️ QREF_HUB.md",
     "🦅ICARUS-FIELD-MANUAL-Heavyxx/⚡ 16_QUICK_REFERENCE/🎫  Certpy.md",
@@ -224,14 +247,6 @@
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/🗄️ Server-OPs.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/🖨️ Print-Ops.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/📜 Log-Read.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/👑 17_BuiltIn_Groups.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/🌐 Dns-Admins.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/HyperV-Admins.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/📂 13_SeTakeOwnership.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/🐛 12_SeDebug.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/🎭 11_SeImpersonate.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/🛡️ 14_UAC.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/🔓 08_Weak_Service_Permissions.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🦖 End-Life",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum",
@@ -241,7 +256,6 @@
     "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🧨 0-Days-LinPeas",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔄 Svc-PrivEsc",
     "PivotingandTunnelingVisualized.gif",
     "Pasted image 20260511073214.png",
     "Pasted image 20260425112326.png",

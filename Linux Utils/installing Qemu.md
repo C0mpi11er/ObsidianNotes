@@ -98,6 +98,10 @@ Bash
     
 ```
 
+for better display
+```bash
+sudo apt update && sudo apt install -y spice-vdagent qemu-guest-agent
+```
 ### Pro-Tips for "The Best" Performance on CachyOS
 
 - **ISO and Storage Placement:** Always store your operating system .iso files and virtual disk images inside /var/lib/libvirt/images/. Placing them in your home directory or an external drive can cause strict SELinux/AppArmor/permission blocks, leading to permission denied errors when starting the VM.
