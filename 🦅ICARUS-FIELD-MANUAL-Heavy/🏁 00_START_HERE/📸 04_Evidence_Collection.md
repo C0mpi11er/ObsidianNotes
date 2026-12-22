@@ -1,3 +1,6 @@
+# 📸 04_Evidence_Collection
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ START_HUB]]
+
 > [!TLDR]
 > **WHEN:** Gaining access, escalating privileges, or finding flags.
 >

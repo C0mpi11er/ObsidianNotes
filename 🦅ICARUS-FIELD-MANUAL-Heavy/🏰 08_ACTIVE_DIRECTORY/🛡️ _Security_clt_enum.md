@@ -1,4 +1,5 @@
 # Enumerating Security Controls — Active Directory Defensive Posture Assessment
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have gained initial access to a Windows host and need to map the defensive landscape before executing noisy enumeration, dropping tools, or attempting privilege escalation.

@@ -1,7 +1,5 @@
-
----
-
 # 🧨 FFUF Master Cheat Sheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 > **Tool**: Fuzz Faster U Fool  
 > **Author**: [@ffuf.me](https://github.com/ffuf/ffuf)  
@@ -311,3 +309,7 @@ Let me know if you'd like:
     
 
 I can also generate printable PDFs or visual mind maps if needed.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # 03 — Group Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You hold a domain cred and need to find which groups grant power and who's in them.

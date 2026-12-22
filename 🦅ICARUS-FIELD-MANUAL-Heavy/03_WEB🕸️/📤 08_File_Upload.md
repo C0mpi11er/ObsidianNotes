@@ -1,4 +1,5 @@
 # 08 — File Upload Vulnerabilities
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
 
 > [!TLDR]
 > **WHEN:** An application allows users to upload files (e.g., profile pictures, documents) with insufficient server-side validation.

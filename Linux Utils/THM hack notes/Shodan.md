@@ -1,3 +1,6 @@
+# Shodan
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Ah gotcha! You meant a **cheat sheet for using the actual Shodan website search engine** (not the CLI). Here’s the usual **copy-paste formatted cheat sheet** for **Shodan's search engine** syntax — clean, complete, and ready to use or expand into your notes or a toolset.
 
 ---
@@ -102,3 +105,7 @@ product:Cisco country:DE
     
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

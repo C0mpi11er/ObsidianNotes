@@ -12,6 +12,9 @@
 
 ---
 
+# 🎩 Jenkins
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ APPS_HUB]]
+
 ## 🎯 OBJECTIVE
 
 Exploit Jenkins automation servers to compromise the software supply chain and underlying infrastructure. Jenkins frequently runs with the highest system privileges to facilitate builds and deployments, making the Script Console and pipeline configurations prime targets for immediate, high-impact RCE.

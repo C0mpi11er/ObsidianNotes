@@ -1,3 +1,5 @@
+# Windows Priv Esc Tools
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Here’s a detailed, well-organized Obsidian note for the **Privilege Escalation Enumeration Tools** lecture, structured for clarity and quick reference.
 
@@ -149,3 +151,7 @@ In this room, we have introduced several privilege escalation techniques availab
     Decoder's Blog
     Token Kidnapping
     Hacktricks - Windows Local Privilege Escalation
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

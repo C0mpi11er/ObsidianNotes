@@ -1,3 +1,6 @@
+# 🧂 13_Pass_The_Hash
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
+
 > [!TLDR]
 > **WHEN:** You have obtained an NTLM hash (via SAM, NTDS.dit, LSASS, or network capture) and need to move laterally without cracking it to plaintext.
 >

@@ -1,4 +1,5 @@
 # Web Shells — Initial Access & Post-Exploitation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ SHELLS_HUB]]
 
 > [!TLDR]
 > **WHEN:** A web application allows file uploads but lacks strict server-side validation, and the server processes server-side scripts (PHP, ASPX, JSP, etc.).

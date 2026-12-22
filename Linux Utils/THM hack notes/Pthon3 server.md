@@ -1,3 +1,6 @@
+# Pthon3 server
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Python provides a straightforward way to serve files over HTTP using its built-in `http.server` module. This module allows you to quickly set up a simple HTTP server without the need for external dependencies.
 
 **Starting a Simple HTTP Server:**
@@ -53,3 +56,7 @@ python -m SimpleHTTPServer 8000
 For more advanced HTTP server functionalities, consider using frameworks like Flask or Django, which offer robust features suitable for production environments.
 
 By leveraging Python's built-in capabilities, you can quickly set up a simple HTTP server to serve files, test web applications, or facilitate local development.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

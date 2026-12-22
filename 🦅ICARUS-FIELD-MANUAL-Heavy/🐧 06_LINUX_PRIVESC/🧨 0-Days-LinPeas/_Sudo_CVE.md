@@ -1,4 +1,5 @@
 # Sudo CVE Exploits — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** The system has a vulnerable version of `sudo` installed (e.g., < 1.8.28 for Policy Bypass, or specific 1.8.x/1.9.x versions for Baron Samedit).

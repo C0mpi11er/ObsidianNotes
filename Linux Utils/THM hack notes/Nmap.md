@@ -1,3 +1,6 @@
+# Nmap
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Got it — you want a **more detailed**, **updated**, and **brief** version of the Nmap target specification **+** some **popular scanning techniques** — nicely organized in **tables**.
 
 Here’s the improved version 👇:
@@ -585,3 +588,7 @@ If you want, I can:
 ✅ Include **AD-specific NSE workflows**
 
 Just say the word.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

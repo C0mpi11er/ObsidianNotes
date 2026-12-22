@@ -1,3 +1,6 @@
+# GraphQL DoS & Batching Attacks
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
+
 ***
 
 # 

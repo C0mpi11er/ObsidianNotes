@@ -1,4 +1,5 @@
 #  LXD Container Escape
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** The current user is a member of the `lxd` group, granting permissions to manage LXD containers.

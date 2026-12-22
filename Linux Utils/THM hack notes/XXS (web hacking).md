@@ -1,4 +1,5 @@
-  
+# XXS (web hacking)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Cross-Site Scripting, better known as XSS in the cybersecurity community, is classified as an injection attack where malicious JavaScript gets injected into a web application with the intention of being executed by other users. In this room, you'll learn about the different XSS types, how to create XSS payloads, how to modify your payloads to evade filters, and then end with a practical lab where you can try out your new skills.
 
@@ -158,3 +159,7 @@ Let’s break down the payload:
 - `btoa()` command base64 encodes the victim’s cookies.
 - `document.cookie` accesses the victim’s cookies for the Acme IT Support Website.
 - `</script>`closes the JavaScript code block.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

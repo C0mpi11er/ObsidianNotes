@@ -1,4 +1,5 @@
 # 💉 SQL Injection (SQLi)
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** User input is placed into a SQL query without parameterization — the app lets you change the *structure* of the query, not just its data.
@@ -216,3 +217,7 @@ sqlmap -r req.txt --batch --os-shell                  # if stacked/FILE priv
 > - [ ] Closed the right context (quotes / parens) and used correct comment style
 > - [ ] Pulled schema → creds; tried `FILE`/stacked for file read-write / RCE
 > - [ ] Captured proof (version string + dumped row) with timestamp
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

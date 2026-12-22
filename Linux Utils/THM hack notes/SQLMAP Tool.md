@@ -1,3 +1,6 @@
+# SQLMAP Tool
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here's a **comprehensive SQLMap Cheat Sheet** 🐍, organized by function, with real-world usage examples to help you work faster during pentests or CTFs.
 
 ---
@@ -115,4 +118,8 @@ sqlmap -u "http://target.com/page.php?id=1" --tor --tor-type=SOCKS5 --random-age
 
 ---
 
-Would you like this exported as a PDF or Markdown file for offline use? 
+Would you like this exported as a PDF or Markdown file for offline use?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

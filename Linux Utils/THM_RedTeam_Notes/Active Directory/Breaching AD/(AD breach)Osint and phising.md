@@ -1,3 +1,5 @@
+# (AD breach)Osint and phising
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 osint:v
 :>stackoverflow questions from employes
@@ -15,3 +17,7 @@ methods of AD breaching
     Authentication Relays
     Microsoft Deployment Toolkit
     Configuration Files
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # 11 — SQL Injection (SQLi)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
 
 > [!TLDR]
 > **WHEN:** User input is concatenated directly into SQL queries without proper sanitization or parameterization.

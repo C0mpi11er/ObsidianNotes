@@ -1,3 +1,6 @@
+# 🌪️ 18Web_Application_Attacks_Fuff
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
+
 > [!TLDR]
 > **WHEN:** Rapid discovery of hidden directories, virtual hosts, parameters, or specific input values is required.
 >

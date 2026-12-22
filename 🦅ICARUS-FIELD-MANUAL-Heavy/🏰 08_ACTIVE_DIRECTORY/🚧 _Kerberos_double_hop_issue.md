@@ -1,4 +1,5 @@
 # Kerberos "Double Hop" Problem — Lateral Movement & Authentication Workarounds
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** Attempting to authenticate across two or more network hops (e.g., Attack Host → Target A → Target B) using Kerberos/WinRM, where credentials are not cached on the intermediate host.

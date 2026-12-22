@@ -1,7 +1,5 @@
-
----
-
 # 🗂️ `waybackpy` Cheat Sheet (CLI)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## 📌 Installation
 
@@ -165,3 +163,6 @@ waybackpy -u target.com -ku | ffuf -u https://target.com/FUZZ -w -
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

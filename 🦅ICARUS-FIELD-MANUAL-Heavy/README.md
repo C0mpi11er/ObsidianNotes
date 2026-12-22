@@ -1,4 +1,5 @@
 # 🦅 ICARUS FIELD MANUAL
+> 🏛️ [[🏛️ HOME]]  ·  [[README|Field Manual]]
 
 > [!TLDR] The whole war in one line
 > **Recon → Enumerate → Exploit → Foothold → Loot Creds → PrivEsc → Lateral → Pivot → ↺ Repeat → Own the Domain → Report**
@@ -121,3 +122,7 @@
 > Authorized engagements, labs, and cert study **only** (OSCP · CPTS · HTB · THM). Every technique is for systems you own or have **explicit written permission** to test. The badge on the door doesn't cover the house next to it.
 
 <p align="center"><em>🦅 Fly high. Don't melt. — Icarus</em></p>
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[README|Field Manual]]

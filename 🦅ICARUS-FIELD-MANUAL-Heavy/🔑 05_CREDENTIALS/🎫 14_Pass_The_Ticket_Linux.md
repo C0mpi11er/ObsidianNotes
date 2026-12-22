@@ -1,3 +1,6 @@
+# 🎫 14_Pass_The_Ticket_Linux
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
+
 > [!TLDR]
 > **WHEN:** You have access to a domain-joined Linux machine and need to move laterally to Windows/AD infrastructure without plaintext passwords.
 >

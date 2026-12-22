@@ -1,4 +1,5 @@
 # PowerView & AD Enumeration — Comprehensive Field Manual
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have domain user credentials and need to map AD relationships, identify misconfigurations, or find paths to Domain Admin.

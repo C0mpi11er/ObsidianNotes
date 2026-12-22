@@ -1,3 +1,6 @@
+# Ncat && rlwrap
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here's a **comprehensive, detailed, and fast-to-use `ncat` (Netcat from Nmap) + `rlwrap` cheat sheet**, designed for **red teaming, pentesting, and sysadmin tasks**. This includes real-world usage examples, `rlwrap` integration for improved shell usability, and organized by use-case.
 
 ---
@@ -206,3 +209,7 @@ alias frecv="ncat <ip> 9999 >"
 ---
 
 Would you like this cheat sheet as a downloadable PDF or a printable Markdown version?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

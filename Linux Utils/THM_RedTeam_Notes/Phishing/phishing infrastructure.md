@@ -1,3 +1,5 @@
+# phishing infrastructure
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ->> infrastructure needed for authentic phishing activity 
 
@@ -41,3 +43,7 @@ When a phishing campaign is part of a red team engagement, keeping analytics inf
 
 1.gophish
 2.trustdesec.com
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

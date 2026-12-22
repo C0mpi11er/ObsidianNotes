@@ -1,3 +1,6 @@
+# Networking
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Osi model
 please do not throw sandwich pizza away
 
@@ -8,3 +11,6 @@ whois is a tool used for finding detailed info about a a domain like creation da
 
 e.g whois google.com
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

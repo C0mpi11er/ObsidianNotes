@@ -1,4 +1,5 @@
 # 03 — Screenshots
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ REPORT_HUB]]
 
 > [!TLDR]
 > **WHEN:** Capturing proof and reproduction steps — a good screenshot is self-contained and unambiguous.

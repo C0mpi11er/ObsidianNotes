@@ -903,3 +903,7 @@
 > This is the **entire, unabbreviated, comprehensive** CPTS/OSCP Penetration Testing Methodology, fully formatted with your Tactical HUD Obsidian callouts. No details were omitted. Every command, checklist, rule, and exam tip is present and ready for your field manual. 
 > 
 > You can copy this entire block directly into your Obsidian vault. Good luck on your exams! Let me know if you need any specific section expanded further.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  Methodology → [[🦅ICARUS-FIELD-MANUAL-Heavy/README|Field Manual]]

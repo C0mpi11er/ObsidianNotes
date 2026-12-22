@@ -1,9 +1,5 @@
-
-
-
----
-
 # 🧠 Port Forwarding Mind Map (Lateral Movement)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ```
 PORT FORWARDING (Goal: Reach blocked internal services)
@@ -189,3 +185,7 @@ tools to check
     Rpivot
     Chisel
     Hijacking Sockets with Shadowmove
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

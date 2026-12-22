@@ -5,6 +5,9 @@
 
 ---
 
+# 01_Finding_Template
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ REPORT_HUB]]
+
 ### 🔍 Enumeration: Anatomy of a Finding
 
 > [!CHECK] Mandatory Fields (The 6 Pillars)

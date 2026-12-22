@@ -1,3 +1,6 @@
+# Find
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Got it ✅  
 Here’s a **well-structured Linux `find` command cheat sheet** that’s fast to use, detailed, and copy-paste friendly (great for Obsidian notes).
 
@@ -116,3 +119,6 @@ find /etc -type f -exec grep -H "password" {} \;
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

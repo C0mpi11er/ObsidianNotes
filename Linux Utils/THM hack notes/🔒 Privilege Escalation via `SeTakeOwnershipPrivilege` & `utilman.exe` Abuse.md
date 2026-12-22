@@ -1,3 +1,5 @@
+# 🔒 Privilege Escalation via `SeTakeOwnershipPrivilege` & `utilman.exe` Abuse
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Here’s a detailed, well-organized Obsidian note for your lecture. It's structured for **easy recall**, with **headings**, **code blocks**, and **callouts** to highlight key concepts.
 
@@ -135,4 +137,6 @@ copy C:\Windows\System32\cmd.exe C:\Windows\System32\utilman.exe
 
 ---
 
-
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

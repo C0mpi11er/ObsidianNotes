@@ -1,3 +1,6 @@
+# EyeWitnesss=======Commands
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here is the **EyeWitness** cheat sheet, remade into the exact, highly-structured Obsidian format you requested. 
 
 You can copy and paste this directly into your vault!
@@ -151,3 +154,7 @@ You can copy and paste this directly into your vault!
 --- 
 
 Let me know if you want to tackle **Aquatone** next, or if you are ready to move on to the next lecture section!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

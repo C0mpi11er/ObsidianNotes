@@ -3,6 +3,10 @@
 # 🛠️ Nmap Master Cheat Sheet (Tactical Edition)
 
 ---
+
+# NMAP=========COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here is the fully polished, Obsidian-ready **Nmap Tactical Field Manual**, remade into the exact, highly-structured format you requested. 
 
 You can copy and paste this directly into your vault!
@@ -419,3 +423,7 @@ You can copy and paste this directly into your vault!
 ***
 
 Let me know if you want to tweak any sections, or if you are ready to paste the next lecture!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

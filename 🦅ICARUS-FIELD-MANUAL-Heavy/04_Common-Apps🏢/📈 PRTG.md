@@ -1,3 +1,6 @@
+# 📈 PRTG
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ APPS_HUB]]
+
  PRTG Network Monitor Attacks
 
 > [!TLDR]

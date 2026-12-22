@@ -1,4 +1,5 @@
 # 🏰 ACTIVE DIRECTORY — ATTACK FLOW
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR] Goal
 > **Any domain user → Domain Admin → Enterprise Admin.** Map with BloodHound, harvest creds, walk the shortest path, dominate, then clean up so you don't break the DC.
@@ -365,3 +366,7 @@ Active Directory Attack Flow
 - [ ] Exploit an ADCS ESC1 vulnerability using `certipy` to request a certificate for the Domain Admin, then authenticate to get the NTLM hash.
 - [ ] Perform a DCSync attack using `secretsdump.py` to extract the `krbtgt` hash, then forge a Golden Ticket using `ticketer.py`.
 - [ ] Abuse a Child-to-Parent domain trust by forging an inter-realm ticket with the Enterprise Admins Extra-SID (519).
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]

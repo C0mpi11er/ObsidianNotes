@@ -1,3 +1,5 @@
+# Windows Priv SEBackup,SERestore
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
     Group Membership: Backup Operators
 
@@ -85,3 +87,7 @@ whoami
     psexec.py
 
     smbserver.py
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

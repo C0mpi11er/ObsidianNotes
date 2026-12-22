@@ -1,3 +1,5 @@
+# auto elevating process
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Below is a **clean, concise Obsidian note**, summarized for **quick revision and clear understanding**, written in a style suitable for technical notes.
 
@@ -226,3 +228,6 @@ Failure to clean up:
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

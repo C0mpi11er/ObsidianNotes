@@ -1,4 +1,5 @@
 # 🌐 Subnetting Quick Reference
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 |CIDR|Subnet Mask|Group Size|Usable Hosts|
 |---|---|---|---|
@@ -71,3 +72,7 @@ start from 128 and subtract group size
 
 
 remeber the number above the ip  must be in correspondense to group size or calculation wunt work
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

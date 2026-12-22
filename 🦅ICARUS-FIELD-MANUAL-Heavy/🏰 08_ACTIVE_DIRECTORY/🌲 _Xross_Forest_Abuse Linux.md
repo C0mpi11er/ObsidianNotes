@@ -1,4 +1,5 @@
 # Cross-Forest Trust Abuse — Linux Active Directory Lateral Movement
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have compromised a domain and discovered a bidirectional or inbound forest trust, needing to expand your attack scope from a Linux attack host.

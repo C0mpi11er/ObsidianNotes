@@ -1,3 +1,6 @@
+# 🕵️ Credentials(Advanced)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
+
 ## 🔎 01 — Initial Enumeration
 
 > [!CHECK] Establish the current execution context before searching for credentials.

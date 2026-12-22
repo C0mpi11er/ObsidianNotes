@@ -1,3 +1,6 @@
+# Cryptography maths
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 In the [Cryptography Basics](https://tryhackme.com/r/room/cryptographybasics) room, we explained the modulo operation and said it plays a significant role in cryptography. In the following simplified numerical example, we see the RSA algorithm in action:
 
 1. Bob chooses two prime numbers: _p_ = 157 and _q_ = 199. He calculates _n_ = _p_ × _q_ = 31243.
@@ -78,3 +81,7 @@ Because **reversing** that math (finding the secret from the public key) is **su
 ---
 
 Would you like me to also draw a **simple diagram** of it for you? 🎨 (really helps to see it visually!)
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

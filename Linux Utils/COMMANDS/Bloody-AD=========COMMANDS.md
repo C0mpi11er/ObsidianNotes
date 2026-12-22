@@ -1,3 +1,5 @@
+# Bloody-AD=========COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ---
 tags:
@@ -283,3 +285,7 @@ Recon (bloodyAD get) → Identify Weak ACLs/MAQ → Manipulate Objects (add user
 - [ ] Perform a full RBCD chain: Create computer → Add RBCD → Get ST → Pass-the-Ticket with `psexec -k`.
 - [ ] Clean up all created objects and revoked permissions after a successful lab completion.
 ```
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

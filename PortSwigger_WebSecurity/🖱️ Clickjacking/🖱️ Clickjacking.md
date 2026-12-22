@@ -1,4 +1,5 @@
 # 🖱️ Clickjacking
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** A sensitive page can be framed by another site, letting an attacker overlay it and trick the victim into clicking hidden buttons.
@@ -130,3 +131,7 @@ curl -sI https://target/my-account | grep -iE 'x-frame-options|content-security-
 > - [ ] Overlaid decoy; aligned real button under the bait
 > - [ ] Prefilled any required field via URL param
 > - [ ] Verified one click triggers the real action in the framed session
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

@@ -1,4 +1,5 @@
 # Bleeding Edge Vulnerabilities — Active Directory Domain Compromise
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You need to achieve rapid Domain Controller compromise and full domain control, leveraging recently disclosed, high-impact vulnerabilities that organizations frequently fail to patch in a timely manner.

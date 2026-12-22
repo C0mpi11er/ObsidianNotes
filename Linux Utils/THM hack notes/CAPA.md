@@ -1,3 +1,6 @@
+# CAPA
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here's a **CAPA (Malware Capability Analyzer)** cheat sheet — ideal for malware analysts using [FireEye/FLARE's capa tool](https://github.com/mandiant/capa) to identify behaviors in executable files (like PE, ELF, etc.).
 
 ---
@@ -139,3 +142,7 @@ capa -vv malware.exe | less
 ---
 
 Would you like a printable or PDF version of this cheat sheet?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,3 +1,6 @@
+# 🗝️ SSH Keys HOOPS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
+
 [!TLDR] 
 The bash command itself will execute without throwing an error, but **using the resulting file for SSH authentication will almost certainly fail**. This is due to three critical issues: the key is **password-encrypted**, the file **permissions will be too open**, and using `-a` (append) risks corrupting the file if it already exists.
 

@@ -1,3 +1,5 @@
+# Choosing a phishing domain
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ->> choose baed on domains that have a high score ore pyschological trick on victims consider
 
@@ -28,5 +30,6 @@ Originally domain names were made up of Latin characters a-z and 0-9, but in 199
 
 ![a diagram showing the difference between the Latin small a character, and a small a character derived from the cyrillic alphabet](https://tryhackme-images.s3.amazonaws.com/user-uploads/5c549500924ec576f953d9fc/room-content/b9db37d17587bf4b5849319f07ea1931.png)
 
-
-
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

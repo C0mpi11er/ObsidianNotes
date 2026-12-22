@@ -1,3 +1,6 @@
+# PowerShell---CheatSheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here is a **high-value PowerShell cheat sheet** tailored for practical use, automation, and Active Directory/pentesting workflows (like your PowerView/ACL work). It follows the exact same fast-recall format.
 
 ---
@@ -342,3 +345,7 @@ catch {
     exit 1
 }
 ```
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,8 +1,5 @@
-
-
----
-
 # 
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 > [!INFO] **Definition**
 > 
@@ -85,3 +82,7 @@ subfinder -d icbm.edu.ng -silent | httpx-toolkit -sc -td -title -dashboard
 _Note: This will open a local web interface to view your results in real-time._
 
 Did the command against `icbm.edu.ng` return any interesting subdomains, or is it still running?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

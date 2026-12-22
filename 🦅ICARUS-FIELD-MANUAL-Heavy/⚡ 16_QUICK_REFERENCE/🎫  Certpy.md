@@ -1,4 +1,5 @@
 # 🛡️ OSCP MASTER CHECKLIST: AD CS & Certipy
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
 
 > [!TLDR]
 > **Core Workflow:** `Find → Identify Path → Verify Permissions → Request → Auth → Validate → Cleanup`

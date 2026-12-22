@@ -1,4 +1,5 @@
 # 🥈 Silver Ticket (TGS Forgery)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have the NTLM hash or AES key of a **service account** (the SPN's owner — e.g. MSSQLSvc, CIFS, HTTP, HOST) and want stealthy access to that one service without touching the DC.

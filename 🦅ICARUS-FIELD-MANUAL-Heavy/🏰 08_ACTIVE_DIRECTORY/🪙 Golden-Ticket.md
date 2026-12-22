@@ -1,4 +1,5 @@
 # 🪙 Golden Ticket (TGT Forgery)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have the domain's `krbtgt` NTLM hash or AES key (from DCSync or NTDS) and want persistent, domain-wide admin that survives password resets of the account you compromised.

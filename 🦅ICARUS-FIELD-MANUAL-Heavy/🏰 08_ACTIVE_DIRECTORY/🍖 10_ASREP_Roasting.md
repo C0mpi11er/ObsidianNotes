@@ -1,4 +1,5 @@
 # 10 — AS-REP Roasting
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** A domain account has "Do not require Kerberos pre-authentication" — you request its AS-REP and crack it offline. **No valid credentials required.**

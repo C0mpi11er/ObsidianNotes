@@ -1,3 +1,5 @@
+# secretsDump.py
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## 🛠️ Impacket Secretsdump Tactical Field Manual (OSCP / HTB / Red-Team Edition)
 
@@ -152,3 +154,7 @@
 ---
 
 I can build further documentation if you want. Let me know if you would like me to map out how to format this output for Hashcat cracking strings, or detail the Active Directory permissions required to execute a successful DCSync attack.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

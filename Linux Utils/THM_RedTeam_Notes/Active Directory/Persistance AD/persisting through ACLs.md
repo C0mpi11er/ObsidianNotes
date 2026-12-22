@@ -1,3 +1,6 @@
+# persisting through ACLs
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Standard group membership persistence can be removed by blue teams through cleanup. To achieve **durable persistence across all protected groups**, attackers can target **AD group templates** instead of individual groups.
 
 The most critical template is **AdminSDHolder**.
@@ -180,3 +183,7 @@ Instead of adding yourself to privileged groups:
 `mindmap   root((AdminSDHolder Persistence))     Template Abuse       ACL Inheritance       Protected Groups     SDProp       Runs Every 60 Min       Auto Reapply Permissions     Execution       Modify AdminSDHolder       Grant Full Control       Trigger SDProp     Result       Control All Privileged Groups       Persistence After Cleanup     Detection Failure       Legitimate AD Process       No Alerts     Impact       Domain-Wide Persistence       Near-Irreversible Compromise`
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

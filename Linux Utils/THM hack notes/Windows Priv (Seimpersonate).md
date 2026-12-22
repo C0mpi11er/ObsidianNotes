@@ -1,3 +1,5 @@
+# Windows Priv (Seimpersonate)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Here’s a **detailed and structured Obsidian note** based on your lecture, optimized for **easy review and recall**. It includes headings, summaries, commands, and visuals you can mentally picture. You can copy-paste this directly into Obsidian for organized study.
 
@@ -156,3 +158,7 @@ nt authority\system
 ---
 
 Let me know if you'd like a Markdown export or a concept diagram to pair with this note!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # 13 — XML External Entity (XXE) Injection
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
 
 > [!TLDR]
 > **WHEN:** Application accepts and processes XML input (e.g., APIs, SOAP, SVG uploads, contact forms).

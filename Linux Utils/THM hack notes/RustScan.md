@@ -1,3 +1,6 @@
+# RustScan
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 is a port scanner like nmpa but fast but works best when combined 
 this command does the trick :
 sudo rustscan -a TARGET-IP \
@@ -16,3 +19,7 @@ sudo rustscan -a TARGET-IP \
 | `--batch-size 500` | Smaller batches to avoid dropped packets        |
 | `--timeout 3000`   | 3-second timeout for slower responses           |
 run 3 times to be sure ....!!!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

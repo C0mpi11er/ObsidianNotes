@@ -1,4 +1,5 @@
-
+# 🎯 OSCP PREP — BOX TRACKER
+> 🏛️ [[🏛️ HOME]]
 
 > [!TLDR] Your personal, tickable OSCP practice tracker — no more digging through a Google Sheet. Curated from **TJ Null's NetSecFocus Trophy Room**, grouped by difficulty, OS-tagged, with Active Directory flagged (your priority). **Click a box in reading/live-preview mode to mark it done.** ✅ 🗂️ Section hub → [[🗂️ START_HUB]] · Related → [[🗂️ AD_HUB]] · [[🗺️ 00_Exam_Workflow]]
 

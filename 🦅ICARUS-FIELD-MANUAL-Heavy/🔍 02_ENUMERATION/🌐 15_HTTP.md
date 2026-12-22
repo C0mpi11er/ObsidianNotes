@@ -1,4 +1,5 @@
 # 15 — HTTP / HTTPS Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
 
 > [!TLDR]
 > **WHEN:** Port 80/443/8080/8443 (or any web port) is open and you need to map the app before attacking it.

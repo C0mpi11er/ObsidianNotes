@@ -1,3 +1,6 @@
+# 📜 10_Logrotate
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
+
 #
 
 > [!TLDR]

@@ -1,4 +1,5 @@
 # Protected File Transfers — Post-Exploitation Data Exfiltration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ FT_HUB]]
 
 > [!TLDR]
 > **WHEN:** You need to exfiltrate highly sensitive data (e.g., NTDS.dit, credentials, PII, network diagrams) and must prevent interception, DLP triggering, or accidental data leakage.

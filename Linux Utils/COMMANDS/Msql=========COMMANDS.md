@@ -4,6 +4,9 @@
 
 ---
 
+# Msql=========COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 > [!info] 🧠 What is Database Navigation?
 >
 > ```bash
@@ -253,3 +256,6 @@
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

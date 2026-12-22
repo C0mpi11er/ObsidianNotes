@@ -1,4 +1,5 @@
 # 📊 GraphQL API Attacks
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** A GraphQL endpoint (`/graphql`, `/api`, `/v1/graphql`) exposes queries/mutations with weak introspection, authorization, or input handling.
@@ -151,3 +152,7 @@ query { a{b{a{b{a{id}}}}} }                        # nested-query DoS
 > - [ ] IDOR via id args; injection via args (SQLi/NoSQLi/cmdi)
 > - [ ] Alias batching to defeat request-based rate limits
 > - [ ] Depth/cost DoS via nested queries
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

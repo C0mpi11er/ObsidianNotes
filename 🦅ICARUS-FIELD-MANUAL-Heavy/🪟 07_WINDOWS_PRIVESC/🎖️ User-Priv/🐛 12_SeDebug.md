@@ -1,4 +1,5 @@
 # 12 — SeDebugPrivilege
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Your user has `SeDebugPrivilege` (often assigned to Developers, Admins, or specific Service Accounts).

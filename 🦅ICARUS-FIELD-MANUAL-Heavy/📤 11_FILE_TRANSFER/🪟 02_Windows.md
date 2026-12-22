@@ -1,4 +1,5 @@
 # Windows File Transfer Methods — Post-Exploitation Data Exfiltration & Tool Staging
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ FT_HUB]]
 
 > [!TLDR]
 > **WHEN:** You need to transfer tools to a compromised Windows target (staging) or extract sensitive data from it (exfiltration).

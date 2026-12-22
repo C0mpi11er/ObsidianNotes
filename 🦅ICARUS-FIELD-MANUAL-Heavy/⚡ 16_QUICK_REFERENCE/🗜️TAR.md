@@ -1,4 +1,5 @@
 # 🗜️ TAR — Quick Reference
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
 
 > [!TLDR]
 > **Compress → `czvf` · Extract → `xzvf`** (c=create, x=extract, z=gzip, v=verbose, f=file)

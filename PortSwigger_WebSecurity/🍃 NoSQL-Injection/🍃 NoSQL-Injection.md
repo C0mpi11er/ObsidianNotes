@@ -1,4 +1,5 @@
 # 🍃 NoSQL Injection
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** User input reaches a NoSQL query (MongoDB especially) without sanitization — as operator injection or JS injection.
@@ -144,3 +145,7 @@ nosqlmap   # interactive; or Burp Intruder cluster-bomb over ^<char>
 > - [ ] Auth-bypass with `$ne`/`$gt`; targeted user with `$regex:^admin`
 > - [ ] Blind extract via `$regex` oracle; confirmed with `$where sleep`
 > - [ ] Checked whether input is type-cast to string server-side
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

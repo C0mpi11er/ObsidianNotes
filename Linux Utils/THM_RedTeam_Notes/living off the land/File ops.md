@@ -1,3 +1,6 @@
+# File ops
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 These techniques allow attackers to operate **without dropping custom tools**, thereby reducing detection.
 
 ---
@@ -138,3 +141,7 @@ FindStr can be abused to copy files from **network shares**.
 - `dummystring` → String guaranteed not to exist
     
 - `>` → Redirects output to a local file
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

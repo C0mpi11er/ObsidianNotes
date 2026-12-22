@@ -1,5 +1,5 @@
-
 # 🧠 Cracking Protected Archives Cheat Sheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ---
 
@@ -264,3 +264,7 @@
 > * Don’t trust file extensions blindly
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

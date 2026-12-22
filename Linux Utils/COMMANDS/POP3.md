@@ -1,3 +1,6 @@
+# POP3
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 ## 🛰️ POP3 (Post Office Protocol 3) Command Cheat Sheet
 
 > [!info] 🧠 What is POP3?
@@ -194,3 +197,7 @@
 ---
 
 Would you like to build an automated script to parse out these server responses, or should we look at how IMAP commands match up against this structure?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

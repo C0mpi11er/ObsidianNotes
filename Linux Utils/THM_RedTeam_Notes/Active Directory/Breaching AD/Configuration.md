@@ -1,3 +1,6 @@
+# Configuration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 config files are good to discover AD cred 
 
 Web application config files
@@ -41,3 +44,7 @@ $ scp user@host:/path/to/file /local/path/to/file         # copying a file from 
 
 $ scp file1 file2 user@host:/path/to/directory            # copying multiple files using scp command
 $ scp -r /path/to/directory user@host:/path/to/directory  # Copying an entire directory with scp command
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # 07 — Attack Surface
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ RECON_HUB]]
 
 > [!TLDR]
 > **WHEN:** Reconnaissance and Enumeration are complete; ready to synthesize findings into actionable targets.

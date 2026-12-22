@@ -1,3 +1,5 @@
+# File-Transfer-Living of the land Binaries===============COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 >[!ABSTRACT] **Living Off The Land (LotL) Methodology**
 
@@ -188,3 +190,7 @@ Windows enumeration focuses on built-in "Feature" binaries like `certutil`, `bit
 > ```
 > winPEASany.exe
 > ```
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

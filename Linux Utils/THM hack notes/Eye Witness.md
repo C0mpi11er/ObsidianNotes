@@ -1,3 +1,6 @@
+# Eye Witness
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Sure! Here's the **cheat sheet for the first tool, EyeWitness**, in a structured and comprehensive format.
 
 ---
@@ -77,3 +80,7 @@ sudo ./setup.sh
 ---
 
 Let me know when you're ready and I'll continue with the next tool: **HTTPScreenshot**.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

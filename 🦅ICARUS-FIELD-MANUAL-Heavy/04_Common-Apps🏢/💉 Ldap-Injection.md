@@ -1,4 +1,5 @@
 # LDAP Injection — Quick Field Guide
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ APPS_HUB]]
 
 > [!TLDR]  
 > **FLOW:** Identify LDAP input → Test filter manipulation → Verify unauthorized results or authentication bypass.

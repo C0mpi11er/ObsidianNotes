@@ -1,3 +1,6 @@
+# installing Qemu
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Setting up QEMU and KVM on CachyOS is an awesome move—since CachyOS comes with performance-tuned kernels (like linux-cachyos), your virtual machines will run with incredibly low latency and near-native speeds.
 
 Because CachyOS is based on Arch Linux, setting up the virtualization stack requires installing the right packages, enabling the system services, and adding your user account to the correct permissions groups so things don't break.
@@ -112,3 +115,7 @@ sudo apt update && sudo apt install -y spice-vdagent qemu-guest-agent
     
 
 For a deeper look into troubleshooting common permission problems and configuring advanced setups like GPU passthrough on this specific distribution, check out this great guide on [Virtualizing on CachyOS with KVM, QEMU, and Virt-Manager](https://www.youtube.com/watch?v=75fbghKcorA) which covers optimal module loading and verification.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

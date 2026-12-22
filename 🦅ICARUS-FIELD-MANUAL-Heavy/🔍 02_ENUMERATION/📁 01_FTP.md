@@ -1,3 +1,6 @@
+# 📁 01_FTP
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
+
 ## 01 — FTP Enumeration
 
 > [!TLDR]

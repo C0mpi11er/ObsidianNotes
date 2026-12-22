@@ -1,4 +1,5 @@
 # Initial Domain Enumeration — Active Directory Reconnaissance
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** Starting an Active Directory penetration test unauthenticated or with low-privileged credentials in a grey-box, non-evasive engagement.

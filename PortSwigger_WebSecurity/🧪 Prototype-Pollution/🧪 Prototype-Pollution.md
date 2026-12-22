@@ -1,4 +1,5 @@
 # 🧪 Prototype Pollution
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** JavaScript (client or Node) merges attacker-controlled keys into objects, letting you write to `Object.prototype` via `__proto__`/`constructor.prototype`.
@@ -134,3 +135,7 @@ Tool: Burp DOM Invader → Prototype Pollution mode (finds source, pollution, AN
 > - [ ] Hunted a gadget that reads the polluted prop (DOM Invader)
 > - [ ] Client → DOM XSS; Node → child_process RCE; or logic/auth bypass
 > - [ ] Tested both `__proto__` and `constructor.prototype` paths
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

@@ -1,3 +1,6 @@
+# OpenVas
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 first install doceker
 secondly run this command to get all the packaged and dependencies of openvas at once 
 ```shell-session
@@ -15,3 +18,7 @@ Once you have completed the installation process mentioned above, you can access
 
 if openvas already exist just open:
 docker start openvas
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

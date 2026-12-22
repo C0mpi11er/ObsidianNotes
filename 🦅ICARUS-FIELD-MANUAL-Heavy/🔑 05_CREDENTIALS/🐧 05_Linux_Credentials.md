@@ -1,3 +1,6 @@
+# 🐧 05_Linux_Credentials
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
+
 > [!TLDR]
 > **WHEN:** You have gained initial access to a Linux system and need to pivot, escalate, or move laterally.
 >

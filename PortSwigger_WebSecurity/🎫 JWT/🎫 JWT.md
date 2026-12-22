@@ -1,4 +1,5 @@
 # 🎫 JWT Attacks
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** The app uses JSON Web Tokens for sessions/authorization and trusts them without proper signature verification.
@@ -133,3 +134,7 @@ token   = header + "." + payload + "."          # trailing dot, empty sig
 > - [ ] RS256→HS256 confusion with the public key as HMAC secret
 > - [ ] Abused `jwk`/`jku`/`kid` (traversal/SQLi in kid)
 > - [ ] Confirmed forged `role`/`sub` is honoured by the server
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

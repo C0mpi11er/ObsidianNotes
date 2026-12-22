@@ -1,4 +1,5 @@
 #  Thick Client Attacks & Credential Extraction
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ APPS_HUB]]
 
 > [!TLDR]
 > **WHEN:** Assessing locally installed enterprise applications (.NET, Java, C++) that communicate with backend databases or APIs.

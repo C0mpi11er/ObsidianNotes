@@ -1,4 +1,5 @@
 # Kubernetes (K8s) Privilege Escalation — Cluster & Host Compromise
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have network access to a Kubernetes cluster, anonymous access to the Kubelet API, or shell access to a pod with an overly permissive Service Account.

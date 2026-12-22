@@ -1,4 +1,5 @@
 # Child → Parent Trust Attacks (ExtraSids) — Forest Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have compromised a child domain (e.g., Domain Admin) and need to escalate privileges to the parent/root domain (e.g., Enterprise Admins) within the same Active Directory forest.

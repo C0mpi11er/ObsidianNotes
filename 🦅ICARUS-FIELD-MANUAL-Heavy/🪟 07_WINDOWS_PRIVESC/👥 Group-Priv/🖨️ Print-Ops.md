@@ -1,4 +1,5 @@
 # 08 — Print Operators Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Your user is a member of the `Print Operators` group on a legacy Windows system (Pre-Win 10 1803).

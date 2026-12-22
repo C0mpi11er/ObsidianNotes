@@ -1,3 +1,6 @@
+# CallOuts
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 > [!TLDR] A master reference guide for standardizing note-taking in Obsidian using custom callout tags. This system creates a visual hierarchy across general reference, methodology execution, hazard warnings, and specialized code documentation.
 
 🧠 What is the Callout System?
@@ -88,3 +91,7 @@ Visual Elements ↔ Rapid Triage
 🔐 Protocol Implementations SyntaxExamplesNotesStandard Info Block`> [!INFO]` Use for machine IPs, names, and environment detailsMethodology Check`> [!CHECK]` Track specific vulnerability validationsExploit Failure Log`> [!FAILURE]` Critical for post-mortem analysis and OSCP prep
 
 qwem -> tactical HUD
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,3 +1,6 @@
+# DC sync
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 ## Overview
 
 Large Active Directory (AD) environments **cannot rely on a single Domain Controller (DC)** due to latency, availability, and geographic distribution. Instead, **multiple DCs** are deployed across regions.
@@ -238,3 +241,7 @@ Exit Mimikatz to close the log file properly.
     - Bypass password resets
         
 - Smart attackers target **near‑privileged accounts**, not just Domain Admins
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

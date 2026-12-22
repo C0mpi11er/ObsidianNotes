@@ -1,4 +1,5 @@
 # 📂 Path Traversal (Directory Traversal / LFI)
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** A parameter names a file the server reads/includes, and you can inject `../` to climb out of the intended directory.
@@ -146,3 +147,7 @@ C:\Windows\win.ini  C:\inetpub\wwwroot\web.config
 > - [ ] Determined sink: read-only (disclosure) vs include (→RCE)
 > - [ ] For PHP include → wrappers / log poisoning for RCE
 > - [ ] Grabbed configs/keys for lateral use
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

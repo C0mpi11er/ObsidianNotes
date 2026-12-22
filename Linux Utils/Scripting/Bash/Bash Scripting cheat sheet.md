@@ -1,3 +1,6 @@
+# Bash Scripting cheat sheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here’s a **high-value Bash scripting cheat sheet** tailored for practical use—focused on flags, patterns, and things you actually need when writing scripts (not fluff).
 
 ---
@@ -348,3 +351,7 @@ main "$@"
 ---
 
 If you want, I can build you a **Bash scripting cheat sheet specifically for pentesting workflows (automation, recon, brute force pipelines, logging, parallel execution)**—that would align perfectly with your offensive security work.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

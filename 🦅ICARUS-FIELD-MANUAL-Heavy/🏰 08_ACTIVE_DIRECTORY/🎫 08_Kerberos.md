@@ -1,4 +1,5 @@
 # 08 — Kerberos (AD Auth & Attack Surface)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You're in an AD domain and need to understand the ticket system before roasting, forging, or passing tickets.

@@ -1,5 +1,5 @@
-
 # ⚡ Active Directory: Enumeration via Command Prompt (`net`)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## 💡 Overview
 Using the native Windows `net` command with the `/domain` switch for quick, stealthy, and non-GUI AD reconnaissance. Ideal for use in limited shells (RATs) or initial phishing payloads.
@@ -26,3 +26,7 @@ The `net accounts /domain` output is critical for planning **password spraying**
 | **Stealth:** Built-in binary, less monitored than PowerShell/external tools. | **Domain-Join Required:** Must be executed on a **domain-joined machine** to query the AD. |
 | **No GUI:** Works in any CMD shell or simple RAT. | **Limited Output:** Truncates long lists (e.g., group memberships > 10). |
 | **VBScript/RAT Integration:** Easily executed programmatically. | **No Computer Enumeration:** Not suitable for listing all domain-joined computers. |
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

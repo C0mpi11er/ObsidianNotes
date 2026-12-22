@@ -1,3 +1,5 @@
+# SQL
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ### 🗂️ Database-Level SQL Commands (with Examples)
 
@@ -441,3 +443,6 @@ SELECT MIN(published_date) AS oldest FROM books;
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

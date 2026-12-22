@@ -1,4 +1,5 @@
 # 20 — Active Directory Password Attacks (Hub)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have any foothold in an AD environment — a cracked hash, a single valid credential, SYSTEM on a host, or just network access to a DC — and need to turn it into more/better credentials.

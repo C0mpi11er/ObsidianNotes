@@ -1,4 +1,5 @@
 # 🔍 Why TTL Matters (For Hackers)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 > [!success] Use Case  
 > You can:
@@ -264,3 +265,6 @@ ttl=127
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,3 +1,6 @@
+# # GraphQL IDOR & Broken Authorization
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
+
 ***
 
 # GraphQL IDOR & Broken Authorization

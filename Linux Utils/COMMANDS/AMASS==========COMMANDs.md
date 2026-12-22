@@ -1,5 +1,5 @@
-
 # 🧠 Amass Command Cheat Sheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ---
 
@@ -237,3 +237,7 @@ amass enum -active -brute -d example.com
 amass intel -d example.com
 amass track -d example.com
 ```
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

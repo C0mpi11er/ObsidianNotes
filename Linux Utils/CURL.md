@@ -1,8 +1,5 @@
-
-
----
-
 # 🛠️ cURL Cheat Sheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 > **cURL = Client URL** – command-line tool for transferring data with URLs.  
 > Supports HTTP(S), FTP, SFTP, SMTP, LDAP, MQTT, and more.
@@ -582,3 +579,6 @@ For deeper or automated testing, use specialized tools in an authorized environm
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

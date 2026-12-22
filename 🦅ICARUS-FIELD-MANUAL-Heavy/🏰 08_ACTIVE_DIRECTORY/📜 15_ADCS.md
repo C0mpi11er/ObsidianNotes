@@ -1,4 +1,5 @@
 # 15 — AD CS (Certificate Services Abuse)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** The domain runs AD Certificate Services. Misconfigured templates (ESC1–ESC8) let you enroll a cert that authenticates as a privileged user.

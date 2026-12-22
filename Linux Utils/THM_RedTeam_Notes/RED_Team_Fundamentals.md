@@ -1,3 +1,6 @@
+# RED_Team_Fundamentals
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 vulnerability assessment -> is simply scanning as many host on the network as possible but not exploiting any
 
 Pen testing ->  is vulnerability assessment but added work of further trying to exploit those vulnerability 
@@ -36,4 +39,7 @@ Lockheed martin cyber kill chain
 |Installation|Install malware or other tooling|Mimikatz, Rubeus, etc.|
 |Command & Control|Control the compromised asset from a remote central controller|Empire, Cobalt Strike, etc.|
 |Actions on Objectives|Any end objectives: ransomware, data exfiltration, etc.|Conti, LockBit2.0, etc.|
-   
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

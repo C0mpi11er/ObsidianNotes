@@ -1,7 +1,5 @@
-
----
-
 # 📡 **Data Exfiltration Over TCP Using Encoding**
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 > **💡 Summary**  
 > Data exfiltration over TCP is a straightforward technique used in environments with weak monitoring. It sends data over a raw TCP socket, optionally encoded (Base64, EBCDIC) and archived (tar + gzip).  
@@ -232,3 +230,6 @@ cat task4/creds.txt
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

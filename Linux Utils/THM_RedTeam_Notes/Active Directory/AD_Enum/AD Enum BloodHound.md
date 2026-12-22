@@ -1,4 +1,5 @@
 # 🩸 Bloodhound & SharpHound for AD Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 **Bloodhound** is the most powerful AD enumeration tool to date, visualizing the AD environment as a **graph** rather than lists. This shift in perspective ("Defenders think in lists, Attackers think in graphs") allows for finding exploitable **attack paths** (edges) between users, hosts, and groups (nodes).
 
@@ -77,3 +78,7 @@ name; neo4j
 pass:12345678
 
 note! launch neo first with "sudo neo4j console"
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

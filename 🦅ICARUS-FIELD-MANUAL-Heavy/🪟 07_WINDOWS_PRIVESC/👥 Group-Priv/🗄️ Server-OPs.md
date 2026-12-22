@@ -1,4 +1,5 @@
 # 09 — Server Operators Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Your user is a member of the `Server Operators` group (common on Domain Controllers or member servers).

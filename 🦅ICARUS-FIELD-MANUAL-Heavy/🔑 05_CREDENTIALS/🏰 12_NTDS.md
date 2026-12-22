@@ -1,3 +1,6 @@
+# 🏰 12_NTDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
+
  NTDS.dit Extraction & Domain Compromise
 
 > [!TLDR]

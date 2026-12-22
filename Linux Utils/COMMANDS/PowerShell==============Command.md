@@ -1,5 +1,5 @@
-
 # PowerShell Cheat Sheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 > [!NOTE]  
 > PowerShell commands are called **cmdlets**. They usually follow this format:  
@@ -788,3 +788,7 @@ Import-Csv
 
 > [!SUCCESS]  
 > If you know these commands well, you can comfortably navigate, inspect files, manage processes, check network issues, and automate simple tasks in PowerShell.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

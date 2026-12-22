@@ -1,3 +1,6 @@
+# SearchSploit
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Below is an ultra-comprehensive guide for **SearchSploit**, including how it works alongside Exploit-DB, installation details, usage examples, advanced options, and best practices.
 
 ---
@@ -208,3 +211,7 @@ searchsploit -u
 ---
 
 This guide provides an in-depth, comprehensive look at SearchSploit—covering its installation, basic and advanced usage, and how it works hand in hand with Exploit-DB. Let me know if you need further details or additional sections!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

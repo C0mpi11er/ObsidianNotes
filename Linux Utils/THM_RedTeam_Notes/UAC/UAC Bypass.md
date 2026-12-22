@@ -1,3 +1,6 @@
+# UAC Bypass
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Below is a **concise, well-structured Obsidian note**, summarized and suitable for technical study or revision.
 
 ---
@@ -130,3 +133,6 @@ C:\flags\GetFlag-azman.exe
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

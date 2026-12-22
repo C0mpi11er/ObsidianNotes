@@ -1,3 +1,6 @@
+# ⚙️ 04_Services
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
+
 > [!TLDR]
 > **WHEN:** Standard OS privilege escalation vectors are patched, but third-party software is installed.
 >

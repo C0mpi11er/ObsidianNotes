@@ -1,4 +1,5 @@
 # Linux Hardening — Privilege Escalation Defense
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Proactively securing a system, or remediating a system post-compromise to eliminate persistence and escalation vectors.

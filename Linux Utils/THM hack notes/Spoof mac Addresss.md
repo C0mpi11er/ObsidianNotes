@@ -1,4 +1,5 @@
-
+# Spoof mac Addresss
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 sudo ip link set wlan0 down
 sudo macchanger -r wlan0
@@ -21,3 +22,7 @@ sudo ip link set wlan0 up
 - You **must bring it down** before changing MAC settings.
     
 - This is a safety and stability feature in Linux.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

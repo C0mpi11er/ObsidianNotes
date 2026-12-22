@@ -1,8 +1,5 @@
-Here is your **updated and extremely comprehensive GoBuster Cheat Sheet**, optimized for **real-world use**, **fast reference**, and **CTF/pentesting readiness**. It includes **all modes**, **flags**, and **practical examples**.
-
----
-
 # 🛠️ GoBuster Full Cheat Sheet (v3.x+)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ---
 
@@ -199,3 +196,7 @@ gobuster fuzz -u "http://10.10.10.10/index.php?FUZZ=test" -w fuzz.txt -s 200,500
 ---
 
 Would you like me to export this as a **Markdown file** or generate a **PDF version** for printing or offline use?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

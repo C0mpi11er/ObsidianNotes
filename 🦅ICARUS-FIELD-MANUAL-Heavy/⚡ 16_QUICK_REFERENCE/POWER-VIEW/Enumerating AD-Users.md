@@ -11,6 +11,7 @@ difficulty: intermediate
 ---
 
 # Active Directory User Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
 
 > **🎯 Objective:** Understand and apply techniques to enumerate Active Directory users to identify misconfigurations, weak credentials, and high-value targets for lateral and vertical movement.
 

@@ -1,3 +1,6 @@
+# 🔓 08_Weak_Service_Permissions
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
+
 > [!TLDR]
 > **WHEN:** You have access to a system with third-party software or custom services that have misconfigured Access Control Lists (ACLs).
 >

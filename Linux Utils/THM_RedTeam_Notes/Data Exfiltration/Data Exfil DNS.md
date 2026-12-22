@@ -1,3 +1,5 @@
+# Data Exfil DNS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## Why DNS Is Used
 
@@ -76,3 +78,7 @@
 ## One-Line Memory Hook
 
 > **DNS = hidden tunnel for files and commands when everything else is blocked**
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

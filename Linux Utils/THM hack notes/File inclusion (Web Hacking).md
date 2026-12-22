@@ -1,3 +1,6 @@
+# File inclusion (Web Hacking)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 in summary 
 File inclusion vulnerabilities are commonly found and exploited in various programming languages for web applications, such as PHP that are poorly written and implemented. The main issue of these vulnerabilities is the input validation, in which the user inputs are not sanitized or validated, and the user controls them. When the input is not validated, the user can pass any input to the function, causing the vulnerability.
 
@@ -18,3 +21,7 @@ The risk of RFI is higher than LFI since RFI vulnerabilities allow an attacker t
 - Cross-site Scripting (XSS)
 - Denial of Service (DoS)
 - ![[RFI.png]]
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

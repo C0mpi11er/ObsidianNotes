@@ -1,3 +1,5 @@
+# Password_spraying
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Password Spraying is an effective technique used to identify valid credentials. Nowadays, password spraying is considered one of the common password attacks for discovering weak passwords.
 
@@ -19,3 +21,7 @@ Tools:
 ### SMB
 
 - Tool: Metasploit (auxiliary/scanner/smb/smb_login)
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

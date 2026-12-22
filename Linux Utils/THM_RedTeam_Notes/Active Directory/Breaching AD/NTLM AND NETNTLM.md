@@ -1,3 +1,5 @@
+# NTLM AND NETNTLM
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 new technology lan manager is used for authenticating users in AD along side challeng response based scheme know as net ntlm 
 
@@ -80,3 +82,7 @@ def main(argv):
 
 if __name__ == "__main__":
     main(sys.argv[1:])
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

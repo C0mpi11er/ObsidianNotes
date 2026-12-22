@@ -1,4 +1,5 @@
 # 🎣 Web Cache Deception
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** A cache stores responses by file extension/path rules, and you can trick it into caching a **victim's private, dynamic page** as if it were a static file.
@@ -107,3 +108,7 @@ https://target/my-account/..%2fnonexistent.js
 > - [ ] Found a suffix the origin ignores but the cache stores
 > - [ ] Confirmed the private page is cached (`X-Cache: hit`)
 > - [ ] Retrieved the VICTIM's data from a session-less request
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

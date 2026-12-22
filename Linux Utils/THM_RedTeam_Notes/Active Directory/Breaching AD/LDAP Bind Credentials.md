@@ -1,3 +1,6 @@
+# LDAP Bind Credentials
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 :>similar to ntlm but just does auth directly 
 :>mostly used to integrate with third party software e.g 
 Gitlab
@@ -60,3 +63,7 @@ ldapsearch -H ldap:// -x -LLL -s base -b "" supportedSASLMechanisms
 
 :> use tcp dump to get the cred
 sudo tcpdump -SX -i breachad tcp port 389
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

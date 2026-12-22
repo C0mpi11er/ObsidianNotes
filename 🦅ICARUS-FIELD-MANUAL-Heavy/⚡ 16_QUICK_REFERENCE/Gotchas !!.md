@@ -1,3 +1,6 @@
+# Gotchas !!
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
+
 Keberos time problem 
 1.sync time 
  timedatectl set-ntp off

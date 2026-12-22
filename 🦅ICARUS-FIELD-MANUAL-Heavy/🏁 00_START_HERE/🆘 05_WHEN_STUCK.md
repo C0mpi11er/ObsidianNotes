@@ -1,3 +1,6 @@
+# 🆘 05_WHEN_STUCK
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ START_HUB]]
+
 > [!TLDR]
 > **WHEN:** Progress halts, enumeration yields no results, or exploits fail.
 >

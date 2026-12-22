@@ -1,3 +1,6 @@
+# 🗝️ 04_Hash_Cracking(John)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
+
  John the Ripper (JtR)
 
 > [!TLDR]

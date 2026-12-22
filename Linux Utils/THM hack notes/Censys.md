@@ -1,3 +1,6 @@
+# Censys
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 ### Censys Cheat Sheet
 
 **Censys** is a search engine that allows users to search for and analyze data related to internet-connected devices and services. It provides detailed information about the security posture of these devices, making it a valuable tool for penetration testers, security researchers, and network administrators.
@@ -164,3 +167,7 @@ The response from the Censys API will be a JSON object containing various detail
 ```
 
 This JSON response provides a comprehensive overview of the hosts that match the search query, including details about the services running on the hosts, associated certificates, and geolocation information.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

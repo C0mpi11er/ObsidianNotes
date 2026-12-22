@@ -1,4 +1,5 @@
 # 🔌 API Testing (REST)
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** The app exposes a REST/JSON API — the richest modern attack surface, often less hardened than the UI.
@@ -135,3 +136,7 @@ Content-Type: application/xml
 > - [ ] BFLA: admin functions + method tampering as normal user
 > - [ ] Mass assignment: injected role/isAdmin/balance fields
 > - [ ] Excessive exposure: read raw JSON for hidden fields; checked rate limits
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

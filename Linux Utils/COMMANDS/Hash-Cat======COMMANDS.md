@@ -1,3 +1,6 @@
+# Hash-Cat======COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 1
 >[!info] ⚡ Hashcat (v7.1.2) Overview
 Hashcat = GPU-accelerated password cracker
@@ -203,3 +206,7 @@ Dictionary + rules = most effective combo
 Mask = efficient brute-force
 GPU = massive speed advantage
 Always verify hash type before attacking
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

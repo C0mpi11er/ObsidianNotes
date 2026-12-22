@@ -1,3 +1,6 @@
+# Misc-FileTranfer-Method(RDP,NC..)============COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 >[!ABSTRACT] **Advanced File Transfer: Netcat, WinRM & RDP**
 
 This methodology covers moving files when standard web protocols are blocked. We utilize raw TCP sockets, administrative PowerShell sessions, and RDP drive redirection to maintain lateral movement and tool deployment.
@@ -127,3 +130,7 @@ Exposes a local folder to the remote RDP session, making it accessible via `\\ts
 - **Cleanup:** Always close PowerShell sessions when finished to avoid leaving active management tunnels: `Remove-PSSession $Session`.
     
 - **Verification:** Use `ls -l` or `Get-Item` on the target to verify the file size matches the source after transfer.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

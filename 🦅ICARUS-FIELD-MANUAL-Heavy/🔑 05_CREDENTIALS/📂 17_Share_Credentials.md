@@ -1,3 +1,6 @@
+# 📂 17_Share_Credentials
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
+
 #
 
 > [!TLDR]

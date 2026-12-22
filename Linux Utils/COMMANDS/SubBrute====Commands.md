@@ -1,3 +1,6 @@
+# SubBrute====Commands
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here is the command cheat sheet for SubBrute, organized using call-out blocks for quick reference and scanning.
 
 ## 🚀 SubBrute Command Cheat Sheet
@@ -146,4 +149,8 @@ SubBrute recursively crawls DNS records automatically. You can chain scans toget
 >step 1 add ip to resolver.txt 
 >step 2 brute fore domain with name list and resolver the dig axfr all sub domains
 >e.g ./subbrute.py domain.htb -s subdomain.list -r resolver.txt
->each subdomain found should be dig axfr 
+>each subdomain found should be dig axfr
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

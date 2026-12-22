@@ -1,3 +1,6 @@
+# Windows Networking commands (cmd.exe)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Certainly! Below is a more detailed explanation of each Windows networking command, including their purpose, common usage, and practical examples.  
 
 ---
@@ -165,5 +168,8 @@ ping 8.8.8.8
 ### **Final Notes**  
 - **For Admins**: `netstat -b`, `ipconfig /all`, and `systeminfo` are critical for troubleshooting.  
 - **For Basic Checks**: `ping` and `tracert` help diagnose connectivity issues.  
-- **For Scripting**: `set` and `ver` are useful in batch files.  
+- **For Scripting**: `set` and `ver` are useful in batch files.
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # Internal Password Spraying — Active Directory Credential Discovery
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** Operating from a domain-joined Windows host with an initial foothold or low-privileged access, needing to discover valid credentials without triggering mass account lockouts.

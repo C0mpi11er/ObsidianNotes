@@ -1,4 +1,7 @@
 # 🕸️ PortSwigger Web Security — Field Manual
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
+
+> 🏛️ Part of the [[🏛️ HOME|ICARUS vault]]  ·  Methodology → [[🦅ICARUS-FIELD-MANUAL-Heavy/README|Field Manual]]  ·  Tools → [[🗂️ UTILS_HUB]]
 
 > [!TLDR]
 > One note per vulnerability class, in the Icarus format: **TLDR → OBJECTIVE → DETECTION → EXPLOITATION → VERIFICATION → DEFENSE → QUICK REFERENCE → MUST REMEMBER**. Built for the PortSwigger Web Security Academy and real web assessments.
@@ -60,3 +63,7 @@ PROVE IMPACT     → session theft, data read, privilege, RCE — not just alert
 
 > [!NOTE] Also here
 > [[⚔️ OSCP_Master_Checklist]] — a tactical OSCP exam HUD that lived in this folder; kept and renamed for reference.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

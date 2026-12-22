@@ -1,3 +1,6 @@
+# GPO Enums
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
+
 `
 ---
 tags:

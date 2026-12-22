@@ -1,9 +1,5 @@
-Below is the **same Obsidian note**, but now with **all commands explicitly included**, cleanly grouped and ready to copy-paste.
-
----
-
-````markdown
 # AD Persistence via Group Membership & Nested Groups
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## Objective
 Achieve **stealthy Active Directory persistence** by abusing **nested group membership** instead of directly modifying protected groups.
@@ -190,3 +186,7 @@ mindmap
 ```
 
 ```
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

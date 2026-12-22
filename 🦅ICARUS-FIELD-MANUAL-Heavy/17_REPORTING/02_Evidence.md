@@ -1,4 +1,5 @@
 # 02 — Evidence
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ REPORT_HUB]]
 
 > [!TLDR]
 > **WHEN:** Throughout the engagement — capture evidence the moment you achieve something, not afterward from memory.

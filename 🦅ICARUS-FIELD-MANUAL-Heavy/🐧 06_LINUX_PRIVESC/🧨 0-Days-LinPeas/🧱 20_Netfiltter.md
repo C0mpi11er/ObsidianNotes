@@ -1,4 +1,5 @@
 # Netfilter Kernel Exploits — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** The Linux kernel version falls within a vulnerable range for known Netfilter CVEs (e.g., 2.6–5.11, 5.4–5.6.10, or up to 6.3.1).

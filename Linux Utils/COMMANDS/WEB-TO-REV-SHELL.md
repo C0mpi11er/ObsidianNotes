@@ -1,3 +1,6 @@
+# WEB-TO-REV-SHELL
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here is the **Web Shell to Reverse Shell Escalation** guide, distilled into the exact same clean, Obsidian-ready, attacker-use format. 
 
 Zero fluff. Pure workflow, payloads, and the critical steps to make it actually work.
@@ -148,3 +151,7 @@ A `$_GET` web shell dies when the HTTP request times out. If your reverse shell 
 
 ### 🔥 Ready for the next target.
 This Web Shell to Reverse Shell escalation guide is locked in. Drop the next module text (e.g., **SSRF**, **SSTI**, **Deserialization**, **Privilege Escalation**) and I will compress it into this exact same high-yield, Obsidian-ready format. 🎯
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

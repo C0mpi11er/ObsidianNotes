@@ -46,3 +46,7 @@
 > [!DONE] Next Steps
 > - Move to **Web Exploitation** if HTTP/HTTPS ports are found.
 > - Move to **Active Directory** if SMB (`445`), LDAP (`389`), or Kerberos (`88`) are identified.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  Methodology → [[🦅ICARUS-FIELD-MANUAL-Heavy/README|Field Manual]]

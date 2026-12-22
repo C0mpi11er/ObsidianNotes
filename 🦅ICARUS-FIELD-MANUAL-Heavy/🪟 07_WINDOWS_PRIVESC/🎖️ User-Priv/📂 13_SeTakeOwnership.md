@@ -1,4 +1,5 @@
 # 13 — SeTakeOwnershipPrivilege
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Your user has `SeTakeOwnershipPrivilege` (often assigned to Backup/Server Operators, or via GPO abuse).

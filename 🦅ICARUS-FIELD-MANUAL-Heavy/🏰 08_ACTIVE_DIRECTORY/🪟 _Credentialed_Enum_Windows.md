@@ -1,4 +1,5 @@
 # Credentialed Enumeration — Windows Active Directory Reconnaissance
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have gained valid domain credentials and are operating from a Windows attack host, requiring deep, native integration with Active Directory for comprehensive reconnaissance.

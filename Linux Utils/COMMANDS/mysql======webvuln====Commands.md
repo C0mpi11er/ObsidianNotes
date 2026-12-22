@@ -1,3 +1,6 @@
+# mysql======webvuln====Commands
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 > [!TLDR] 🗄️ MySQL & SQLi Command Cheat Sheet
 > 
 > A structured reference guide for MySQL database management, enumeration, and SQL injection payloads, optimized for your operational notes.
@@ -163,3 +166,7 @@
 
 
 > [!WARNING] for writing file even if response is 500 check file log as its exist launch web shell
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

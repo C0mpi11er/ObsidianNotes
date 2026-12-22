@@ -1,4 +1,5 @@
 # 14 — Insecure Direct Object References (IDOR)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
 
 > [!TLDR]
 > **WHEN:** Application uses predictable, sequential, or reversible identifiers (UIDs, filenames, UUIDs) in URLs, APIs, or parameters without server-side authorization checks.

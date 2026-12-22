@@ -1,3 +1,6 @@
+# Injection Attacks in GraphQL (SQLi & XSS)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
+
 ***
 
 

@@ -1,3 +1,6 @@
+# Type Of Windows Privileges
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Constants
 Constant/value 	Description
 
@@ -234,3 +237,7 @@ TEXT("SeUnsolicitedInputPrivilege")
 
 	Required to read unsolicited input from a terminal device.
 User Right: Not applicable.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

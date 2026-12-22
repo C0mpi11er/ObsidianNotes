@@ -1,8 +1,5 @@
-
-
----
-
 # ## MANSPIDER — SMB Credential Hunting Cheat Sheet (Corrected)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 > [!ABSTRACT] What it does  
 > MANSPIDER is an SMB share crawler that:
@@ -243,3 +240,6 @@ nxc smb 10.129.12.214 -u user -p pass -x whoami
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

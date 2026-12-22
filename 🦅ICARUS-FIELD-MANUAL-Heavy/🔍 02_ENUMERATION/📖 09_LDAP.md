@@ -1,4 +1,5 @@
 # 09 — LDAP Injection
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
 
 > [!TLDR]
 > **WHEN:** Web application uses LDAP for authentication or search, and input fields are not sanitized.

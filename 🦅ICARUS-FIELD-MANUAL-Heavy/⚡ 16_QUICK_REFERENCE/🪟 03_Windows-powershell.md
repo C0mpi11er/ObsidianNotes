@@ -1,3 +1,6 @@
+# 🪟 03_Windows-powershell
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
+
 Here is a **high-value PowerShell cheat sheet** tailored for practical use, automation, and Active Directory/pentesting workflows (like your PowerView/ACL work). It follows the exact same fast-recall format.
 
 ---

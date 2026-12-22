@@ -1,3 +1,6 @@
+# 🦊 GitLab
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ APPS_HUB]]
+
 > [!TLDR]
 > **WHEN:** A GitLab instance is discovered during internal or external reconnaissance (commonly on ports 80, 443, or 8081).
 >

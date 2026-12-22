@@ -1,3 +1,6 @@
+# 👥 01_Users_interaction
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
+
 > [!TLDR]
 > **WHEN:** Direct technical privilege escalation is blocked, but you have write access to a shared folder or can monitor local processes.
 >

@@ -1,9 +1,5 @@
-
----
-
 # 🧠 NetExec (`nxc`) Cheat Sheet
-
-
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 !!!!!!
 > [!WARNING] Try crackmapexec first,msfconsole is best for bruteforcing smb
@@ -397,3 +393,6 @@
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

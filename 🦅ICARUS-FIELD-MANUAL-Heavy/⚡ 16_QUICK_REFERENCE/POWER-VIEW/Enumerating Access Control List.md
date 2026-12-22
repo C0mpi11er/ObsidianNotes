@@ -12,6 +12,7 @@ difficulty: intermediate
 ---
 
 # Active Directory ACL Enumeration & Abuse
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
 
 > **🎯 Objective:** Identify and exploit misconfigured Access Control Lists (ACLs) to chain permissions, escalate privileges, and compromise high-value targets without relying on traditional software vulnerabilities.
 

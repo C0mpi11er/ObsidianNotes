@@ -1,4 +1,5 @@
 # 17 — HTTP Verb Tampering
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
 
 > [!TLDR]
 > **WHEN:** An endpoint returns `401 Unauthorized` (Basic Auth) OR a security filter/WAF blocks your injection payload on a specific HTTP method (e.g., `POST`).

@@ -1,5 +1,5 @@
-
 # Nmap Firewall Evasion — Header Field Manipulation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## Overview
 
@@ -135,3 +135,7 @@ You can evade detection by:
 | Set IP TTL             | `--ttl VALUE`          |
 | Specify IP Options     | `--ip-options OPTIONS` |
 | Send invalid checksums | `--badsum`             |
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

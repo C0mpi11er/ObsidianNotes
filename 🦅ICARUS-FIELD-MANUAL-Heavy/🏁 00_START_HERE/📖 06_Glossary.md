@@ -1,4 +1,5 @@
 # 📖 GLOSSARY
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ START_HUB]]
 
 > [!TLDR]
 > Plain-English definitions of the terms used across this manual. Each links to the deep note where it lives. Use it when a word shows up and you want the concept in one line before diving in.

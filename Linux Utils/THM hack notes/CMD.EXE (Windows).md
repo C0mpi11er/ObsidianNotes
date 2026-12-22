@@ -1,3 +1,6 @@
+# CMD.EXE (Windows)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here’s a **detailed yet concise summary** of essential **normal (non-networking) CMD commands** for file management, system operations, and basic tasks:
 
 ---
@@ -76,5 +79,8 @@ Here’s a **detailed yet concise summary** of essential **normal (non-networkin
 ### **💡 Pro Tips**  
 ✔ Use **Tab** to auto-complete file/folder names.  
 ✔ Combine commands with **`&&`** (e.g., `cd C:\Data && dir`).  
-✔ Redirect output with **`>`** (overwrite) or **`>>`** (append).  
+✔ Redirect output with **`>`** (overwrite) or **`>>`** (append).
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,3 +1,6 @@
+# Data Exfil Dns
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Below is a **short, clean Obsidian-style note** summarizing the lecture.
 
 ---
@@ -110,3 +113,6 @@ dig +short flag.thm.com
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,3 +1,6 @@
+# Flare Vm
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Foresnsic logic Analysisi and Reverse Engineering
 ## Reverse Engineering & Debugging
 
@@ -125,3 +128,7 @@ Now, using this filter involves several steps. This includes:
 4. Click **include**
 5. And then **Add** and Click on Apply
 6. You should be able to see the conditions added.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

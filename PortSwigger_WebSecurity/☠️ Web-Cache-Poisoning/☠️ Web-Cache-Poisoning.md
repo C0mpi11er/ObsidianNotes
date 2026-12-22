@@ -1,4 +1,5 @@
 # ☠️ Web Cache Poisoning
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** A cache stores a response keyed on part of the request, while an **unkeyed** input you control influences that response — so your payload gets served to everyone.
@@ -124,3 +125,7 @@ Confirm from a CLEAN session that the poisoned copy is served.
 > - [ ] Confirmed response is cacheable AND cached (`X-Cache`, `Age`)
 > - [ ] Used a unique cache buster to avoid poisoning real users
 > - [ ] Landed payload (XSS/redirect/JS) and verified served from cache to a clean client
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

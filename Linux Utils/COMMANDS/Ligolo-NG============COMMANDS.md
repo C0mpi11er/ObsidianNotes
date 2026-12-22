@@ -1,5 +1,5 @@
-
-
+# Ligolo-NG============COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 > [!ABSTRACT]  
 > Ligolo-ng = **VPN-style pivoting tool**  
@@ -247,3 +247,7 @@ Ligolo = you plugged your laptop into the victim’s network
 ---
 
 If you want next, I can make you a **🔥 HTB real-world pivot playbook (step-by-step attack chain)** or a **Ligolo vs Chisel vs SSH tunneling breakdown** — those are game changers.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

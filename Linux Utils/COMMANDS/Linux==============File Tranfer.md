@@ -1,4 +1,5 @@
-
+# Linux==============File Tranfer
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ### 1. Base64 "Network-less" Transfer
 
@@ -134,3 +135,6 @@ If you need to pull a file _from_ the target _to_ your Arch machine, start a tem
 | **PHP**      | `php -S 0.0.0.0:8000`         |
 | **Ruby**     | `ruby -run -ehttpd . -p8000`  |
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

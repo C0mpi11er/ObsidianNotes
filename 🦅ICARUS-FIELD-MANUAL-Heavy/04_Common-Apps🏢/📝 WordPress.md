@@ -1,4 +1,5 @@
 # 18 — Application Attacks (WordPress)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ APPS_HUB]]
 
 > [!TLDR]
 > **WHEN:** Target is identified as a WordPress CMS.

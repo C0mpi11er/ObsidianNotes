@@ -1,4 +1,5 @@
 # 🎯 Mission Control
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!ATTENTION] Mindset & Scope
 > First of all, there is no write-up or cheat sheet that can contain *everything*. This cheat sheet represents the notes, details, and refined understanding from my journey in Active Directory so far. Use it as a living document, adapt it, and wish you like it!

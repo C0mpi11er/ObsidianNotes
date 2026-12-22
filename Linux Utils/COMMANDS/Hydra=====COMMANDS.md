@@ -1,3 +1,6 @@
+# Hydra=====COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here’s your **Hydra Command Cheat Sheet (brief + structured note style)**:
 
 ---
@@ -202,3 +205,6 @@ hydra -s 2222 -L users.txt -P pass.txt ssh://10.10.10.10
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

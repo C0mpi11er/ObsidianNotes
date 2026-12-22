@@ -1,3 +1,6 @@
+# Metasploit
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Below is an ultra-comprehensive Metasploit note covering everything from installation and basic usage to advanced module management, payload creation, scripting, post-exploitation, and integration techniques. This guide is designed to be a deep reference for penetration testers and security professionals.
 
 ---
@@ -344,8 +347,6 @@ msf > load msgrpc Pass=StrongPass Address=127.0.0.1 Port=55553
 
 This ultra-comprehensive Metasploit guide covers installation, basic commands, advanced techniques, integration, and best practices. It should serve as a detailed reference for penetration testers looking to master Metasploit in a BlackArch/Linux environment. Let me know if you need additional details or further sections!
 
-
-
-
-
-
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

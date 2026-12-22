@@ -1,4 +1,5 @@
 # 🏢 Active Directory (Core Attacks)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR] Mission Control
 > This is the heart of the AD attack chain. Move systematically from **Initial Access** → **Credential Access** → **Domain Dominance**. Always document your path, verify prerequisites before running exploits, and be mindful of detection (EDR/SIEM) at every step.

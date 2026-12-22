@@ -1,4 +1,5 @@
 # 🎯 Cross-Site Scripting (XSS)
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** User input is reflected into a response (or stored and later served) without correct output encoding, so the browser executes your JavaScript.
@@ -160,3 +161,7 @@ fetch('/my-account/change-email',{method:'POST',headers:{'Content-Type':'applica
 > - [ ] Breakout confirmed with `alert(document.domain)`
 > - [ ] Escalated past `alert()` → cookie exfil OR action-as-victim (if HttpOnly)
 > - [ ] Checked CSP — is inline/injected script actually blocked?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

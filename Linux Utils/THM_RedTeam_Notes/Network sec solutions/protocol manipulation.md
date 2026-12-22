@@ -1,4 +1,5 @@
-
+# protocol manipulation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Evading a signature-based IDS/IPS requires that you manipulate your traffic so that it does not match any IDS/IPS signatures. Here are four general approaches you might consider to evade IDS/IPS systems.
 
@@ -111,3 +112,7 @@ If you want to craft your packets with custom fields, whether valid or invalid, 
     -S, -A, -P, -U, -F, -R to set the TCP SYN, ACK, PUSH, URG, FIN, and RST flags, respectively
 
 There is a myriad of other options. Depending on your needs, you might want to check the hping3 manual page for the complete list.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

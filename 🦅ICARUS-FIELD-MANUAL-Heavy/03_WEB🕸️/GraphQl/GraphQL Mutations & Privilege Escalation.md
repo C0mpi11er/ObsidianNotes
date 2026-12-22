@@ -1,3 +1,6 @@
+# GraphQL Mutations & Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
+
 ***
  
 

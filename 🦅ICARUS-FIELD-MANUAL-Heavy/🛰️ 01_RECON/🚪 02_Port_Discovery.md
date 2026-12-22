@@ -1,3 +1,6 @@
+# 🚪 02_Port_Discovery
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ RECON_HUB]]
+
 > [!TLDR]
 > **WHEN:** Live hosts identified; need to map open ports and services.
 >

@@ -1,9 +1,5 @@
-
-
-
----
-
 # 🌐 Sublist3r Cheat Sheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 > **Tool**: [Sublist3r](https://github.com/aboul3la/Sublist3r)  
 > **Use**: Fast subdomain enumeration using multiple search engines and APIs.  
@@ -199,3 +195,7 @@ C --> D[nmap or ffuf]
 ---
 
 Let me know if you’d like a zipped `.md` + wordlist bundle or a version that includes other recon tools like Subfinder, Amass, and Assetfinder in a single cheat sheet!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

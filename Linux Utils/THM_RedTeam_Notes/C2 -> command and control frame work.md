@@ -1,4 +1,5 @@
-
+# C2 -> command and control frame work
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ![[c2.png]]
 A C2 (command-and-control) framework is like a **central coach** (server) controlling a team of players (agents) over radios (network channels). It’s more advanced than a single Netcat listener because it manages many agents, speaks different “languages” (payloads/protocols), and has tools for packaging those agents.
@@ -77,3 +78,7 @@ certain modules are necessary for setting up apache for redirection e.g
 - proxy
 - proxy_http
 - headers
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # 05 — PsExec
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LATERAL_HUB]]
 
 > [!TLDR]
 > **WHEN:** You hold local-admin creds (or NTLM hash) on a target and want a SYSTEM shell over SMB/445.

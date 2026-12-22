@@ -1,4 +1,5 @@
 # 🔓 OAuth 2.0 Authentication Flaws
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** The app uses OAuth (often "Log in with…") and misconfigures the flow — `redirect_uri`, `state`, or token/code handling.
@@ -130,3 +131,7 @@ response_type=token → token in URL #fragment → leaks via Referer / history /
 > - [ ] `state` present AND verified on return? (missing → CSRF link)
 > - [ ] Code single-use & short-lived? tried replay
 > - [ ] id_token signature/claims validated? (`alg:none`, email swap)
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

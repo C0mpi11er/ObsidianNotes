@@ -1,17 +1,5 @@
-Awesome! Here's your **Ultimate PowerShell Cheat Sheet** – all sections combined into one clean, comprehensive reference covering:
-
-✅ File/Folder Management  
-✅ Content Reading  
-✅ Searching, Sorting, Filtering  
-✅ System & Network Utilities  
-✅ Scripting Essentials  
-✅ Piping + Pattern Matching  
-✅ Exporting & Grouping  
-✅ Aliases & Quick Tips
-
----
-
 # ⚡ Ultimate PowerShell Cheat Sheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ---
 
@@ -180,3 +168,7 @@ Would you like me to:
     
 
 Let me know how you'd like to use it!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

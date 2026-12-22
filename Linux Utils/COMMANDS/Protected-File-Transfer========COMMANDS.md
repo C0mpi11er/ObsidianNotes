@@ -1,3 +1,5 @@
+# Protected-File-Transfer========COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ---
 
@@ -138,5 +140,7 @@ openssl enc -d -aes256 -iter 100000 -pbkdf2 -in passwd.enc -out passwd
 - [ ] Is the original file deleted after encryption? (Crucial for OpSec).
     
 - [ ] Can you decrypt a sample file on your MSI Raider locally?
-    
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

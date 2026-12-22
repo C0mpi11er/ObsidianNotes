@@ -1,4 +1,5 @@
 # 04 — WMIexec
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LATERAL_HUB]]
 
 > [!TLDR]
 > **WHEN:** You hold local-admin creds/hash and want a quieter remote shell than PsExec (no service created).

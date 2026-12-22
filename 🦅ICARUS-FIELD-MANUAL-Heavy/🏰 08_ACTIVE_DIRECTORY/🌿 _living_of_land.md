@@ -1,4 +1,5 @@
 # Living Off the Land (LOL) — Native Windows & AD Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** Operating in restricted, monitored, or managed Windows environments where external tools cannot be uploaded, or when maximum stealth is required to evade EDR and behavioral analysis.

@@ -1,3 +1,6 @@
+# 🪟 06_Windows_Credentials
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
+
  Credential Hunting (Windows)
 
 > [!TLDR]

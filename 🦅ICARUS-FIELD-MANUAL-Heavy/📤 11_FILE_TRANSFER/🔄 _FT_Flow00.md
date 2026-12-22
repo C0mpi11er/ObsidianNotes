@@ -1,4 +1,5 @@
 # File Transfer Techniques & Data Exfiltration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ FT_HUB]]
 
 > [!ABSTRACT] Goal
 > Reliably transfer tools, payloads, and scripts to a compromised target, and exfiltrate sensitive data back to your attack machine, regardless of egress filtering, AV restrictions, or available binaries.

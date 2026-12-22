@@ -1,3 +1,6 @@
+# 🛠️ 03_Service_Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ RECON_HUB]]
+
 > [!TLDR]
 > **WHEN:** Open ports identified; need to determine exact software, version, and configuration.
 >

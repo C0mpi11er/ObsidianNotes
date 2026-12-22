@@ -1,4 +1,5 @@
 # 💻 OS Command Injection
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** User input is passed into a shell command (ping tools, PDF/image converters, admin utilities) without sanitization.
@@ -159,3 +160,7 @@ X=$'cat\x20/etc/passwd';$X
 > - [ ] Defeated space/keyword filters (`${IFS}`, wildcards, quotes)
 > - [ ] Upgraded to interactive reverse shell + stabilised (pty)
 > - [ ] Noted OS (Linux/Windows) and chose matching separators/shell
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

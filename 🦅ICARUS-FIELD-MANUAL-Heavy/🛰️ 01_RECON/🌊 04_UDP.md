@@ -1,4 +1,5 @@
 # 04 — UDP Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ RECON_HUB]]
 
 > [!TLDR]
 > **WHEN:** TCP scan is complete; need to find stateless services (DNS, SNMP, NFS, SIP).

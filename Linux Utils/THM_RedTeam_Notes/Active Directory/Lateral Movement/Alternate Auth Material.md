@@ -1,3 +1,5 @@
+# Alternate Auth Material
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## 💻 Lecture Breakdown: Alternate Authentication Material
 
@@ -245,3 +247,7 @@ Uses the Kerberos encryption keys to request a new TGT from the KDC.
     
 
 Would you like a deeper dive into one of these specific attack techniques, or perhaps an explanation of the underlying security implications?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

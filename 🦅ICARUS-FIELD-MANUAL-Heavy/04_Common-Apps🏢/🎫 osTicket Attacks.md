@@ -1,3 +1,6 @@
+# 🎫 osTicket Attacks
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ APPS_HUB]]
+
 > [!TLDR]
 > **WHEN:** An external or internal osTicket support portal is discovered during reconnaissance.
 >

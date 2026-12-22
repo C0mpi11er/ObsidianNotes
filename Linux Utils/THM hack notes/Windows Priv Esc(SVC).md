@@ -1,3 +1,6 @@
+# Windows Priv Esc(SVC)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here's a **well-structured Obsidian note** for quick reference and effective recall on **Windows Services Privilege Escalation**. You can paste this into Obsidian as-is using **Markdown syntax**.
 
 ---
@@ -208,3 +211,6 @@ Windows tries:
 
 ```
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
-
+# password profiling
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Keyspace Technique
 
@@ -37,3 +38,7 @@ CUPP is an automatic and interactive tool written in Python for creating custom 
 clone https://github.com/Mebus/cupp.git
 
 python3 cupp.py -i
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

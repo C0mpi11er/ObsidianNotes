@@ -1,3 +1,6 @@
+# 🔓 18_Cracking_Protected-Files
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
+
 > [!TLDR]
 > **WHEN:** Encrypted files (Office, PDF, Archives, SSH keys, BitLocker VHDs) are discovered during post-exploitation or credential hunting.
 >

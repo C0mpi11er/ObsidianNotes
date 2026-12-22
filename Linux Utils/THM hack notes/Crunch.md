@@ -1,3 +1,5 @@
+# Crunch
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 🛠️ Crunch – Wordlist Generator
 
@@ -32,3 +34,7 @@ crunch 3 3 -t %%% -o otp.txt -s 100 -e 200
     Brute-force simulations.
 
     Fine-tuned attack wordlists based on patterns or policies.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

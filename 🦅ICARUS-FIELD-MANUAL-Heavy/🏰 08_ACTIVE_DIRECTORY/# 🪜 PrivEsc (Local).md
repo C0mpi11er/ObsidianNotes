@@ -1,3 +1,6 @@
+# # 🪜 PrivEsc (Local)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
+
 > [!TLDR] Mission Control
 > You have a foothold as a low-privileged user. Now escalate to SYSTEM or Administrator **on the local box** before moving laterally. The path depends on what's misconfigured: services, registry, tokens, or kernel patches.
 

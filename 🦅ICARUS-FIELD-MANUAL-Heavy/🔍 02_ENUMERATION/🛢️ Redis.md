@@ -3,9 +3,8 @@
 
 ---
 
----
-
 # Redis Pentesting Field Manual — TCP/6379
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
 
 > [!TLDR] Mission Control
 > Redis is an in-memory data store (default TCP/6379). Unauthenticated access is a critical finding. 

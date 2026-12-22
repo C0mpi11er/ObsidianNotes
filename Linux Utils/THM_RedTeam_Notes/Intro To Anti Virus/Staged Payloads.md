@@ -1,3 +1,6 @@
+# Staged Payloads
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 When attempting to bypass Antivirus (AV) solutions, shellcode delivery generally follows **two main approaches**:
 
 - **Stageless Payloads**
@@ -205,3 +208,7 @@ This custom stager:
 - Staged payloads excel in stealth and flexibility
     
 - Stageless payloads excel in restricted networks
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

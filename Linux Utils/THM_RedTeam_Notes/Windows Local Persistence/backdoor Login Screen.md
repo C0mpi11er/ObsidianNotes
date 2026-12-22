@@ -1,3 +1,6 @@
+# backdoor Login Screen
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 pressing shift 5 times makes the sticky key windows pop up
 which is a binary that executes it
 
@@ -31,3 +34,7 @@ Utilman is a built-in Windows application used to provide Ease of Access options
 when ease of access is clicked this binary is execute C:\Windows\System32\Utilman.exe
 
 so same procedure with sethc.exe
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

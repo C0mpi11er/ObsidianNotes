@@ -1,3 +1,6 @@
+# HTTPIe========CURL
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 curl alternativ
 # 🥧 HTTPie: Human-Friendly HTTP Client
 
@@ -122,3 +125,7 @@ http --proxy=https:http://127.0.0.1:8080 --verify=no https://example.com/api
 > [!TIP] **Obsidian Callout**
 > 
 > Since you use `Obsidian Advanced Slides`, these commands make great code-block slides for your technical presentations!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

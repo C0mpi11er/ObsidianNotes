@@ -1,3 +1,5 @@
+# Dalfox
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Here is a comprehensive, structured **Dalfox Cheat Sheet** based on the blog post and expanded with best practices for bug bounty and penetration testing. It is formatted to match your preferred **OSCP MASTER CHECKLIST** style for seamless integration into your field manual.
 
@@ -108,3 +110,7 @@ The goal is to rapidly identify, verify, and report Cross-Site Scripting (XSS) v
 ```
 > --proxy http://attack.com
 ```
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,3 +1,6 @@
+# Responder
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here's a **clean, table-style Responder cheat sheet** with only the **necessary commands and real-world examples** — ideal for quick reference during internal assessments or CTFs.
 
 ---
@@ -27,3 +30,7 @@ Here's a **clean, table-style Responder cheat sheet** with only the **necessary 
 ---
 
 Would you like a downloadable version (PDF or Markdown)?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

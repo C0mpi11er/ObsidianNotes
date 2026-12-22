@@ -1,4 +1,5 @@
 # 🛰️ Server-Side Request Forgery (SSRF)
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** The server fetches a URL you can influence (webhooks, image/URL loaders, PDF generators, imports).
@@ -128,3 +129,7 @@ python3 -c "import http.server,os;..."   # or use your redirector → http://169
 > - [ ] Allowlist bypassed (alt-IP notation, `@`/`#`, DNS tricks)
 > - [ ] Blocklist bypassed (open redirect / DNS rebinding)
 > - [ ] Blind confirmed via Collaborator; internal ports mapped
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

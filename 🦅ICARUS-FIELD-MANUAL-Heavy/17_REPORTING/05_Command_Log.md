@@ -1,4 +1,5 @@
 # 05 — Command Log
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ REPORT_HUB]]
 
 > [!TLDR]
 > **WHEN:** Continuously — keep a timestamped record of every command run against every target.

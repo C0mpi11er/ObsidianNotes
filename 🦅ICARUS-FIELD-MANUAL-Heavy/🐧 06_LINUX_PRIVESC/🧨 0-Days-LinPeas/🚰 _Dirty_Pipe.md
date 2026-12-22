@@ -1,4 +1,5 @@
 # Dirty Pipe (CVE-2022-0847) — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** The target system is running a vulnerable Linux kernel version (5.8 to 5.16.11, 5.15.25, or 5.10.102) and has a C compiler (`gcc`) available.

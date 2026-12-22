@@ -1,5 +1,5 @@
-
 # Metasploit Redirector — Setup Cheat Sheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 >
 
@@ -164,3 +164,7 @@ https://docs.google.com/spreadsheets/d/1b4mUxa6cDQuTV2BPC6aA-GR4zGZi0ooPYtBe4IgP
 ---
 
 _End of cheat sheet — edit as needed for your lab/production specifics._
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

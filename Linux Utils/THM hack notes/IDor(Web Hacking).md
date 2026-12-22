@@ -1,3 +1,6 @@
+# IDor(Web Hacking)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 insecure direct object reference
 in summary 
 Imagine you've just signed up for an online service, and you want to change your profile information. The link you click on goes to http://online-service.thm/profile?user_id=1305, and you can see your information.  
@@ -11,4 +14,8 @@ If the Id cannot be detected using the above methods, an excellent method of IDO
 
 
 # Note!!!
-fire fox can edit and resend params 
+fire fox can edit and resend params
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

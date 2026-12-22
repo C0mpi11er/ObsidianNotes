@@ -1,3 +1,5 @@
+# OleDump.py
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Here's a **comprehensive `oledump.py` cheat sheet** — including its best use cases and tips for pairing it with **CyberChef** for deep document malware analysis.
 
@@ -170,3 +172,7 @@ Then in CyberChef:
 ---
 
 Would you like this as a printable PDF or combined with other analysis tool cheat sheets?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

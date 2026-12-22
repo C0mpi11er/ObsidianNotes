@@ -1,3 +1,5 @@
+# VirusTotal
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Here's a concise cheat sheet for VirusTotal, focusing on key features and commands useful for penetration testing:
 
@@ -143,3 +145,7 @@ The response from the VirusTotal API will be a JSON object containing various de
 ```
 
 This JSON response provides a comprehensive overview of the file's analysis results, including detection ratios, file details, and more.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

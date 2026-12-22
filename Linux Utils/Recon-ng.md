@@ -1,4 +1,5 @@
 # recon-ng — Quick Cheat Sheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 _A compact, practical reference for common recon-ng workflows, commands, and tips._
 
@@ -257,3 +258,7 @@ marketplace info recon/hosts-hosts/shodan_hostname
 ### 8.2 Email harvesting + breach checks
 
 1. `modules load
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

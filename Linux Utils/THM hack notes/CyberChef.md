@@ -1,3 +1,6 @@
+# CyberChef
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here's a **comprehensive CyberChef cheat sheet** — ideal for quick reference during forensic analysis, reverse engineering, penetration testing, or malware analysis:
 
 ---
@@ -149,3 +152,7 @@ Here's a **comprehensive CyberChef cheat sheet** — ideal for quick reference d
 ---
 
 Would you like a downloadable PDF version or a printable format of this cheat sheet?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # 🚶 Persistence & 🧹 Proof Collection / Cleanup
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR] Mission Control
 > You've compromised the domain. Now **maintain access** for future engagements and **document everything** for the report. Persistence must be stealthy; cleanup must be thorough.

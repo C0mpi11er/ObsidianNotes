@@ -1,3 +1,6 @@
+# 🐧 02_Linux-bash
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
+
 Here’s a **high-value Bash scripting cheat sheet** tailored for practical use—focused on flags, patterns, and things you actually need when writing scripts (not fluff).
 
 ---

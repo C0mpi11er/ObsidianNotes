@@ -1,4 +1,5 @@
 # 19 — Citrix & Kiosk Breakout
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** You are trapped in a restricted environment (Citrix, AWS AppStream, CyberArk PSM, or Windows Kiosk) with no Start Menu access to `cmd.exe` or `powershell.exe`.

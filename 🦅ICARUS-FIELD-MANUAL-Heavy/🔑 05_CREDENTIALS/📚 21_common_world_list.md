@@ -1,4 +1,5 @@
 #  Custom Wordlists and Rules
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
 
 > [!TLDR]
 > **WHEN:** Targeting specific users or organizations with strict password policies where generic wordlists (like `rockyou.txt`) are ineffective.

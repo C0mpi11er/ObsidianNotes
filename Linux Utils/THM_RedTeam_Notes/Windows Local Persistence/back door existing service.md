@@ -1,3 +1,6 @@
+# back door existing service
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 If you don't want to use Windows features to hide a backdoor, you can always profit from any existing service that can be used to run code for you
 
 web shells
@@ -109,3 +112,6 @@ from attacker machine launch a server and net cat listner ...server to serve the
 from website 
 http://vicip/ and insert an employee into the web application. Since the web application will send an INSERT statement to the database, our TRIGGER will provide us access to the system's console.
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

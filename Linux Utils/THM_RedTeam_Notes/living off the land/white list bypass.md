@@ -1,3 +1,5 @@
+# white list bypass
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## Shortcut Modification (Persistence / Initial Access)
 
@@ -142,3 +144,7 @@ Attackers modify the **Target** field of shortcuts to run:
 
 #note 
 Astaroth: Banking Trojan - A real-life malware analysis where they showcase using the Living Off the Land technique used by Malware.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

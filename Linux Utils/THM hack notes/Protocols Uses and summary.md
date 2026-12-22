@@ -1,3 +1,6 @@
+# Protocols Uses and summary
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Sure! Here's a **well-organized summary of the most commonly used network protocols**, including their **purpose, ports (if applicable), layer, and typical use case** — perfect for both study and reference. I've also included a few lesser-known but useful ones that you may need in real-world network analysis or pentesting.
 
 ---
@@ -55,3 +58,7 @@ Sure! Here's a **well-organized summary of the most commonly used network protoc
 ---
 
 Would you like a printable version (PDF or Markdown), or should I generate a visual reference chart too?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # ⚔️ OSCP MASTER CHECKLIST — TACTICAL HUD
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **MISSION:** Discover → Enumerate → Identify → Exploit → Verify → PrivEsc → Pivot → Prove
@@ -2758,3 +2759,7 @@ Whenever an attack changes state, verify it immediately. Whenever you obtain a c
 > - [ ] Did I check privilege escalation paths?
 > - [ ] Did I capture the required proof?
 > - [ ] Did I document the working attack path?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

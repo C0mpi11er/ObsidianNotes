@@ -1,4 +1,5 @@
 # LLMNR/NBT-NS Poisoning (Inveigh) — Windows Credential Harvesting
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have compromised a Windows host or are operating from a Windows attack box within the target network, and need to capture NTLMv2 hashes via name resolution spoofing.

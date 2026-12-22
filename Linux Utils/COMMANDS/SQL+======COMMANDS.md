@@ -1,3 +1,6 @@
+# SQL+======COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 🧪 SQL*Plus Cheat Sheet (Oracle Database CLI)
 
 [!info] 🧠 What is SQL*Plus?
@@ -181,3 +184,7 @@ privilege abuse
 Oracle DB → Users → Tables → Columns → Secrets
 
 💡 SQL*Plus = direct window into database core
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

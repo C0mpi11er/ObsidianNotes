@@ -1,3 +1,5 @@
+# ips rule triggering
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 - Each **IDS/IPS** uses a specific **rule syntax** to define what traffic to detect or block.
     
@@ -110,3 +112,7 @@
 ### Core Takeaway
 
 > Signature-based IDS/IPS is effective only as far as its rules are accurate, current, and well-written; attackers can evade detection by slightly altering known signatures.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # Shared Object Hijacking — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** A SUID binary relies on a custom shared library loaded via a writable `RUNPATH`/`RPATH` directory, or loads a library without an absolute path (allowing `LD_LIBRARY_PATH` injection).

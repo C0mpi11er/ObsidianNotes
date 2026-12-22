@@ -12,6 +12,7 @@ difficulty: intermediate
 ---
 
 # Active Directory Group Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
 
 > **🎯 Objective:** Understand and apply techniques to enumerate Active Directory groups, identify high-value targets, and exploit group membership misconfigurations for privilege escalation.
 

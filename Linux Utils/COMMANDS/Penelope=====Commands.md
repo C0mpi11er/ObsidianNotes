@@ -1,3 +1,6 @@
+# Penelope=====Commands
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here is the **Penelope Shell Handler** module distilled into the exact same clean, Obsidian-ready, attacker-use format. 
 
 Zero fluff. Pure workflow, commands, and operational tactics.
@@ -162,3 +165,7 @@ If Penelope behaves unexpectedly:
 
 ### 🔥 Ready for the next target.
 This Penelope cheat sheet is locked in. Drop the next module text (e.g., **SSRF**, **SSTI**, **Command Injection**, **Deserialization**) and I will compress it into this exact same high-yield, Obsidian-ready format. 🎯
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

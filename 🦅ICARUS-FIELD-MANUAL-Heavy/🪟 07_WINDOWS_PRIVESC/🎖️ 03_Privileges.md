@@ -1,4 +1,5 @@
 # 00 — Windows Privileges Overview
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Starting any Windows privilege escalation assessment or analyzing a compromised account's capabilities.

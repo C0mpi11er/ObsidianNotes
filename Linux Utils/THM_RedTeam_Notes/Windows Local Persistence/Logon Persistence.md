@@ -1,3 +1,6 @@
+# Logon Persistence
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Some actions performed by a user might also be bound to executing specific payloads for persistence. Windows operating systems present several ways to link payloads with particular interactions. This task will look at ways to plant payloads that will get executed when a user logs into the system.
 
 
@@ -66,3 +69,7 @@ One of the things userinit.exe does while loading your user profile is to check 
 :>HKCU\Environment
 
 :>change data to  path of rev shell
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

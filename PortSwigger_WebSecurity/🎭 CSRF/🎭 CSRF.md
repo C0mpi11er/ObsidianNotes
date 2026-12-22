@@ -1,4 +1,5 @@
 # 🎭 Cross-Site Request Forgery (CSRF)
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** A state-changing action relies only on the session cookie, with no unpredictable token — so another site can trigger it in the victim's browser.
@@ -127,3 +128,7 @@ CSRF makes a logged-in victim's browser send a forged request the attacker chose
 > - [ ] SameSite value → Lax→GET nav, None→direct, Strict→same-site gadget
 > - [ ] JSON endpoint reachable via form (text/plain)?
 > - [ ] Confirmed in a VICTIM session (change email/password)
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

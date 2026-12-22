@@ -1,4 +1,6 @@
 # Sudo
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 # SUID
 # Capabilities
 
@@ -291,3 +293,6 @@ Let me know if you want to add a code block for automatic detection or enumerati
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

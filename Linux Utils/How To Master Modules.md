@@ -1,3 +1,6 @@
+# How To Master Modules
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 - 2x Modules
 - 3x Retired Machines
 - 5x Active Machines
@@ -37,3 +40,7 @@ last part !! black box
 | 2.       | Write your technical documentation                       |
 | 3.       | Write your non-technical documentation                   |
 | 4.       | Have it proofread by technical and non-technical persons |
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

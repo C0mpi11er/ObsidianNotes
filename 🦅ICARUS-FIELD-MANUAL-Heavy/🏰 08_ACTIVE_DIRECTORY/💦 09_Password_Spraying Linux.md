@@ -1,4 +1,5 @@
 # Internal Password Spraying — Linux Active Directory Reconnaissance
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** Operating from a Linux attack host with a validated list of domain usernames, needing to discover valid credentials without triggering mass account lockouts.

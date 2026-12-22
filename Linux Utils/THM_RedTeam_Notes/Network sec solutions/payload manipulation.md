@@ -1,3 +1,5 @@
+# payload manipulation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## IDS / IPS Rule Structure (Snort)
 
@@ -160,3 +162,7 @@ Example:
 - Encrypted traffic **bypasses payload inspection**
     
 - Detection effectiveness depends on **signature quality and updates**
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

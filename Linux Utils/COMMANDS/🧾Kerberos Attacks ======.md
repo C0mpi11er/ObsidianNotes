@@ -1,5 +1,5 @@
-
-
+# 🧾Kerberos Attacks ======
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## 🧠 Quick Mental Model
 
@@ -185,3 +185,7 @@ If stuck, ask:
 ---
 
 If you want next step, I can turn this into a **decision tree (like: “if this fails → do this next”)** which is even better for HTB-style labs.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

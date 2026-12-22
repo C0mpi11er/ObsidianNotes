@@ -1,4 +1,5 @@
 # 06 — IPMI Enumeration & Attacks
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
 
 > [!TLDR]
 > **WHEN:** Port 623/UDP is open.

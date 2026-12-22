@@ -9,6 +9,9 @@ tags:
 status: complete
 ---
 
+# Seting up BH Cli
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
+
 > [!TLDR] BloodHound CE Quick Reference
 > **Web UI:** `http://127.0.0.1:8080`
 >

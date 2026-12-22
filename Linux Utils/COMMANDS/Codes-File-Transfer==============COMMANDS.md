@@ -1,4 +1,5 @@
-
+# Codes-File-Transfer==============COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 >[!INFO] **Module Summary: Transferring Files with Code**
 
@@ -183,5 +184,7 @@ r = requests.post(URL, files={"files":file})
 - **Fopen Wrappers:** PHP's `@file` function requires `allow_url_fopen` to be enabled in `php.ini`.
     
 - **Binary Mode:** Always open files in "rb" (read binary) or "wb" (write binary) to prevent file corruption during transfer.
-    
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

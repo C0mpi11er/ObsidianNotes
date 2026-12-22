@@ -1,4 +1,5 @@
 # 🚪 Broken Access Control & IDOR
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** The app enforces *who you are* but not *what you're allowed to do/see* — you reach functions or objects that aren't yours.
@@ -133,3 +134,7 @@ ffuf -w 1-5000.txt -u 'https://site/api/user/FUZZ/profile' -H 'Cookie: session=L
 > - [ ] Horizontal: swapped IDs to other users' objects
 > - [ ] Vertical: hit `/admin` + admin functions as a normal user
 > - [ ] Tried method swap + header overrides + forced browsing of late steps
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

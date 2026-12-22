@@ -1,4 +1,5 @@
 # 🔑 Authentication Vulnerabilities
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** Login, registration, password-reset, or MFA logic can be brute-forced, bypassed, or abused.
@@ -132,3 +133,7 @@ user=victim            # reset link in victim's email → your host → token le
 > - [ ] 2FA: brute code AND try requesting post-auth page directly (skip)
 > - [ ] Reset flow: token predictability, Host-header poisoning, param swap
 > - [ ] "Stay logged in" cookie reversible? (base64/weak derivation)
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

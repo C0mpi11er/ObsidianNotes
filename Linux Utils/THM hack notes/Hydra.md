@@ -1,3 +1,6 @@
+# Hydra
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here's an **updated Hydra (THC-Hydra) cheat sheet** formatted for quick reference with **commands**, **common services**, **flags**, and **example usages** in structured **tables** and notes. This includes recent updates and best practices as of 2025.
 
 ---
@@ -246,4 +249,8 @@ Web Form
 Ncrack - RDP, SSH, http(s), SMB, pop3(s), VNC, FTP, telnet
 
 
-anything web just use burpsuite for speed and efficiency 
+anything web just use burpsuite for speed and efficiency
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # PATH Hijacking — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** A privileged script (sudo, cron, SUID) uses relative commands (e.g., `ls` instead of `/bin/ls`) and the current user can write to a directory that appears early in the `$PATH` environment variable.

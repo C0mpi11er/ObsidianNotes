@@ -1,3 +1,6 @@
+# TCPDump
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Absolutely! Here's the same **comprehensive `tcpdump` cheat sheet** organized in clean, structured tables for **easy readability** and **quick reference**.
 
 ---
@@ -114,3 +117,7 @@ Absolutely! Here's the same **comprehensive `tcpdump` cheat sheet** organized in
 ---
 
 Would you like me to export this as a **printable PDF**, **Markdown file**, or **HTML web page** version?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

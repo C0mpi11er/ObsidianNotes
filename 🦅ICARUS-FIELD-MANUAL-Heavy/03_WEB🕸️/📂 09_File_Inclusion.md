@@ -1,4 +1,5 @@
 # File Inclusion — LFI / RFI
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
 
 > [!TLDR]
 > **WHEN:** Application dynamically includes files based on user input (`?page=`, `?file=`, `?lang=`, `?include=`).

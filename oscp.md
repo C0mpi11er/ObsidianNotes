@@ -371,3 +371,7 @@
 
 > [!SUCCESS]
 > **ENUMERATE → EXPLOIT → ESCALATE → PIVOT → PROVE → DOCUMENT**
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  Methodology → [[🦅ICARUS-FIELD-MANUAL-Heavy/README|Field Manual]]

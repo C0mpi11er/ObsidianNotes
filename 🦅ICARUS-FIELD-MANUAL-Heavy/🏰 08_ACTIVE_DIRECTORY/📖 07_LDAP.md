@@ -1,4 +1,5 @@
 # 07 — LDAP (Domain Context)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You hold a domain cred and want to query the directory directly for users, SPNs, ACLs, and juicy attributes.

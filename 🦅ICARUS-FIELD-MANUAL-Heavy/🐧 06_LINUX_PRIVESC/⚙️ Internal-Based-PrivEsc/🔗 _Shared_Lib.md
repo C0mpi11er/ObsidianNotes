@@ -1,4 +1,5 @@
 # Shared Libraries (LD_PRELOAD) — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** `sudo -l` reveals `env_keep+=LD_PRELOAD` and the user has permission to run at least one command as root (even a seemingly harmless one).

@@ -1,4 +1,5 @@
 # Living off the Land (LOL) File Transfers — Post-Exploitation Data Exfiltration & Staging
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ FT_HUB]]
 
 > [!TLDR]
 > **WHEN:** Standard file transfer tools are blocked, monitored, or missing, but you need to stage tools or exfiltrate data.

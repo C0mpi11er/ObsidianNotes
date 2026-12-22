@@ -1,4 +1,5 @@
 # 09 — Command Injection
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
 
 > [!TLDR]
 > **WHEN:** Application passes user input to the underlying operating system shell (e.g., `ping`, `nslookup`, `traceroute`, file converters).

@@ -1,3 +1,6 @@
+# Dat Exfil ICMP
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Below is a concise quick-reference Obsidian note for fast lookup.
 
 ---
@@ -101,3 +104,6 @@ sudo tcpdump -i eth0 icmp
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

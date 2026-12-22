@@ -1,3 +1,6 @@
+# Telnet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Telnet is a network protocol that enables communication with remote devices over TCP/IP networks. While its use has declined due to security concerns, it remains valuable for network diagnostics and troubleshooting.
 
 ---
@@ -84,3 +87,7 @@ Host: www.example.com
 
 While Telnet's role has diminished due to security vulnerabilities, it remains a useful tool for specific network troubleshootigtasks. Exercise caution and consider more secure alternatives when appopriate. 
 ````
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

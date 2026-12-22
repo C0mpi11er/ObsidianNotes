@@ -1,3 +1,6 @@
+# AD Enum PowerShell
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 AD powershell commands 
 
 https://learn.microsoft.com/en-us/powershell/module/activedirectory/?view=windowsserver2022-ps
@@ -28,3 +31,6 @@ https://learn.microsoft.com/en-us/powershell/module/activedirectory/?view=window
 | **`Get-ADGroupMember`** | List **all members** of a specific group.       | `Get-ADGroupMember -Identity Administrators -Server <DC>`                           | **Reliably** retrieves _all_ members, unlike the unreliable `net group` command.                     |
 | **`Get-ADDomain`**      | Retrieve **domain-wide configuration** details. | `Get-ADDomain -Server <DC>`                                                         | Lists containers (`UsersContainer`, `DomainControllersContainer`) and domain properties (`DNSRoot`). |
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

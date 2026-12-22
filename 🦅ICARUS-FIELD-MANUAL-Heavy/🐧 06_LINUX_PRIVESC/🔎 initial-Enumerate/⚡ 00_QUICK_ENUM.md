@@ -1,4 +1,5 @@
 # 
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have gained initial, low-privileged access to a Linux host and need to map the environment for privilege escalation vectors.

@@ -1,4 +1,5 @@
 # 03 — Advanced File System Hunting
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Basic credential searches yield no results; need to check unexpected locations (StickyNotes, backups, shares).

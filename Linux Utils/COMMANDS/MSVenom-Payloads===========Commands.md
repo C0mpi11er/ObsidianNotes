@@ -1,7 +1,5 @@
-
----
-
 # 🧠 Core Idea
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 > [!info] What you’re really doing  
 > You are:
@@ -385,3 +383,7 @@ If you want next level:
     
 
 Just say 👍
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

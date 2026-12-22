@@ -1,4 +1,5 @@
 # 🔍 Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR] Mission Control
 > Systematically discover live hosts, map the Active Directory structure, and enumerate domain objects to identify attack paths. Always document findings and save outputs in multiple formats.

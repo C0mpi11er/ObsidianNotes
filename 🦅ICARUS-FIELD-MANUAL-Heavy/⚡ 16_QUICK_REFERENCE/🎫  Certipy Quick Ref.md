@@ -1,3 +1,6 @@
+# 🎫  Certipy Quick Ref
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
+
 ## ESC4 → ESC1: Exploit Modified Certificate Template
 
 > [!TLDR] **Objective:** Abuse dangerous certificate-template permissions (ESC4) to modify a template so it permits an enrollee-supplied identity and Client Authentication, then request a certificate for the target account.

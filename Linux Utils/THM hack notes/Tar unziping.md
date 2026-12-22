@@ -1,3 +1,5 @@
+# Tar unziping
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Here’s a **cheat sheet for unzipping `.tar`, `.tar.gz`, `.tgz`, `.tar.bz2`, and `.tar.xz` files** on Linux 🔧
 
@@ -61,4 +63,6 @@ tar -tvf file.tar
 
 ---
 
-
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

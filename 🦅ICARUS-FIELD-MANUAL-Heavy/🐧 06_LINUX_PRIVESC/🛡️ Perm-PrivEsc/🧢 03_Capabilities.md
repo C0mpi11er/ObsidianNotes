@@ -1,4 +1,5 @@
 # Linux Capabilities — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** A binary has dangerous Linux capabilities set (e.g., `cap_setuid`, `cap_dac_override`, `cap_sys_admin`).

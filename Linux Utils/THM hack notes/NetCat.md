@@ -1,8 +1,5 @@
-You're right! Below is the **updated Netcat Cheat Sheet** with **interactive shell stabilization** for Linux and Windows.
-
----
-
 # **Netcat (nc) Cheat Sheet**
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Netcat (`nc`) is a powerful networking tool used for reading, writing, and redirecting data over TCP/UDP connections. It can act as a **port scanner, file transfer tool, reverse shell, and even a backdoor**.
 
@@ -260,3 +257,7 @@ Now with **interactive shell stabilization!** Let me know if you need more! 🚀
 Note!!! 
 best ports for shells **53**, **80**, **8080**, **443**, **139**, or **445**
 This is to blend the reverse shell with legitimate traffic and avoid detection by security appliances.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

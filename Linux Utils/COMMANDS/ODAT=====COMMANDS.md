@@ -1,3 +1,6 @@
+# ODAT=====COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 🐍 ODAT (Oracle Database Attacking Tool)
 
 [!info] 🧠 What is ODAT?
@@ -184,3 +187,7 @@ Running passwordguesser without SID
 Listener → SID → Credentials → Exploitation → Database takeover
 
 💡 ODAT = automation of Oracle attack chain
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

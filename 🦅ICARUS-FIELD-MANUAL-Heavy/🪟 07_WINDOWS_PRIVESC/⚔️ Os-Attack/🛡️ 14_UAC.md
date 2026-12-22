@@ -1,4 +1,5 @@
 # 14 — User Account Control (UAC) Bypass
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have a local administrator account, but commands run with medium integrity (standard user token) due to Admin Approval Mode (AAM).

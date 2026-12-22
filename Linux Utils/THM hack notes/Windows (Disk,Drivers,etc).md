@@ -1,3 +1,6 @@
+# Windows (Disk,Drivers,etc)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here are concise yet informative notes on the **`driverquery`**, **`chkdsk`**, and **`sfc /scannow`** commands in Windows:
 
 ---
@@ -79,5 +82,8 @@ sfc /scannow
 2. **Backup First**: Both `chkdsk` and `sfc` can make changes to your system.  
 3. **Logs**:  
    - `sfc` logs results in `CBS.log` (`findstr /c:"[SR]" %windir%\Logs\CBS\CBS.log`).  
-   - `chkdsk` logs to the **Event Viewer**.  
+   - `chkdsk` logs to the **Event Viewer**.
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

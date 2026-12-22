@@ -1,3 +1,6 @@
+# 📦 Other-Wild-Apps
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ APPS_HUB]]
+
 > [!TLDR]
 > **WHEN:** Encountering non-standard enterprise applications (App Servers, Monitoring, Search, or CMS platforms) during internal or external assessments.
 >

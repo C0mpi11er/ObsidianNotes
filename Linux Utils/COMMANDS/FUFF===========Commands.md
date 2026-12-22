@@ -1,7 +1,5 @@
-
----
-
 # 🌀 ffuf: High-Speed Fuzzing
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 `ffuf` is a professional-grade web fuzzer. Its power comes from the ability to place the `FUZZ` keyword anywhere in an HTTP request.
 
@@ -149,3 +147,6 @@ ffuf -w list.txt -u http://10.10.10.15/FUZZ -x http://127.0.0.1:8080
 > 
 > Since you use `Obsidian Advanced Slides`, these commands make great code-block slides for your technical presentations!
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

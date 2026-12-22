@@ -1,4 +1,5 @@
 # 12 — Legacy Windows Desktop (Windows 7)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Encountering Windows 7 (EOL January 14, 2020) during an internal assessment.

@@ -1,4 +1,5 @@
 # 11 — Legacy Windows Server (2008/2008 R2)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Encountering Windows Server 2008 or 2008 R2 (EOL January 14, 2020).

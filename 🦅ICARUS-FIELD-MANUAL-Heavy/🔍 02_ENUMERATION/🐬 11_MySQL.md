@@ -1,4 +1,5 @@
 # 11 — MySQL Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
 
 > [!TLDR]
 > **WHEN:** Port 3306 (MySQL/MariaDB) is open.

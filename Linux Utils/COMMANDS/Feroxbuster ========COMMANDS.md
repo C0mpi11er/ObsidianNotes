@@ -1,7 +1,5 @@
-
----
-
 # 🦊 Feroxbuster Command Cheat Sheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 > Fast web content discovery with **Feroxbuster**
 
@@ -346,3 +344,7 @@ Start quiet.
 Escalate only if the target tolerates it.
 
 People love launching `-t 100 -r` immediately and then act surprised when the WAF says “absolutely not.”
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

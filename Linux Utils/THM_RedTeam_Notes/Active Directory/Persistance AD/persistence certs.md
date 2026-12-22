@@ -1,3 +1,6 @@
+# persistence certs
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 🔐 Certificate-Based Persistence (AD CS Abuse)
 Why Credential-Based Persistence Is Not Enough
 
@@ -194,3 +197,7 @@ Valid TGT
 Full DA access
 
 Certificate trust intact
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

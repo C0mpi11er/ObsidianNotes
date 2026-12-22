@@ -1,3 +1,6 @@
+# 💻 14_WinRM
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
+
 ## 14 — WinRM Enumeration & Attacks
 
 > [!TLDR]

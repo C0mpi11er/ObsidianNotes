@@ -1,3 +1,6 @@
+# ❄️ Cold-Fusion
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ APPS_HUB]]
+
 > [!TLDR]
 > **WHEN:** Encountering Java-based enterprise web applications with `.cfm`/`.cfc` extensions, or services listening on default ColdFusion ports (8500, 5500).
 >

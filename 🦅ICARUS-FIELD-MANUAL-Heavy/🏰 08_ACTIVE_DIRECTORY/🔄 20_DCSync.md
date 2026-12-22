@@ -1,4 +1,5 @@
 # DCSync Attack — Active Directory Domain Compromise
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have compromised an account with `DS-Replication-Get-Changes-All` rights (e.g., via ACL abuse) and need to extract the entire Active Directory password database.

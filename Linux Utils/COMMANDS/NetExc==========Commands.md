@@ -1,3 +1,6 @@
+# NetExc==========Commands
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 ## NetExec (nxc) — Clean SMB/AD Cheat Sheet (HTB Focus)
 
 > [!ABSTRACT] Core usage pattern  
@@ -228,3 +231,7 @@ nxc smb 10.10.10.10 -u user -p pass -x "whoami"
 If you want next upgrade, I can build you a:
 
 > 🔥 “HTB AD Attack Decision Tree (when to use nxc vs impacket vs crackmapexec vs bloodhound)”
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

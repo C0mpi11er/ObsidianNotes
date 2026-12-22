@@ -1,4 +1,5 @@
 # Child → Parent Trust Attacks (ExtraSids) — Linux Forest Compromise
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have compromised a child domain (e.g., Domain Admin) from a Linux attack host and need to escalate privileges to the parent/root domain (Enterprise Admins) within the same Active Directory forest.

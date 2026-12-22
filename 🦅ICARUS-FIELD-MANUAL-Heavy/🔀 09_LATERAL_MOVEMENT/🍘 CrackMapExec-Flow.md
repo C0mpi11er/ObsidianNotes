@@ -1,4 +1,5 @@
 # CrackMapExec (CME) — The Ultimate Lateral Movement Field Manual
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LATERAL_HUB]]
 
 > [!TLDR]
 > **WHEN:** You need absolute, exhaustive control over network lateral movement, enumeration, and exploitation across SMB, WinRM, MSSQL, LDAP, SSH, RDP, and FTP.

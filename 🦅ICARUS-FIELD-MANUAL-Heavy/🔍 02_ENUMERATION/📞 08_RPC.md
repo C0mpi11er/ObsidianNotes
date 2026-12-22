@@ -1,4 +1,5 @@
 # 08 — RPC Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
 
 > [!TLDR]
 > **WHEN:** Port 135 (MSRPC) or 445 (SMB/RPC over SMB) is open.

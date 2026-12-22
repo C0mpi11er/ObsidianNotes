@@ -1,3 +1,6 @@
+# Cracking-Protected-Files====COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Alright — this is the **exact structure + style** you want. Clean, consistent, Obsidian-style callouts. No shortcuts.
 
 ---
@@ -221,3 +224,7 @@ Alright — this is the **exact structure + style** you want. Clean, consistent,
 ---
 
 2
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

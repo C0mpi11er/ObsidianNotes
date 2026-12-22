@@ -1,4 +1,5 @@
 #  Network Traffic Credential Hunting
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
 
 > [!TLDR]
 > **WHEN:** Analyzing packet captures (PCAP) or live network traffic for legacy, misconfigured, or unencrypted protocols transmitting credentials in cleartext.

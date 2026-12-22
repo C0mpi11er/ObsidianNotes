@@ -1,4 +1,5 @@
 # Cron Job Abuse — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** A scheduled task (cron job) running as `root` executes a script or binary that is writable by the current user.

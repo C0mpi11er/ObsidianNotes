@@ -1,5 +1,5 @@
 # Linked notes
-
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ![[linux_priv.png]]
 
@@ -279,4 +279,6 @@ Flags:
 [[Prive_Escal_App_Function]]
 [[Types_PrivEsc(Linux)]]
 
-
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

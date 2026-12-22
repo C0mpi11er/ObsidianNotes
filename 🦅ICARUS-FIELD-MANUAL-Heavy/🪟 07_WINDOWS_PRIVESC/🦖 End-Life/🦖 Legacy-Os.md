@@ -1,4 +1,5 @@
 # 10 — Legacy Operating Systems (Windows)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Encountering Windows XP, 7, 8, Server 2003, 2008, or 2012 during an assessment.

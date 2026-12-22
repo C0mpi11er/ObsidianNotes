@@ -1,4 +1,5 @@
 # 🎯 MITRE ATT&CK — INDEX
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
 
 > [!TLDR]
 > A map from ATT&CK tactics/techniques to where they live in this manual. Use it to speak the blue team's language in reports, and to find the note for a technique by its ATT&CK name. This is an index, not a how-to — each row points to the deep note.

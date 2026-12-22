@@ -1,3 +1,6 @@
+# ⚙️ Enum(Process-com)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
+
 > [!TLDR]
 > **WHEN:** You need to identify privilege escalation paths through running services, localhost bindings, or inter-process communication (IPC).
 >

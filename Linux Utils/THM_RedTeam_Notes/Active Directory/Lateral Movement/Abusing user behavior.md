@@ -1,3 +1,5 @@
+# Abusing user behavior
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## 🛠️ Overview
 
@@ -115,3 +117,6 @@ Meaning:
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

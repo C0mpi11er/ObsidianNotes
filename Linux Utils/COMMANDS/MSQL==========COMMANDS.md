@@ -1,4 +1,5 @@
 # 🗄️ MSSQL Offensive Cheat Sheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ---
 
@@ -602,3 +603,7 @@ domain\sqlsvc
 > 💡 MSSQL isn’t just a database.
 >
 > In Windows-heavy environments, it’s often a **launchpad into the operating system itself.**
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

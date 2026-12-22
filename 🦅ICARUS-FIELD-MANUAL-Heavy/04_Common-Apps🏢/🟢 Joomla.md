@@ -1,3 +1,6 @@
+# 🟢 Joomla
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ APPS_HUB]]
+
 > [!TLDR]
 > **WHEN:** Target is identified as a Joomla installation (commonly versions 3.x or 4.x).
 >

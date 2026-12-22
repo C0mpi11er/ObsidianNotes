@@ -1,4 +1,5 @@
 # **Pentesting Cheat Sheet**
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ---
 
@@ -532,5 +533,8 @@ GET /proxy?url=http://169.254.169.254/latest/meta-data/ HTTP/1.1
 
 ### 🎯 **Final Notes**  
 - **Ethics**: Always get **written permission**.  
-- **Avoid Damage**: No `rm -rf /` or DDoS.  
+- **Avoid Damage**: No `rm -rf /` or DDoS.
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

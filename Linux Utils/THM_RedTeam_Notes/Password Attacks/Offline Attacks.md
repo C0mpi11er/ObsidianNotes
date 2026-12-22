@@ -1,3 +1,6 @@
+# Offline Attacks
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 ->> mostly usinh hashcat to to decode hashes
 ->> hash_identifer is the best bet 
 -> adding show reveals the cracked hash
@@ -6,4 +9,8 @@ f806fc5a2a0d5ba2471600758452799c:rockyou
 
 
 for bruteforce ?d means using integer check hash helpe for more info
-hashcat -m 0 -a 3 e48e13207341b6bffb7fb1622282247b '?d?d?d?d' 
+hashcat -m 0 -a 3 e48e13207341b6bffb7fb1622282247b '?d?d?d?d'
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

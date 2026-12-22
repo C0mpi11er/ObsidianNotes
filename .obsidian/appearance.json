@@ -5,7 +5,8 @@
   "baseFontSize": 14,
   "baseFontSizeAction": true,
   "enabledCssSnippets": [
-    "command-highlight"
+    "command-highlight",
+    "icarus-theme"
   ],
   "cssTheme": "Fancy-a-Story",
   "accentColor": "#686b6e",

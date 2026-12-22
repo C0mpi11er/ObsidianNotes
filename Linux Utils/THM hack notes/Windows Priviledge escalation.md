@@ -1,7 +1,5 @@
-
-
-
----
+# Windows Priviledge escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## 🧠 Credential Harvesting on Windows Systems
 
@@ -156,6 +154,8 @@ Tools like **Mimikatz**, **LaZagne**, or even `reg query` and `findstr` can help
 [[Type Of Windows Privileges]]
 
 # Exploiting Those Priv 
-https://github.com/gtworek/Priv2Admin 
+https://github.com/gtworek/Priv2Admin
 
-
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

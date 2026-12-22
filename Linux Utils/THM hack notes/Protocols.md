@@ -1,3 +1,5 @@
+# Protocols
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Perfect! Here's a **much more detailed and expanded cheat sheet**, including **additional protocols**, **full port mapping**, and a **longer list of functions/commands** per protocol — ideal for hacking, networking exams, or deep protocol analysis.
 
@@ -78,3 +80,7 @@ Would you like this formatted as:
     
 
 Let me know your preferred format and I'll export it for you!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

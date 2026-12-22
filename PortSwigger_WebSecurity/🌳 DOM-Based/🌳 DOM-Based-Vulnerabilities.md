@@ -1,4 +1,5 @@
 # 🌳 DOM-Based Vulnerabilities
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** Client-side JavaScript takes attacker-controllable data (a **source**) and passes it to a dangerous function (a **sink**) — all in the browser, the server never sees the payload.
@@ -135,3 +136,7 @@ https://site/?url=https://evil.com
 > - [ ] Crafted payload for the specific sink; delivered via `#` where possible
 > - [ ] For postMessage → checked missing `origin` validation
 > - [ ] Confirmed exec with no server round-trip
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

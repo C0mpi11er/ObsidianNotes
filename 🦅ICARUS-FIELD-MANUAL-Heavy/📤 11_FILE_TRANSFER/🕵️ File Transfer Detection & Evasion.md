@@ -1,4 +1,5 @@
 # 
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ FT_HUB]]
 
 > [!TLDR]
 > **WHEN:** Monitoring network and host telemetry for data exfiltration, tool staging, or command-and-control (C2) communication.

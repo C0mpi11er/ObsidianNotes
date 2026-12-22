@@ -1,3 +1,6 @@
+# 🔝LinPeas-Flow
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
+
 Linux Privilege Escalation
 
 ### PrivEsc Decision Workflow

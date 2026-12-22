@@ -1,4 +1,5 @@
 # 14 — Kerberos Delegation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** An account/computer can act on behalf of users — Unconstrained, Constrained, or Resource-Based (RBCD). Each is an impersonation path, often straight to DA.

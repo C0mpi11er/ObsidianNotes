@@ -1,3 +1,6 @@
+# 📡 01_Host_Discovery
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ RECON_HUB]]
+
 > [!TLDR]
 > **WHEN:** Mapping a new subnet or identifying live targets in scope.
 >

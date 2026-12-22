@@ -1,4 +1,5 @@
 # 04 — SNMP Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
 
 > [!TLDR]
 > **WHEN:** Port 161/UDP is open.

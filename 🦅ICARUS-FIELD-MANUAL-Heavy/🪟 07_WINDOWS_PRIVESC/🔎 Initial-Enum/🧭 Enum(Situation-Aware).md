@@ -1,3 +1,6 @@
+# 🧭 Enum(Situation-Aware)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
+
 > [!TLDR]
 > **WHEN:** You have just gained initial access to a Windows system and need to map the environment before attempting exploitation.
 >

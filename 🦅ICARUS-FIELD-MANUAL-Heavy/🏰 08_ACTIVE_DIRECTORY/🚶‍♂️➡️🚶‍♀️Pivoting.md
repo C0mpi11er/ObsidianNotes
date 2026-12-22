@@ -1,3 +1,6 @@
+# 🚶‍♂️➡️🚶‍♀️Pivoting
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
+
 ## 🌉 Lateral Movement Techniques
 
 > [!TLDR] Mission Control

@@ -1,3 +1,6 @@
+# Nikto
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Below is an ultra-comprehensive Nikto guide, tailored for BlackArch (or similar Arch-based distributions), covering everything from installation, basic and advanced usage, tuning options, output customization, integration, scheduling, and best practices. This guide includes every trick and technique you may need.
 
 ---
@@ -220,3 +223,7 @@ nikto.pl -h https://target.com -p 80,443 -Tuning 123b -ssl -no_ssl_verify -Displ
 ---
 
 This guide should now serve as a detailed and comprehensive reference for using Nikto on BlackArch Linux, covering everything from installation and basic usage to advanced scanning techniques, integration, and troubleshooting. Let me know if you need any further details or additional sections!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

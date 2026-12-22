@@ -1,4 +1,5 @@
 # 03 — Time Management
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ START_HUB]]
 
 > [!TLDR]
 > **WHEN:** Managing the limited exam window (48 hours).

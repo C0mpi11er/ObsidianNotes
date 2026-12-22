@@ -1,4 +1,5 @@
 # 12 — Cross-Site Scripting (XSS)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
 
 > [!TLDR]
 > **WHEN:** User input is reflected, stored, or processed by client-side JavaScript without proper sanitization or output encoding.

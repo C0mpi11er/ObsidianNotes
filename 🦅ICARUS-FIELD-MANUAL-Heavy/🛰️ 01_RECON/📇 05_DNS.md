@@ -1,4 +1,5 @@
 # 05 — DNS Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ RECON_HUB]]
 
 > [!TLDR]
 > **WHEN:** Port 53 (UDP/TCP) is open, or you have a domain name but need to map internal hosts.

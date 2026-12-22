@@ -1,3 +1,6 @@
+# 🌽 16_Kernel
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
+
 > [!TLDR]
 > **WHEN:** Standard misconfigurations are patched, but the OS kernel or core services contain unpatched vulnerabilities.
 >

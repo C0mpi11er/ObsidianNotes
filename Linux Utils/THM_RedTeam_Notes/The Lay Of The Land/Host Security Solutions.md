@@ -1,3 +1,5 @@
+# Host Security Solutions
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ->> overview: basically techniques to mitigate getting detected or caught
 
@@ -58,3 +60,7 @@ utilizese signature and anomaly detection to find threats
 
 EDR (end point intrusion detection and response)
 e.g crowdstrike,sentinelone
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

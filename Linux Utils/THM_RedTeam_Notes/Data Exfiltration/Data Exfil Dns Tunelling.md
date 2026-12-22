@@ -1,3 +1,6 @@
+# Data Exfil Dns Tunelling
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 DNS Tunneling abuses the **DNS protocol** to secretly carry other network traffic (e.g., HTTP, SSH) by **encapsulating data inside DNS queries and responses**.
 
 Because DNS is often **allowed and poorly monitored**, it can be used to bypass network restrictions.
@@ -131,3 +134,7 @@ Because DNS is often **allowed and poorly monitored**, it can be used to bypass 
 - All data is **encapsulated inside DNS packets**
     
 - Highly useful but **detectable by DNS analysis**
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

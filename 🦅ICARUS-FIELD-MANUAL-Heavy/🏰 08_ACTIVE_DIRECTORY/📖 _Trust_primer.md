@@ -1,4 +1,5 @@
 # 📖 Active Directory Trusts — Primer
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You've compromised one domain and need to know whether that access can reach another domain or forest before attempting a trust attack.

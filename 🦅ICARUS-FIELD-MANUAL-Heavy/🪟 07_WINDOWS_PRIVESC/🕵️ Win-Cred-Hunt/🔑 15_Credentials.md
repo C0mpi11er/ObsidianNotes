@@ -1,3 +1,6 @@
+# 🔑 15_Credentials
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
+
 > [!TLDR] Credential Hunting — Windows Field Manual  
 > **WHEN:** During an authorized assessment, after initial access, when investigating exposed passwords, hashes, tokens, connection strings, or cached credentials.
 > 

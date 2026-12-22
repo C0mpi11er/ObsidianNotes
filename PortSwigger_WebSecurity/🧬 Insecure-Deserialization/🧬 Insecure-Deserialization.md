@@ -1,4 +1,5 @@
 # 🧬 Insecure Deserialization
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** The app deserializes attacker-controllable serialized objects (PHP, Java, Python pickle, .NET, Ruby) without integrity checks.
@@ -134,3 +135,7 @@ O:4:"User":2:{s:8:"username";s:6:"carlos";s:7:"isAdmin";b:1;}
 > - [ ] Detection gadget first (URLDNS / DNS) before RCE chain
 > - [ ] Built gadget chain (ysoserial / phpggc) matching loaded libs
 > - [ ] If signed → checked for leaked/weak/default secret to re-sign
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

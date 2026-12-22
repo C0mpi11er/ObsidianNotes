@@ -1,7 +1,5 @@
-
----
-
 # 🧠 Deep Dive: Blind SQL Injection (SQLi) — Obsidian Note
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ---
 
@@ -206,3 +204,7 @@ I'll generate a diagram summarizing these techniques.
 ---
 
 If you want this as a downloadable `.md` file for Obsidian or want visuals made custom (flowchart of blind SQLi logic with tools like Draw.io or Mermaid.js), just let me know!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

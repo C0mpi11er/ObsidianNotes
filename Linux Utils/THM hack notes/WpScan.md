@@ -1,3 +1,6 @@
+# WpScan
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Below is a comprehensive WPScan note, tailored with extensive details, advanced options, and best practices for use on BlackArch (or any other environment):
 
 ---
@@ -235,3 +238,7 @@ wpscan --url https://fctirs.gov.ng --enumerate u,vp,vt,cb,dbe --plugins-detectio
 ---
 
 This guide covers the full range of WPScan features and techniques on BlackArch, from installation and basic scans to advanced enumeration and customization. Let me know if you need further details or additional sections!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

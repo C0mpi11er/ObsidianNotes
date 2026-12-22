@@ -1,4 +1,5 @@
 # 🕵️ Information Disclosure
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** The app leaks data useful to an attacker — errors, debug pages, backups, source, comments, versions — through content or behaviour.
@@ -126,3 +127,7 @@ headers: Server, X-Powered-By, X-AspNet-Version, Via, X-Backend
 > - [ ] Mined JS + source maps for keys/endpoints
 > - [ ] Read version headers → mapped to CVEs
 > - [ ] Converted each leak into a concrete next attack
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

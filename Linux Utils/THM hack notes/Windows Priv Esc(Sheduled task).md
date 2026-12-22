@@ -1,3 +1,5 @@
+# Windows Priv Esc(Sheduled task)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 🔧 Privilege Escalation via Scheduled Tasks & AlwaysInstallElevated
 🗂️ Summary
@@ -104,3 +106,7 @@ msiexec /quiet /qn /i C:\Windows\Temp\malicious.msi
 Technique	Goal	Requires Writable File?	Exploit Type
 Scheduled Task Abuse	Escalate to taskusr1	✅ schtask.bat	Local PrivEsc
 AlwaysInstallElevated	SYSTEM via MSI installer	❌ (Needs Registry Keys)	Misconfig Exploit
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

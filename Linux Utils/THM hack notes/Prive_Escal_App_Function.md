@@ -1,3 +1,6 @@
+# Prive_Escal_App_Function
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Perfect — here’s a **TryHackMe-tailored Obsidian summary** you can paste directly into your notes:
 
 ---
@@ -72,3 +75,7 @@ sudo LD_PRELOAD=/path/to/shell.so find
 ---
 
 Let me know if you want Obsidian tags or a vault-friendly template!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

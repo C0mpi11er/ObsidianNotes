@@ -1,4 +1,5 @@
-
+# 🗡️ LEGBA
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
 
 > [!TLDR] **A fast, multi-protocol credential brute-forcer written in Rust** (evilsocket) — a modern Hydra/Medusa. One binary attacks SSH, HTTP (basic/forms/NTLM), SMB, RDP, LDAP, Kerberos, databases and more, with success-expressions, session save/resume, rate limiting, CSRF handling and YAML recipes. 🗂️ Section hub → [[🗂️ CREDS_HUB]] · Related → [[💦 09_Password_Spraying]] · [[🐈 09_Hashcat]] Repo: `github.com/evilsocket/legba` · Docs: `legba.evilsocket.net`
 

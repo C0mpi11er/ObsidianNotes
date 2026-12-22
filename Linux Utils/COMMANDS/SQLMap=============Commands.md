@@ -1,3 +1,6 @@
+# SQLMap=============Commands
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here is the SQLMap Cheat Sheet remade exactly in the format you requested, perfectly optimized for your Obsidian vault.
 
 ***
@@ -127,3 +130,7 @@ Here is the SQLMap Cheat Sheet remade exactly in the format you requested, perfe
 > ```
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

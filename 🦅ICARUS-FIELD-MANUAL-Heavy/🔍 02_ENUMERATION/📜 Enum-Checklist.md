@@ -1,4 +1,5 @@
 # 🔍 01 — RECONNAISSANCE & UNIVERSAL ENUMERATION
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
 
 > [!TLDR]\
 > **MISSION:** Establish scope → Discover assets → Identify attack surfaces → Enumerate services → Identify weaknesses → Validate attack paths → Document evidence.

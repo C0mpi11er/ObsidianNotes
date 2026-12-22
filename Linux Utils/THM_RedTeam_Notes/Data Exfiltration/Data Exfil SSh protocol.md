@@ -1,3 +1,5 @@
+# Data Exfil SSh protocol
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Here is a **clean, structured, Obsidian-style note** based on your lecture.  
 Formatted with headings, callouts, breakdowns, and copy-ready for your vault.
@@ -139,3 +141,7 @@ The exfiltration is **successful and encrypted** end-to-end.
 > SSH command execution + piping is enough.
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

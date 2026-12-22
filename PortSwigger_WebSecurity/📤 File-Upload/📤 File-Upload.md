@@ -1,4 +1,5 @@
 # 📤 File Upload Vulnerabilities
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** The app lets you upload files and you can influence the name, type, or content of what lands on the server.
@@ -162,3 +163,7 @@ ffuf -u https://site/uploads/FUZZ -w uploaded-names.txt
 > - [ ] Bypassed exactly that layer; confirmed upload path is executable
 > - [ ] If no exec → tried `.htaccess`/`web.config`, SVG XSS/XXE
 > - [ ] Got `?c=id` output, then upgraded to reverse shell
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

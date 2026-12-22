@@ -1,4 +1,5 @@
 # Credentialed Enumeration — Linux Active Directory Reconnaissance
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have obtained valid domain credentials (cleartext, NTLM hash, or Kerberos ticket) and need to perform deep Active Directory enumeration from a Linux attack host.

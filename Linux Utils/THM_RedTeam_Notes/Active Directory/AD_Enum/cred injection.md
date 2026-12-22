@@ -1,4 +1,5 @@
 # 🛡️ Active Directory: Credential Injection via Runas.exe
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## 💡 Overview
 Method to leverage discovered **Active Directory (AD) credentials** from a **non-domain-joined Windows machine** for enumeration and exploitation. Essential for in-depth AD assessments where a domain-joined host is unavailable.
@@ -51,3 +52,7 @@ Any application launched from the `runas`-spawned command prompt uses the inject
 
 * **MS SQL:** Launching SQL Studio allows you to authenticate to an MS SQL database using **Windows Authentication** with the injected AD credentials, even without being domain-joined.
 * **Web Apps:** Authenticate to web applications using **NTLM Authentication**.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

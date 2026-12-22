@@ -8,6 +8,9 @@
 
 ---
 
+# 06_Final_Report
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ REPORT_HUB]]
+
 ### 🔍 Enumeration: Notetaking Structure & Tools
 
 > [!CHECK] Essential Note Categories

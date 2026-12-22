@@ -1,3 +1,6 @@
+# 💧 Drupal
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ APPS_HUB]]
+
 > [!TLDR]
 > **WHEN:** Target is identified as a Drupal CMS (commonly versions 7.x, 8.x, or 9.x).
 >

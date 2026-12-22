@@ -1,4 +1,5 @@
 # 06 — OSINT (Open Source Intelligence)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ RECON_HUB]]
 
 > [!TLDR]
 > **WHEN:** Starting an engagement with a domain name, email address, or company name.

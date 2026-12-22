@@ -1,4 +1,5 @@
 # 🏠 HTTP Host Header Attacks
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** The app trusts the `Host` header (or `X-Forwarded-Host`) and reflects/uses it in security-sensitive logic.
@@ -138,3 +139,7 @@ Host: localhost          Host: 127.0.0.1          Host: internal-admin
 > - [ ] `Host: localhost` → internal/admin access
 > - [ ] Reflected + cacheable → cache poisoning (see ☠️ note)
 > - [ ] Ambiguous Host (dup/absolute-URI) → routing/desync
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

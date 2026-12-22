@@ -1,3 +1,6 @@
+# 👻 Splunk
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ APPS_HUB]]
+
 (Discovery & Exploitation)
 
 > [!TLDR]

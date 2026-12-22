@@ -1,4 +1,5 @@
 # 🌍  – Pivoting & Tunnelling
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ PIVOT_HUB]]
 
 > [!ABSTRACT] Goal
 > Use a compromised host as a pivot point to access internal network segments not reachable from your attack machine.

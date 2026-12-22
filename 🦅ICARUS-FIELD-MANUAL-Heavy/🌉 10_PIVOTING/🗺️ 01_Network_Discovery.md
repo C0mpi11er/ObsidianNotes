@@ -1,3 +1,6 @@
+# 🗺️ 01_Network_Discovery
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ PIVOT_HUB]]
+
 > [!CHECK] Key Objectives
 > 1. **Enumerate internal network** - identify hosts, services, attack vectors.
 > 2. **Document findings** for later use.

@@ -1,3 +1,6 @@
+# Medusaa
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here is the Medusa brute-forcing tool cheat sheet formatted for easy copy-and-paste into your Obsidian note.
 
 ---
@@ -80,3 +83,7 @@ medusa -h 10.0.0.1 -u webmaster -P web_passwords.txt -M http
 | **Failed to match regex...** | Server banner/response is non-standard.           | Try another port (`-n 587`) or use the **`-e n`** flag to skip error checking. |
 | **Connection refused**       | Port is closed or blocked by a firewall.          | **Nmap** the target port to verify it's open: `nmap -p 22 10.10.10.5`          |
 | **Slow or Times out**        | Aggressive threading is triggering rate-limiting. | Reduce threads: **`-t 1`** or **`-t 2`**.                                      |
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

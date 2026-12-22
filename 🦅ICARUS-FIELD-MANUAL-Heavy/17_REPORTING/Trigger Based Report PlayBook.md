@@ -1,3 +1,6 @@
+# Trigger Based Report PlayBook
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ REPORT_HUB]]
+
 	-97642
 					iu f s \ m   < O
 ---

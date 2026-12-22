@@ -1,4 +1,5 @@
 # Shells, Payloads & Buffer Overflow Exploitation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ SHELLS_HUB]]
 
 > [!ABSTRACT] Goal
 > Generate reliable payloads, catch reverse shells, stabilize interactive TTY sessions, and exploit memory corruption vulnerabilities (Buffer Overflows) to gain initial access or escalate privileges.

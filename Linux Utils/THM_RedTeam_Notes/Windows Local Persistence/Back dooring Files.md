@@ -1,3 +1,6 @@
+# Back dooring Files
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Another method of establishing persistence consists of tampering with some files we know the user interacts with regularly. By performing some modifications to such files, we can plant backdoors that will get executed whenever the user accesses them. Since we don't want to create any alerts that could blow our cover, the files we alter must keep working for the user as expected.
 
 While there are many opportunities to plant backdoors, we will check the most commonly used ones.
@@ -43,6 +46,6 @@ C:\Windows\system32\NOTEPAD.EXE $args[0]
 
 ->>  powershell.exe -WindowStyle hidden C:\\systme32/file.ps1
 
-
-
-
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

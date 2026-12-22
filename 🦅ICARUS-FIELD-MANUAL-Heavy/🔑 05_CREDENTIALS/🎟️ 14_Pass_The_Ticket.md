@@ -1,3 +1,6 @@
+# 🎟️ 14_Pass_The_Ticket
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
+
 🔄 00_Credential_Workflow
 
 > [!TLDR]

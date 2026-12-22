@@ -1,5 +1,5 @@
-
----
+# Vuln hubs to finish
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## 🧠 VulnHub VM Lab List – Beginner to Advanced
 
@@ -98,3 +98,7 @@ nmap -sC -sV -oN initial.txt <TARGET_IP>
 ---
 
 Would you like me to generate **Markdown notes** for each VM as a template to use in Obsidian?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

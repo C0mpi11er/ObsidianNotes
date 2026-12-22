@@ -1,7 +1,5 @@
-
----
-
 # 🛸 Gobuster Precise Recon
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Gobuster is the go-to for high-speed discovery. Unlike Nmap, which looks at ports, Gobuster looks at **content** and **structure**.
 
@@ -146,3 +144,6 @@ gobuster dir -u http://10.10.10.15 -w list.txt -r --depth 2
 > 
 > Since you use **Arch Linux**, remember your wordlists are likely in `/usr/share/wordlists/`. If you haven't yet, install `seclists`—it’s the "Gold Standard" for Gobuster.
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

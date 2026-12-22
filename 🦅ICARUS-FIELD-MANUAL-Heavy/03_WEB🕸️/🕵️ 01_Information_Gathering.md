@@ -1,4 +1,5 @@
 # 00 — Web Application Information Gathering
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
 
 > [!TLDR]
 > **WHEN:** Starting any web application assessment or bug bounty engagement.

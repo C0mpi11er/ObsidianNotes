@@ -1,3 +1,5 @@
+# AD --User & Group management
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ->> user accounts you see in AD include 
 built in local accounts (not managed by AD)
@@ -22,3 +24,7 @@ AD Enum
 
 Get-ADUser  -Filter *
  Get-ADUser -Filter * -SearchBase "CN=Users,DC=THMREDTEAM,DC=COM"
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

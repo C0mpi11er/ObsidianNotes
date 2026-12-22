@@ -1,3 +1,5 @@
+# intro
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 An Intrusion Detection System (IDS) is a system that detects network or system intrusions. One analogy that comes to mind is a guard watching live feeds from different security cameras. He can spot a theft, but he cannot stop it by himself. However, if this guard can contact another guard and ask them to stop the robber, detection turns into prevention. An Intrusion Detection and Prevention System (IDPS) or simply Intrusion Prevention System (IPS) is a system that can detect and prevent intrusions.
 
@@ -29,3 +31,7 @@ Understanding the difference between detection and prevention is essential. Snor
     - **Network-Based IDS (NIDS):** Dedicated system monitoring network traffic via mirror ports or taps, providing broad network visibility.
         
 - **HIDS** offers deep insight into a single system, while **NIDS** provides wider coverage across networks or VLANs.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

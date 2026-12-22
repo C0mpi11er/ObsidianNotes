@@ -1,3 +1,5 @@
+# Application White listing
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 **Application Whitelisting** is a Microsoft endpoint security control that prevents unauthorized or malicious executables from running. It operates on a **rule-based allowlist model**, permitting only explicitly approved binaries or applications to execute.
 
@@ -210,3 +212,7 @@ This allows:
     - Legitimate operational use
         
 - Defensive controls must include **behavioral detection**, not just allowlists
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

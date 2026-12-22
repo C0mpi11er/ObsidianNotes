@@ -1,4 +1,5 @@
 # 07 — Hyper-V Administrators Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Your user is a member of the `Hyper-V Administrators` group in an environment where Domain Controllers are virtualized.

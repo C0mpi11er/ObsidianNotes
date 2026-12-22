@@ -1,4 +1,5 @@
 # 06 — DnsAdmins Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Your user is a member of the `DnsAdmins` group in an Active Directory environment.

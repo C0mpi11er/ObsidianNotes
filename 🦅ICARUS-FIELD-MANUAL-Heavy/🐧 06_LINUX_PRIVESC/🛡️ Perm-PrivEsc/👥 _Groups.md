@@ -1,4 +1,5 @@
 # Privileged Groups — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** The current user is a member of a high-risk Linux group (e.g., `lxd`, `docker`, `disk`, `adm`, `shadow`).

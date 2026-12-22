@@ -1,4 +1,5 @@
-
+# CURL=============COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ```markdown
 # 🌐 Advanced cURL Cheat Sheet for Penetration Testing
@@ -176,3 +177,7 @@ for pass in $(cat rockyou.txt); do curl -s -d "p=$pass" http://10.10.10.15/check
 2. **Burp Integration (`-x`)**: Added so you can seamlessly pipe your `curl` commands into Burp Suite to feed Param Miner.
 3. **File Reading (`-d @file`)**: Crucial for avoiding shell-escaping nightmares when dealing with large JSON payloads or wordlists.
 4. **Scripting Helpers**: Ties directly back to your Brute Forcing PDF knowledge base, showing how to make `curl` behave well in automated loops.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

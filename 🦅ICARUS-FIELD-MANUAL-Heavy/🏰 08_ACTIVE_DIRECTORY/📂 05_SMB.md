@@ -1,4 +1,5 @@
 # 05 — SMB (Domain Context)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You hold a domain cred (or null/guest) and want shares, users, and policy from a DC/member over 445.

@@ -1,3 +1,6 @@
+# Powerview======Commands
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 ## 🛠️ PowerView Operational Field Manual (Active Directory Mastery Edition)
 
 ## 🧠 Core Operator Mindset
@@ -293,3 +296,7 @@ Next Steps & Pro Tips
 
 - Remember that when executing `Get-DomainObjectAcl` or `Get-DomainGroupMember`, you can easily bottleneck your host terminal. Always use `-Properties` to limit data output to fields like `samaccountname`, `distinguishedname`, or `objectsid`.
 - If you want to check your active domain environment metrics, let me know if you want me to write out a Fast Automation Script block to check for Group Policy Password (GPP) exposures across all OUs.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

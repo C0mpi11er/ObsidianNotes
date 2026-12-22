@@ -1,4 +1,5 @@
 # LLMNR/NBT-NS Poisoning (Responder) — Linux Credential Harvesting
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have a Linux attack host on the internal network and need to capture NetNTLMv2 hashes via Man-in-the-Middle (MITM) name resolution spoofing.

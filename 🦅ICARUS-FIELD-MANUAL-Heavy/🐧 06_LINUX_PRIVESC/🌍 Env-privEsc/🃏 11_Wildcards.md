@@ -1,4 +1,5 @@
 # Wildcard Abuse — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** A privileged script (often a cron job) uses a shell wildcard (`*`) with commands that accept dangerous flags, such as `tar`, `rsync`, `chown`, or `chmod`.

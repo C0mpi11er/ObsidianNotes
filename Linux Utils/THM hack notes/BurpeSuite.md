@@ -1,3 +1,6 @@
+# BurpeSuite
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Below is an ultra-detailed note for Burp Suite, covering everything from installation on BlackArch/Linux, configuration, in-depth tool explanations, advanced features, integrations, and best practices. This note is designed to serve as a comprehensive reference for both beginners and advanced penetration testers.
 
 ---
@@ -219,3 +222,7 @@ _Note: Although Burp Suite isn’t available in the official BlackArch repositor
 ---
 
 This guide offers an in-depth, comprehensive reference for using Burp Suite on BlackArch/Linux—from installation and configuration to advanced features and integrations. Let me know if you need further details on any specific aspect!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

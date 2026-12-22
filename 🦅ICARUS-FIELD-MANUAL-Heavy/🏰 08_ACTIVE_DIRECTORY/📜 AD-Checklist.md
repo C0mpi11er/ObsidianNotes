@@ -1,4 +1,5 @@
 # 🏰 Active Directory Exploitation Checklist (No Creds → Domain Dominance)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 ## 🌐 Phase 1: External Recon & Initial Foothold (No Credentials)
 - [ ] **Network Discovery:** `nmap -sC -sV -p- 172.16.5.0/23` *(Identify DCs, port 88, 389, 445, 5985)*

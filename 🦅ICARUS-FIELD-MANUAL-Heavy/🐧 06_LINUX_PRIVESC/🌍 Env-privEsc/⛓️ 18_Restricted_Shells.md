@@ -1,4 +1,5 @@
 # Escaping Restricted Shells — Privilege Escalation & Evasion
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** You are dropped into a restricted shell (e.g., `rbash`, `rksh`, `rzsh`) that limits command execution, directory changes, or environment modification.

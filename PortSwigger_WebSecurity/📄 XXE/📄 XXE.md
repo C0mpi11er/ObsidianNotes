@@ -1,4 +1,5 @@
 # 📄 XML External Entity (XXE) Injection
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** The app parses XML you control and the parser resolves external entities (DTDs).
@@ -145,3 +146,7 @@ python3 -m http.server 80        # on 172.16.5.200
 > - [ ] Used `php://filter` base64 for files that break the parser
 > - [ ] Tested SSRF to cloud metadata (`169.254.169.254`)
 > - [ ] Tried file-upload XXE via `.svg`/`.docx`
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

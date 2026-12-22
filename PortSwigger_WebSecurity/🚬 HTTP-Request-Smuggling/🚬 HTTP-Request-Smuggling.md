@@ -1,4 +1,5 @@
 # 🚬 HTTP Request Smuggling
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** A front-end (proxy/LB/CDN) and back-end disagree on where one request ends — you smuggle a second request inside the first.
@@ -167,3 +168,7 @@ smuggler.py -u https://target        # standalone detector
 > - [ ] Smuggled prefix → front-end control bypass (/admin)
 > - [ ] Escalated: capture other users' requests / response-queue poisoning
 > - [ ] Documented impact without disrupting production users
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

@@ -1,3 +1,6 @@
+# Nishange===
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 ## 🛠️ Nishang & AMSI Bypass Master Cheat Sheet (Tactical Edition)
 
 ---
@@ -192,3 +195,7 @@ Next Steps & Pro Tips
 
 - Remember that memory patching commands will generate a native Event ID 4104 (Suspicious Script Block Logging) alert in the Windows event directory log stream.
 - To maintain clean access, let me know if you would like me to provide an obfuscated loader string wrapper to strip structural syntax keywords, or specify which phase of post-exploitation data gathering you would like to automate next.
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

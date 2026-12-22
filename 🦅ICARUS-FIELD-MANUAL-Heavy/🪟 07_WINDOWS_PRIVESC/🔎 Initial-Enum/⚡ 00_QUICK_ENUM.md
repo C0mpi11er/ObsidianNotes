@@ -3,6 +3,8 @@ tags:
   - windows-enumeration
 ---
 
+# ⚡ 00_QUICK_ENUM
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have just gained initial low-privileged access to a Windows system.

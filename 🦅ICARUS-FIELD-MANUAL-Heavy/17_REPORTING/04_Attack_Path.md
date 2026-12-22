@@ -1,4 +1,5 @@
 # 04 — Attack Path
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ REPORT_HUB]]
 
 > [!TLDR]
 > **WHEN:** Writing the report — reconstruct the end-to-end chain from first access to objective.

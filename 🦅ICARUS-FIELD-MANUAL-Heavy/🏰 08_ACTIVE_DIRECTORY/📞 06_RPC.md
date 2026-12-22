@@ -1,4 +1,5 @@
 # 06 — RPC (Domain Context)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You want users, groups, and password policy from a DC via MS-RPC, often even with a null/guest bind.

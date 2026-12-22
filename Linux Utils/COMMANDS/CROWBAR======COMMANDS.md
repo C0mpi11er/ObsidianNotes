@@ -1,3 +1,5 @@
+# CROWBAR======COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Here you go — clean, structured exactly like your Evil-WinRM one 👇
 
@@ -176,4 +178,6 @@ Here you go — clean, structured exactly like your Evil-WinRM one 👇
 
 ---
 
-
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # 🖨️ Server-Side Template Injection (SSTI)
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** User input is concatenated into a server-side template (Jinja2, Twig, Freemarker, Velocity, ERB…) instead of passed as data.
@@ -143,3 +144,7 @@ tplmap -u 'https://site/page?name=*'
 > - [ ] Reached runtime (os/Runtime) for RCE, or OAST for blind
 > - [ ] Tried sandbox-escape chain if direct globals blocked
 > - [ ] Captured `id`/hostname proof
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

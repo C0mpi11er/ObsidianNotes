@@ -1,4 +1,5 @@
 # Enumerating & Retrieving Password Policies — AD Reconnaissance
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have initial network access to an Active Directory environment and need to determine the safety parameters for credential attacks (e.g., password spraying).

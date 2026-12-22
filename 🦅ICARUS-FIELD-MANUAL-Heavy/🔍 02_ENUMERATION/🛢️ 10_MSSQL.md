@@ -1,4 +1,5 @@
 # 10 — MSSQL Enumeration & Exploitation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
 
 > [!TLDR]
 > **WHEN:** Port 1433 (TDS) is open.

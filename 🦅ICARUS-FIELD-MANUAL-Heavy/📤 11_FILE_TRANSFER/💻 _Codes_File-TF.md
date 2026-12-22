@@ -1,3 +1,6 @@
+# 💻 _Codes_File-TF
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ FT_HUB]]
+
 > [!TLDR]
 > **WHEN:** Standard file transfer binaries (`curl`, `wget`, `nc`) are missing, blocked, or monitored, but interpreted programming languages (Python, PHP, Ruby, Perl, JS, VBS, Node.js, Go) are present on the target.
 >

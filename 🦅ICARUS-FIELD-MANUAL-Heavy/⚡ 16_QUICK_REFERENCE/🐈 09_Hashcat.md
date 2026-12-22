@@ -1,3 +1,6 @@
+# 🐈 09_Hashcat
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
+
 🔓 Password Cracking
 
 > [!EXAMPLE] Identify Hash Type

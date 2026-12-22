@@ -1,4 +1,5 @@
 # 07 — SMB Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
 
 > [!TLDR]
 > **WHEN:** Port 139 (NetBIOS) or 445 (SMB) is open.

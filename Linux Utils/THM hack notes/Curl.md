@@ -1,4 +1,6 @@
 # 🌀 cURL Cheat Sheet – The Ultimate Guide 🧠
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 > **cURL** = *Client for URLs*. Used to transfer data to/from servers using URL syntax. Supports HTTP, HTTPS, FTP, SMTP, LDAP, etc.
 
 ---
@@ -192,3 +194,7 @@ curl -s https://api.com/data -o data.json
 📁 = files  
 🧪 = testing  
 🌀 = general
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

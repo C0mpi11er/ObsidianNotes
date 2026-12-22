@@ -1,3 +1,6 @@
+# 🔐 02_SSH
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
+
 ## 02 — SSH Enumeration & Attacks
 
 > [!TLDR]

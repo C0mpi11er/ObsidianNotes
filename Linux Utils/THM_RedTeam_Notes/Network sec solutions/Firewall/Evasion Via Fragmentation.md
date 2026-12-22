@@ -1,3 +1,5 @@
+# Evasion Via Fragmentation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## Packet Fragmentation Techniques
 
@@ -107,3 +109,7 @@
 | Fragment IP data into 16 bytes | `-ff`               |
 | Fragment using MTU             | `--mtu VALUE`       |
 | Specify packet length          | `--data-length NUM` |
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

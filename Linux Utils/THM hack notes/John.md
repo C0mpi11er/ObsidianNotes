@@ -1,3 +1,6 @@
+# John
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Absolutely! Here's the **ultimate, enhanced John the Ripper Cheat Sheet**, combining **core usage**, **real-world commands**, and **out-of-the-box examples** into one powerful, ready-to-run reference.
 
 ---
@@ -227,3 +230,7 @@ Would you like this exported as:
     
 
 Let me know your preferred format!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

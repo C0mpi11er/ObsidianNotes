@@ -1,3 +1,6 @@
+# Katana
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
+
  Katana (Web Crawling & Endpoint Discovery)**
 
 > [!TLDR]\

@@ -1,4 +1,5 @@
 # Vulnerable Services — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** A service running with elevated privileges (e.g., `root`) has a known vulnerability (CVE) or misconfiguration due to an outdated version.

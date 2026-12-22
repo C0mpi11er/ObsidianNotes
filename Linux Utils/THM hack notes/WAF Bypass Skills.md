@@ -1,3 +1,6 @@
+# WAF Bypass Skills
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Bypassing Web Application Firewalls (WAFs) like Cloudflare, AWS WAF, or others is a **red team or penetration testing** task that should only be performed **with explicit written permission**. Here's a breakdown of **legitimate techniques** pentesters use to test for WAF bypasses—structured by layers:
 
 ---
@@ -163,3 +166,7 @@ These techniques are **strictly for authorized security assessments**. Unauthori
 ---
 
 Would you like a curated **Obsidian cheat sheet** version of this?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

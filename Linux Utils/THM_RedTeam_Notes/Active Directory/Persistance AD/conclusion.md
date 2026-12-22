@@ -1,3 +1,6 @@
+# conclusion
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Beyond common AD persistence methods, attackers can deploy deeper, stealthier techniques that survive cleanup efforts and often require a full domain rebuild to remove. These techniques typically activate **after privileged access** is obtained.
 
 ---
@@ -120,3 +123,7 @@ Beyond common AD persistence methods, attackers can deploy deeper, stealthier te
 AD persistence is one of the hardest attacker footholds to eradicate. Once deeply embedded, defenders may have **no option but a full domain rebuild**. Effective defense depends on **early detection, strict privilege separation, and continuous monitoring**.
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

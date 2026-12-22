@@ -1,4 +1,5 @@
 # 🔍 Active Directory: Enumeration via MMC (RSAT Snap-Ins)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## 💡 Goal
 Use the **Microsoft Management Console (MMC)** and the **Remote Server Administration Tools (RSAT)** Active Directory Snap-Ins to visually enumerate the domain structure using injected credentials.
@@ -32,3 +33,7 @@ The GUI allows for a tree-like exploration of the AD hierarchy:
 | **Holistic View:** Excellent graphical representation of the AD structure. | **RDP Requirement:** Requires remote desktop access to a Windows machine. |
 | **Rapid Search:** Quick and easy to find individual objects. | **Inefficient for Mass Data:** Poor for large-scale attribute gathering across the domain. |
 | **Direct Management:** Allows direct modification of objects if privileges are sufficient. | **Manual Process:** Click-intensive and slow for comprehensive enumeration. |
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

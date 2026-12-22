@@ -1,3 +1,5 @@
+# Abusing Services
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ->> service is a goodway to enable persistence either create a service or already leverage on an existing one 
 creating a service 
@@ -30,3 +32,7 @@ take not of this criteria
 
 change bin path
 :> sc.exe config THMservice3 binPath= "C:\Windows\rev-svc2.exe" start= auto obj= "LocalSystem"
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

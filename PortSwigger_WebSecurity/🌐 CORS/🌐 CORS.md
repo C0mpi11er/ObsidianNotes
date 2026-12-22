@@ -1,4 +1,5 @@
 # 🌐 CORS Misconfiguration
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** The app sets `Access-Control-Allow-Origin` loosely (reflects `Origin`, allows `null`, or trusts weak patterns) together with `Allow-Credentials: true`.
@@ -127,3 +128,7 @@ fetch('https://target/api/account',{credentials:'include'})
 > - [ ] `null` origin trusted? → sandboxed iframe
 > - [ ] Weak subdomain/regex matching? (controllable origin)
 > - [ ] Exfiltrated real authenticated data cross-origin
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

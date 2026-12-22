@@ -1,3 +1,6 @@
+# 🛡️ WINDOWS HARDENING & DEFENSE CHECKLIST
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
+
 > [!TLDR]
 > **Mission:** Eliminate local privilege escalation vectors, reduce the attack surface, and establish a resilient, auditable Windows environment.
 > 

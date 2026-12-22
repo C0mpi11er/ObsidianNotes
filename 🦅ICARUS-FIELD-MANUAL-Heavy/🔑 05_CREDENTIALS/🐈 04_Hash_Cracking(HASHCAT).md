@@ -1,3 +1,6 @@
+# 🐈 04_Hash_Cracking(HASHCAT)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
+
 > [!TLDR]
 > **WHEN:** You have extracted password hashes (e.g., from SAM, NTDS.dit, `/etc/shadow`, or web databases) and need to recover the plaintext passwords.
 >

@@ -1,4 +1,5 @@
 # Docker Container Escape
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** The current user is a member of the `docker` group or has read/write access to the Docker socket (`/var/run/docker.sock`).

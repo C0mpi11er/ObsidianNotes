@@ -1,4 +1,5 @@
 # DLL Injection & Hijacking
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have file system write access to an application's directory OR process manipulation privileges (`SeDebugPrivilege` / `PROCESS_ALL_ACCESS`).

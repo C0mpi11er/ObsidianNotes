@@ -1,3 +1,6 @@
+# 🔄 00_WEB_FLOW
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
+
 > [!ABSTRACT] Goal
 > Identify and exploit web application vulnerabilities following the OWASP Top 10 methodology. Test all inputs, headers, cookies, and API endpoints to achieve maximum impact (RCE, Account Takeover, Data Exfiltration).
 

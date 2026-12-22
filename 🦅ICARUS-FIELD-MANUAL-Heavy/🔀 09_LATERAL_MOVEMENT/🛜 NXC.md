@@ -13,9 +13,8 @@ tags:
   - cpts
 ---
 
----
-
 # NetExec (NXC) — AD & Network Field Manual
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LATERAL_HUB]]
 
 > [!TLDR] Mission Control
 > **NetExec (`nxc`)** automates discovery, authentication checks, enumeration, and exploitation across network protocols.

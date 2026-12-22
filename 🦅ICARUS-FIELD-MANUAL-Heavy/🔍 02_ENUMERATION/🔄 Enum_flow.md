@@ -10,8 +10,8 @@ status: reference
 difficulty: intermediate
 ---
 
-
 # 🧭 Network & Service Enumeration: Master Field Checklist
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
 
 > [!TLDR] 🎯 **Mission Control**  
 > **Discover → Fingerprint → Enumerate → Correlate → Validate → Record**  

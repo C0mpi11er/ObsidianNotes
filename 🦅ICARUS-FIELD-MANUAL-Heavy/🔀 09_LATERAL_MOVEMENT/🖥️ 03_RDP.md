@@ -1,4 +1,5 @@
 # 03 — RDP
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LATERAL_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have valid creds for a host with RDP (3389) and want an interactive desktop, clipboard, and file transfer via a mapped drive.

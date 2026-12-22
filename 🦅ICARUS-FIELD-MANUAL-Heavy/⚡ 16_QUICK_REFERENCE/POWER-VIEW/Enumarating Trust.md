@@ -10,6 +10,7 @@ difficulty: intermediate
 ---
 
 # Active Directory Trust Enumeration & Abuse
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
 
 > **🎯 Objective:** Map domain/forest trust relationships and leverage misconfigurations to pivot from a compromised low-security domain into a high-value target domain.
 

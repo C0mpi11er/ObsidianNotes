@@ -1,3 +1,6 @@
+# Report Method explanation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ REPORT_HUB]]
+
 ```
 theta@htb[/htb]$ tree
 .

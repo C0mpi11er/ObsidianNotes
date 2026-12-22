@@ -1,3 +1,5 @@
+# Data Exfil http
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Here is a **clean, structured, Obsidian‑ready note** for **HTTP/HTTPS Data Exfiltration + HTTP Tunneling** based on your lecture.  
 It is formatted for fast revision, contains explanations + commands, and is easy to search.
@@ -251,3 +253,6 @@ You can also use:
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

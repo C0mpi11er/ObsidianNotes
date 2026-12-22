@@ -1,4 +1,5 @@
 # 🧠 Business Logic Vulnerabilities
+> 🏛️ [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]
 
 > [!TLDR]
 > **WHEN:** The app's *rules* can be broken by using it in ways the developers assumed nobody would — valid requests, invalid intent.
@@ -128,3 +129,7 @@ email / username on update       → swap to victim's mid-flow
 > - [ ] Tested edges: 0 / negative / huge / empty / whitespace / duplicate
 > - [ ] Tried skipping / reordering / replaying steps
 > - [ ] Quantified business impact (money / privilege / data)
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[PortSwigger_WebSecurity/README|Web Security]]

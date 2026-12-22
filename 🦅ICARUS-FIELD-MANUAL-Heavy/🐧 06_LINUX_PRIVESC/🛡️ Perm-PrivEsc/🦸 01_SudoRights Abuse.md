@@ -1,4 +1,5 @@
 # Sudo Rights Abuse — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** `sudo -l` reveals commands the current user can execute as root, especially with `NOPASSWD` or weak restrictions.

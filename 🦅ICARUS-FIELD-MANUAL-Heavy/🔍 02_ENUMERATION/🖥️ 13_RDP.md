@@ -1,3 +1,6 @@
+# 🖥️ 13_RDP
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
+
 ## 13 — RDP Enumeration & Attacks
 
 > [!TLDR]

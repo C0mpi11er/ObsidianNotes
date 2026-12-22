@@ -1,4 +1,5 @@
 # Kernel Exploits — Local Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** The target system is running an unpatched Linux kernel with known vulnerabilities (e.g., Dirty COW, Netfilter flaws), common in legacy systems excluded from patching due to compatibility constraints.

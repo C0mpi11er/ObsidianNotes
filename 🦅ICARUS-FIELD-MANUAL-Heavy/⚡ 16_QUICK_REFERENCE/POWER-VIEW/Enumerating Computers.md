@@ -3,6 +3,10 @@
 
 `
 ---
+
+# Enumerating Computers
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
+
 tags:
   - cpts
   - penetration-testing

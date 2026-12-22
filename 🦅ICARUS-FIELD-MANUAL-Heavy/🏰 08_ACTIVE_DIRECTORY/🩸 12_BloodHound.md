@@ -1,4 +1,5 @@
 # 🩸 BloodHound Collection
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have any valid domain credential (or SYSTEM on a domain host) and want to map attack paths — who can reach Domain Admin, and how.

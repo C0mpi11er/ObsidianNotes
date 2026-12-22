@@ -1,3 +1,6 @@
+# 🕵️ John
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
+
 🔓 Password Cracking (John the Ripper Edition)
 
 > [!EXAMPLE] Identify Hash Type

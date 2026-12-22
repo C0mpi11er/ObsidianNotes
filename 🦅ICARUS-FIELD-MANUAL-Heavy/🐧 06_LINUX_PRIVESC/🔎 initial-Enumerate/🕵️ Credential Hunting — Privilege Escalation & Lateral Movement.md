@@ -1,3 +1,6 @@
+# 🕵️ Credential Hunting — Privilege Escalation & Lateral Movement
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
+
 > [!TLDR] Linux Credential Hunting — Field Manual  
 > **WHEN:** During an authorized assessment, after initial access, when searching for exposed passwords, SSH keys, database credentials, API tokens, or connection strings.
 > 

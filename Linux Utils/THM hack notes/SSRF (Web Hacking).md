@@ -1,3 +1,6 @@
+# SSRF (Web Hacking)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 **What is an SSRF?**
 
 SSRF stands for Server-Side Request Forgery. It's a vulnerability that allows a malicious user to cause the webserver to make an additional or edited HTTP request to the resource of the attacker's choosing.
@@ -272,3 +275,7 @@ The attacker used a **query string trick** (`&x=`) to stop the website from addi
 ---
 
 Would you like me to create a visual or a checklist of **top SSRF protections for developers** or **pentesters**?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,3 +1,6 @@
+# Fixing SQL Corruption
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 ### ✅ Let's do a proper fix step-by-step:
 
 ---
@@ -83,3 +86,7 @@ mysql -u root -p
 ---
 
 Would you like me to generate a shell script to automate all these fixes on your Arch system?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

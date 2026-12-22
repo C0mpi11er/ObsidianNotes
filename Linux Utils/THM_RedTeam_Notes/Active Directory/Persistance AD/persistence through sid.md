@@ -24,6 +24,9 @@
 
 ---
 
+# persistence through sid
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 ## Why SID History Is Dangerous
 
 When a user logs in:
@@ -213,3 +216,7 @@ Process:
 ## One-Sentence Summary
 
 > **SID History lets a normal user secretly carry Domain Admin powers inside their login token.**
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

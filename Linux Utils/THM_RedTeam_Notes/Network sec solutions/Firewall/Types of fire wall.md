@@ -1,3 +1,6 @@
+# Types of fire wall
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 ## 1. Classification by Implementation
 
 ### **Hardware Firewall (Appliance)**
@@ -117,3 +120,7 @@
     - AWS WAF (web app protection)
         
     - AWS Shield (DDoS protection)
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

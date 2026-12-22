@@ -1,3 +1,6 @@
+# HashCat
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Below is an ultra-comprehensive guide for **Hashcat**—covering everything from installation on BlackArch/Linux to detailed usage examples, attack modes, advanced options, optimization techniques, and best practices.
 
 ---
@@ -344,3 +347,7 @@ hashcat --example-hashes | grep md5
 | 13000 | RAR5   |
 | 13600 | WinZip |
 | 17200 | PKZIP  |
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

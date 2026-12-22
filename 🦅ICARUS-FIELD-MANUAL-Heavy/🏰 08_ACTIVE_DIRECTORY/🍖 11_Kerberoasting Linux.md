@@ -1,4 +1,5 @@
 # Kerberoasting from Linux — Active Directory Privilege Escalation & Lateral Movement
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You possess valid domain user credentials (cleartext, NTLM hash, or Kerberos ticket) and need to escalate privileges or pivot laterally by targeting Service Principal Names (SPNs).

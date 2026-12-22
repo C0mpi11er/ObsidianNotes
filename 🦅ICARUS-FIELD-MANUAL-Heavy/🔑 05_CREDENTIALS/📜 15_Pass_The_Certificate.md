@@ -1,4 +1,5 @@
 # Pass the Certificate (AD CS & ESC8)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ CREDS_HUB]]
 
 > [!TLDR]
 > **WHEN:** Active Directory Certificate Services (AD CS) has HTTP web enrollment enabled, and you have domain credentials to coerce NTLM authentication.

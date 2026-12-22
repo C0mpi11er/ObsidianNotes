@@ -1,4 +1,5 @@
 # 12 — Oracle TNS Enumeration
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ ENUM_HUB]]
 
 > [!TLDR]
 > **WHEN:** Port 1521 (Oracle TNS Listener) is open.

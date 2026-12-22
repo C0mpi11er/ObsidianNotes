@@ -1,3 +1,6 @@
+# Lateral Movmeent with WMI
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here you go — **all three versions** prepared cleanly for Obsidian.
 
 ---
@@ -144,3 +147,6 @@ REMOTE EXECUTION & LATERAL MOVEMENT (WMI)
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

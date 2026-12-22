@@ -1,4 +1,5 @@
 # Active Directory Exploitation with bloodyAD
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ QREF_HUB]]
 
 > [!TLDR]  
 > A practical field manual for using `bloodyAD` to enumerate and manipulate Active Directory directly through LDAP/RPC. The workflow focuses on **enumeration → permission discovery → controlled modification → external verification → attack chaining → cleanup**.

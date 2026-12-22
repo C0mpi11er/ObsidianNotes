@@ -1,3 +1,6 @@
+# PS=======DOWNLOD==COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 These PowerShell "Download Cradles" allow you to fetch and execute code in memory, minimizing the traces left on the target's hard drive.
 
 ---
@@ -85,3 +88,7 @@ These PowerShell "Download Cradles" allow you to fetch and execute code in memor
     
 
 ---
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

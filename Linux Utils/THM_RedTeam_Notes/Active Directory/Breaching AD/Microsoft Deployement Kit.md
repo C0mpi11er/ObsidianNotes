@@ -1,3 +1,6 @@
+# Microsoft Deployement Kit
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 This lecture summarizes how **Microsoft Deployment Toolkit (MDT)** and **System Center Configuration Manager (SCCM)** are used by large organizations for infrastructure management and explains how **misconfigurations** in these tools, specifically with **PXE Boot**, can be exploited to gain unauthorized access and retrieve Active Directory (AD) credential
 
 
@@ -36,3 +39,7 @@ cmd:> tftp -i <THMMDT IP> GET "<PXE Boot Image Location>" pxeboot.wim
 
 
 cmd:>Get-FindCredentials -WimFile pxeboot.wim
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # Polkit / Pwnkit (CVE-2021-4034)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have local user access to a Linux system and need to escalate privileges to `root`.

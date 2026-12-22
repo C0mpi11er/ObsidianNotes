@@ -1,4 +1,5 @@
 # 🎟️ Golden & Silver Tickets (Kerberos Abuse)
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## Context & Motivation
 
@@ -190,3 +191,7 @@ If this works → **Domain Admin access confirmed**
 - Golden Tickets = **domain-wide blast radius**
     
 - Silver Tickets = **stealth persistence**
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # ACL Abuse Tactics — Active Directory Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** BloodHound or PowerView reveals misconfigured Access Control Lists (ACLs) such as `GenericAll`, `GenericWrite`, or `User-Force-Change-Password` over target users or groups.

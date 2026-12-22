@@ -1,4 +1,5 @@
 # 05 — Event Log Readers Exploitation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Your user is a member of the `Event Log Readers` group and Process Creation Auditing (Event ID 4688) is enabled.

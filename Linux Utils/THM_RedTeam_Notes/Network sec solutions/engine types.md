@@ -1,3 +1,6 @@
+# engine types
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 ### IDS Detection Concepts — Summary Note
 
 - **Network and host activity** can be classified into:
@@ -42,3 +45,7 @@
         - Manually defined rules
             
     - Assumption: _Anything deviating from normal is suspicious_
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

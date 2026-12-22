@@ -1,4 +1,5 @@
 # Python Library Hijacking — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** A privileged Python script (SUID or via `sudo`) imports a module, and you have write access to that module's file, a higher-priority directory in `sys.path`, or can manipulate the `PYTHONPATH` environment variable.

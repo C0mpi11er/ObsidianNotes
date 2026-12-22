@@ -1,4 +1,5 @@
 # 
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Standard privilege escalation vectors are exhausted, but edge-case misconfigurations exist (e.g., weak NFS exports, active terminal multiplexers, or cleartext network traffic).

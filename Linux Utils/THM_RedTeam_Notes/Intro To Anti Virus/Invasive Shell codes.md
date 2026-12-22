@@ -1,3 +1,6 @@
+# Invasive Shell codes
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 ### 📌 What is Shellcode?
 
 Shellcode is a **small sequence of crafted machine instructions** injected into a vulnerable program to:
@@ -139,3 +142,7 @@ Understanding **how shellcode is written, extracted, and executed** is foundatio
 - Payload encoding
     
 - Advanced post-exploitation techniques
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

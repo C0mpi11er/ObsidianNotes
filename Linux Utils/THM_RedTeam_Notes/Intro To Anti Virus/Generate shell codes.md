@@ -1,3 +1,6 @@
+# Generate shell codes
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 ## ⚙️ Why Use Public Shellcode Generators?
 
 ### ✅ Advantages
@@ -173,3 +176,7 @@ Key steps:
     - Polymorphic payloads
         
     - In-memory execution techniques
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

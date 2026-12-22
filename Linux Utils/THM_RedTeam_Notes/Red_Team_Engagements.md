@@ -1,3 +1,5 @@
+# Red_Team_Engagements
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 Red team engagements come in many varieties; including,
 
@@ -40,3 +42,7 @@ structure of ROE(rules of engagement document)
 
 documetns :CONOP,resource requirement, resource plan,mission plan 
 https://vectr.io/ for simulating drills
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

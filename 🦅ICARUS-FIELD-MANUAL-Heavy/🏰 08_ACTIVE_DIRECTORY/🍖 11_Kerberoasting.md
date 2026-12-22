@@ -1,4 +1,5 @@
 # Kerberoasting from Windows — Active Directory Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have a domain-joined Windows host, a compromised workstation, or a Windows attack host with valid domain credentials, and need to extract service account TGS tickets for offline cracking while leveraging native Windows capabilities.

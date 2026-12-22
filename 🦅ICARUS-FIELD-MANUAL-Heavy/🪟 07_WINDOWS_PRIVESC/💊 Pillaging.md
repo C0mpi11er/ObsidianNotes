@@ -1,4 +1,5 @@
 # 04 — Windows Pillaging & Data Extraction
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have established initial access and need to gather credentials, intelligence, or lateral movement paths before escalating or moving laterally.

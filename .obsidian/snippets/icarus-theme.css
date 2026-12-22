@@ -1,0 +1,235 @@
+/* ═══════════════════════════════════════════════════════════════════
+   🦅  ICARUS  —  Obsidian theme snippet
+   Greek-mythology × offensive-security aesthetic.
+   Midnight sky · crimson blood · bronze-gold wings.
+   Drop in .obsidian/snippets/ and enable in Settings → Appearance.
+   Restyles the WHOLE vault at once — content untouched.
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* ---------- palette ---------- */
+.theme-dark {
+  --icarus-sky:      #0a0b10;   /* night sky            */
+  --icarus-sky2:     #0e1017;   /* panels               */
+  --icarus-panel:    #13151e;
+  --icarus-panel2:   #171a24;
+  --icarus-line:     #23283a;
+  --icarus-ink:      #e9e6dd;   /* parchment-white text */
+  --icarus-mut:      #9aa0ad;
+  --icarus-dim:      #6b7180;
+  --icarus-crimson:  #ff2a44;   /* blood / alert        */
+  --icarus-crimson2: #c01722;
+  --icarus-gold:     #e8b45a;   /* bronze wings / sun   */
+  --icarus-gold2:    #c8902f;
+  --icarus-violet:   #b48cff;   /* oracle / prophecy    */
+  --icarus-teal:     #45c6b0;
+  --icarus-green:    #46d98a;
+
+  /* map into Obsidian's core variables (affects the whole app) */
+  --background-primary:      var(--icarus-sky);
+  --background-primary-alt:  var(--icarus-sky2);
+  --background-secondary:    var(--icarus-sky2);
+  --background-secondary-alt: var(--icarus-panel);
+  --background-modifier-border: var(--icarus-line);
+  --text-normal:   var(--icarus-ink);
+  --text-muted:    var(--icarus-mut);
+  --text-faint:    var(--icarus-dim);
+  --text-accent:   var(--icarus-crimson);
+  --text-accent-hover: var(--icarus-gold);
+  --interactive-accent: var(--icarus-crimson2);
+  --interactive-accent-hover: var(--icarus-crimson);
+  --text-selection: #c0172255;
+
+  --font-text-theme: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-monospace-theme: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* graph view — crimson web with gold nodes */
+  --graph-line: #2a3044;
+  --graph-node: #d7dae1;
+  --graph-node-unresolved: #6b7180;
+  --graph-node-focused: var(--icarus-crimson);
+  --graph-node-tag: var(--icarus-gold);
+  --graph-node-attachment: var(--icarus-teal);
+}
+
+/* subtle sky gradient behind the note */
+.theme-dark .workspace-leaf-content[data-type="markdown"] .view-content,
+.theme-dark .markdown-preview-view,
+.theme-dark .markdown-source-view {
+  background:
+    radial-gradient(1100px 520px at 85% -8%, #c0172212, transparent 60%),
+    radial-gradient(800px 460px at -8% 4%, #e8b45a0c, transparent 55%),
+    var(--icarus-sky);
+}
+
+/* ---------- typography ---------- */
+.markdown-rendered,
+.markdown-source-view.mod-cm6 .cm-line {
+  font-family: var(--font-text-theme);
+  letter-spacing: .1px;
+}
+
+/* classical display headings (install the free 'Cinzel' font for full effect) */
+.markdown-rendered h1, .markdown-rendered h2, .markdown-rendered h3,
+.markdown-rendered h4, .inline-title,
+.HyperMD-header, .cm-header {
+  font-family: 'Cinzel', 'Trajan Pro', Georgia, 'Times New Roman', serif !important;
+  letter-spacing: .5px;
+}
+
+.inline-title { color: #fff; font-weight: 800; }
+.markdown-rendered h1, .HyperMD-header-1 {
+  color: #fff; font-weight: 800;
+  text-shadow: 0 0 22px #c0172240;
+}
+.markdown-rendered h1 { border-bottom: 2px solid var(--icarus-crimson2); padding-bottom: .25em; }
+.markdown-rendered h2, .HyperMD-header-2 {
+  color: var(--icarus-gold);
+  border-bottom: 1px solid var(--icarus-line); padding-bottom: .2em;
+}
+.markdown-rendered h2::before { content: "⟡ "; color: var(--icarus-crimson); }
+.markdown-rendered h3, .HyperMD-header-3 { color: var(--icarus-ink); }
+.markdown-rendered h3::before { content: "◆ "; color: var(--icarus-gold2); font-size:.8em; }
+.markdown-rendered h4 { color: var(--icarus-mut); }
+
+/* ---------- links & wikilinks ---------- */
+.markdown-rendered a.internal-link {
+  color: var(--icarus-crimson);
+  text-decoration: none;
+  border-bottom: 1px dotted #ff2a4455;
+}
+.markdown-rendered a.internal-link:hover {
+  color: var(--icarus-gold); border-bottom-style: solid;
+}
+.markdown-rendered a.internal-link.is-unresolved { color: var(--icarus-dim); }
+.markdown-rendered a.external-link { color: var(--icarus-teal); }
+
+/* ---------- inline code & code blocks ---------- */
+.markdown-rendered code { color: #ffc9b0; }
+.markdown-rendered :not(pre) > code {
+  background: #1b1e29; border: 1px solid var(--icarus-line);
+  border-radius: 5px; padding: .08em .4em; font-size: .88em;
+}
+.markdown-rendered pre, .HyperMD-codeblock {
+  background: #0c0e16 !important;
+}
+.markdown-rendered pre {
+  border: 1px solid var(--icarus-line);
+  border-left: 3px solid var(--icarus-crimson2);
+  border-radius: 10px;
+}
+.cm-s-obsidian .HyperMD-codeblock {
+  border-left: 3px solid var(--icarus-crimson2);
+}
+
+/* ---------- tables ---------- */
+.markdown-rendered table { border-collapse: collapse; }
+.markdown-rendered th {
+  background: linear-gradient(180deg, #1b1f2c, #14171f);
+  color: var(--icarus-gold); font-family: var(--font-monospace-theme);
+  font-size: .82em; letter-spacing: .5px; text-transform: uppercase;
+  border: 1px solid var(--icarus-line);
+}
+.markdown-rendered td { border: 1px solid var(--icarus-line); }
+.markdown-rendered tr:nth-child(even) td { background: #ffffff05; }
+.markdown-rendered tbody tr:hover td { background: #c0172210; }
+
+/* ---------- blockquote / hr / tags / checkboxes ---------- */
+.markdown-rendered blockquote {
+  border-left: 3px solid var(--icarus-gold2);
+  background: #e8b45a08; color: var(--icarus-mut);
+  border-radius: 0 8px 8px 0;
+}
+.markdown-rendered hr {
+  border: none; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--icarus-crimson2), var(--icarus-gold2), transparent);
+}
+.markdown-rendered a.tag {
+  background: #c8902f1f; color: var(--icarus-gold);
+  border: 1px solid #c8902f44; border-radius: 20px;
+  padding: .1em .7em; font-size: .78em; text-decoration: none;
+}
+.markdown-rendered a.tag:hover { background: #c8902f33; }
+
+/* task checkboxes (the box tracker) */
+.markdown-rendered input[type="checkbox"] {
+  appearance: none; -webkit-appearance: none;
+  width: 1.05em; height: 1.05em; border-radius: 5px;
+  border: 1.5px solid var(--icarus-crimson2); background: transparent;
+  position: relative; top: .15em; cursor: pointer; transition: .12s;
+}
+.markdown-rendered input[type="checkbox"]:hover { border-color: var(--icarus-gold); }
+.markdown-rendered input[type="checkbox"]:checked {
+  background: var(--icarus-crimson2); border-color: var(--icarus-crimson2);
+}
+.markdown-rendered input[type="checkbox"]:checked::after {
+  content: "✓"; color: #fff; position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center; font-size: .8em;
+}
+.markdown-rendered li.task-list-item.is-checked { color: var(--icarus-dim); text-decoration: line-through; }
+
+/* ═══════════ CALLOUTS — the harmony layer ═══════════ */
+.callout {
+  --callout-radius: 11px;
+  border: 1px solid var(--icarus-line);
+  border-left-width: 4px;
+  box-shadow: 0 1px 0 #ffffff05 inset;
+}
+.callout-title { font-weight: 700; letter-spacing: .2px; }
+
+/* default types, re-coloured to the ICARUS palette (RGB triplets) */
+.callout[data-callout="tldr"],
+.callout[data-callout="summary"],
+.callout[data-callout="abstract"] { --callout-color: 232, 180, 90; }     /* gold   */
+.callout[data-callout="info"],
+.callout[data-callout="note"]     { --callout-color: 74, 168, 255; }      /* blue   */
+.callout[data-callout="tip"],
+.callout[data-callout="hint"],
+.callout[data-callout="success"],
+.callout[data-callout="check"],
+.callout[data-callout="done"]     { --callout-color: 70, 217, 138; }      /* green  */
+.callout[data-callout="question"],
+.callout[data-callout="help"],
+.callout[data-callout="faq"]      { --callout-color: 180, 140, 255; }     /* violet */
+.callout[data-callout="warning"],
+.callout[data-callout="caution"],
+.callout[data-callout="attention"]{ --callout-color: 232, 150, 60; }      /* amber  */
+.callout[data-callout="danger"],
+.callout[data-callout="error"],
+.callout[data-callout="bug"],
+.callout[data-callout="failure"],
+.callout[data-callout="fail"],
+.callout[data-callout="missing"]  { --callout-color: 255, 42, 68; }       /* crimson*/
+.callout[data-callout="example"]  { --callout-color: 180, 140, 255; }
+.callout[data-callout="quote"],
+.callout[data-callout="cite"]     { --callout-color: 200, 144, 47; }
+
+/* ═══════════ CUSTOM GREEK CALLOUTS (new — use these!) ═══════════
+   Syntax:  > [!icarus]  Title
+            > body...
+*/
+.callout[data-callout="icarus"]   { --callout-color: 232, 180, 90;  --callout-icon: lucide-sun; }
+.callout[data-callout="oracle"]   { --callout-color: 180, 140, 255; --callout-icon: lucide-eye; }        /* prophecy / key insight */
+.callout[data-callout="forge"]    { --callout-color: 232, 120, 60;  --callout-icon: lucide-hammer; }     /* build / tooling */
+.callout[data-callout="labyrinth"]{ --callout-color: 69, 198, 176;  --callout-icon: lucide-git-fork; }   /* pivot / complex path */
+.callout[data-callout="hubris"]   { --callout-color: 255, 42, 68;   --callout-icon: lucide-flame; }      /* danger — flew too close */
+.callout[data-callout="trophy"]   { --callout-color: 232, 180, 90;  --callout-icon: lucide-award; }      /* win / flag captured */
+.callout[data-callout="scroll"]   { --callout-color: 200, 144, 47;  --callout-icon: lucide-scroll; }     /* lore / reference */
+
+/* give custom callouts a faint tinted body */
+.callout[data-callout="icarus"],
+.callout[data-callout="oracle"],
+.callout[data-callout="forge"],
+.callout[data-callout="labyrinth"],
+.callout[data-callout="hubris"],
+.callout[data-callout="trophy"],
+.callout[data-callout="scroll"] { background: rgba(var(--callout-color), 0.06); }
+
+/* ---------- sidebar / tabs polish ---------- */
+.theme-dark .nav-file-title.is-active,
+.theme-dark .nav-folder-title.is-active { color: var(--icarus-gold); }
+.theme-dark .nav-file-title:hover { color: var(--icarus-ink); }
+.theme-dark .workspace-tab-header.is-active .workspace-tab-header-inner-title { color: var(--icarus-gold); }
+
+/* scrollbars */
+.theme-dark ::-webkit-scrollbar-thumb { background: #2a3044; border-radius: 8px; }
+.theme-dark ::-webkit-scrollbar-thumb:hover { background: var(--icarus-crimson2); }

@@ -1,8 +1,5 @@
-
-
----
-
 # Web Fuzzing Cheat Sheet
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
 
 ## 1. Fuzzing vs. Brute-Forcing
 | Feature | Brute-Forcing | Fuzzing |
@@ -140,3 +137,7 @@ curl http://admin.academy.htb:PORT/admin/admin.php -X POST -d 'id=key' -H 'Conte
 ---
 
 Let me know if you want to expand on any specific tool's flags, or if you are ready to move on to the next section of your study material!
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]

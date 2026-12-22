@@ -1,4 +1,5 @@
 # Phase 1 – Reconnaissance & Footprinting
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ RECON_HUB]]
 
 > [!ABSTRACT] Goal
 > Gather as much information as possible about the target without triggering alerts. **Passive first, then active.** Build a comprehensive map of the attack surface before sending a single intrusive packet.

@@ -1,3 +1,5 @@
+# JWT
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ## JWT Signature Verification Vulnerabilities
 
@@ -35,3 +37,7 @@ curl -H 'Authorization: Bearer <MODIFIED_JWT>' \
 # Crack secret with Hashcat
 hashcat -m 16500 -a 0 jwt.txt jwt.secrets.list
 ```
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

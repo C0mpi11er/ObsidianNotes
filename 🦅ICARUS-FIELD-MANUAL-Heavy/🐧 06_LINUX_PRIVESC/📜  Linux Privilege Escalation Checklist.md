@@ -1,4 +1,5 @@
 # 🐧 LINUX PRIVILEGE ESCALATION — CHECKLIST
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR] The Loop
 > `WHOAMI → SUDO → SUID → CAPABILITIES → CRON → SERVICES → FILES → CREDS → CONTAINERS → KERNEL`
@@ -122,3 +123,7 @@
 
 ## 🔗 Related
 🗂️ [[🗂️ LINPE_HUB]] · [[🔝LinPeas-Flow]] · [[⚡ 00_QUICK_ENUM]] · [[🦸 01_SudoRights Abuse]] · [[🆔 02_SUID]] · [[🆘 05_WHEN_STUCK]]
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]

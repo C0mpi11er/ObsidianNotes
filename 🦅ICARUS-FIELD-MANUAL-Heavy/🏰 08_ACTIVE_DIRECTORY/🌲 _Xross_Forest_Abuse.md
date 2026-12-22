@@ -1,4 +1,5 @@
 # Cross-Forest Trust Abuse — Windows Active Directory Lateral Movement
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ AD_HUB]]
 
 > [!TLDR]
 > **WHEN:** You have compromised a domain within an Active Directory forest and discover bidirectional or inbound forest trusts, allowing you to expand your attack scope beyond the initial boundary.

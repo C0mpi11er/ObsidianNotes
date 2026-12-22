@@ -1,3 +1,5 @@
+# OPSEC
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 if the adversary discovers that you are scanning their network with Nmap (the blue team in our case), they should easily be able to discover the IP address used. For instance, if you use this same IP address to host a phishing site, it won’t be very difficult for the blue team to connect the two events and attribute them to the same actor.
 
@@ -28,3 +30,7 @@ Once the level of risk is determined, countermeasures can be considered to mitig
 1. The efficiency of the countermeasure in reducing the risk
 2. The cost of the countermeasure compared to the impact of the vulnerability being exploited.
 3. The possibility that the countermeasure can reveal information to the adversary
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

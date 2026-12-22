@@ -1,3 +1,6 @@
+# 🎭 11_SeImpersonate
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
+
 > [!TLDR]
 > **WHEN:** You have a shell as a service account (e.g., `IIS APPPOOL`, `NT AUTHORITY\NETWORK SERVICE`) with `SeImpersonatePrivilege` or `SeAssignPrimaryTokenPrivilege`.
 >

@@ -1,4 +1,5 @@
 # Information Disclosure in GraphQL
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WEB_HUB]]
 
 > [!TLDR] 
 > **Introspection** is GraphQL’s built-in "self-documentation" feature. If left enabled in production, it allows anyone to query the API for its entire internal structure (all objects, fields, queries, and mutations). For a pentester, this is like finding the complete architectural blueprints of a building before attempting to break in. It eliminates guesswork and directly reveals hidden attack vectors.

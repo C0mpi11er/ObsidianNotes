@@ -1,4 +1,5 @@
 # 🪟 WINDOWS PRIVILEGE ESCALATION — CHECKLIST
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
 
 > [!TLDR] The Loop
 > `IDENTITY → PRIVS → SERVICES → TASKS → FILES → REGISTRY → CREDS → TOKENS → KERNEL`
@@ -139,3 +140,7 @@
 
 ## 🔗 Related
 🗂️ [[🗂️ WINPE_HUB]] · [[🔝WinPeas_Flow]] · [[🎖️ 03_Privileges]] · [[🎭 11_SeImpersonate]] · [[💊 Pillaging]] · [[🆘 05_WHEN_STUCK]]
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]

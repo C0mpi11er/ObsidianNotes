@@ -1,3 +1,6 @@
+# FeroxBuster
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Awesome! Here's the **combined “Best of Both Worlds” Feroxbuster Cheat Sheet** — blending clarity, depth, and practical use.
 
 ---
@@ -205,3 +208,7 @@ feroxbuster -u http://target.com -H "X-Forwarded-For: 127.0.0.1"
 ---
 
 Would you like this exported as a **PDF**, **Markdown**, or **Notion-compatible format**?
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

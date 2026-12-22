@@ -1,3 +1,6 @@
+# CMD.EXE========COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Got it — here’s a **clean CMD.exe cheat sheet** tailored for what you’re doing (Windows web RCE / IIS / JSP / ASP.NET environments).
 
 ---
@@ -223,3 +226,6 @@ Always remember:
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

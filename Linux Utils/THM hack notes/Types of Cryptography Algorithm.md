@@ -1,3 +1,6 @@
+# Types of Cryptography Algorithm
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 - **DSA (Digital Signature Algorithm)** is a public-key cryptography algorithm specifically designed for digital signatures.
 - **ECDSA (Elliptic Curve Digital Signature Algorithm)** is a variant of DSA that uses elliptic curve cryptography to provide smaller key sizes for equivalent security.
 - **ECDSA-SK (ECDSA with Security Key)** is an extension of ECDSA. It incorporates hardware-based security keys for enhanced private key protection.
@@ -169,3 +172,6 @@ Awesome — here’s a **Quick Commands Cheat Sheet** for GPG you can paste into
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,4 +1,5 @@
 # Linux Services & Internals Enumeration — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Initial access is achieved, and you need to map the system's operational state to identify privilege escalation vectors.

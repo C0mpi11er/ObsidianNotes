@@ -1,4 +1,5 @@
 # Special Permissions (SUID/SGID) — Privilege Escalation
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ LINPE_HUB]]
 
 > [!TLDR]
 > **WHEN:** Binaries have the SUID (Set User ID) or SGID (Set Group ID) bits set, especially non-standard binaries or known GTFOBins candidates.

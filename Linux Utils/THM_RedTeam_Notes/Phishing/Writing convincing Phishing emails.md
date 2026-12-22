@@ -1,3 +1,5 @@
+# Writing convincing Phishing emails
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
 
 ->> things to work with in phishing emails 
 1. senders email
@@ -11,3 +13,6 @@
 
 ->> content should be close to perfect of whatv ever one is trying to impersonate ranging from name or brand to design to signature etc
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

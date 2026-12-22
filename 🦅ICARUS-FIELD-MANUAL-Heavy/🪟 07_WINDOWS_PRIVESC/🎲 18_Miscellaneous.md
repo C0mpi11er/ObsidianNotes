@@ -1,3 +1,6 @@
+# 🎲 18_Miscellaneous
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ WINPE_HUB]]
+
 > [!TLDR]
 > **WHEN:** Standard misconfigurations (services, unquoted paths, tokens) are patched or absent.
 >

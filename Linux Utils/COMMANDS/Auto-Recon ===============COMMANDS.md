@@ -1,3 +1,6 @@
+# Auto-Recon ===============COMMANDS
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Absolutely — the best way is to turn your notes into a **practical AutoRecon cheat sheet that includes normal scans + pivot/tunnel-safe scans**, because using AutoRecon through Ligolo-ng or proxy tunnels needs a different approach from direct scanning.
 
 # 🚀 AutoRecon Cheat Sheet (Standard + Tunnel/Pivot Mode)
@@ -408,3 +411,6 @@ Always combine with:
 
 ---
 
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -1,3 +1,6 @@
+# hashcat=====formats
+> 🏛️ [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
+
 Here is the complete, raw list of Hashcat modes and examples formatted perfectly into an Obsidian-optimized Markdown file.
 
 This file utilizes **Obsidian Callouts** and **clean tables** to split the massive data into easily scannable tabs. Copy the text block below and save it as `Hashcat_Modes_Reference.md` in your vault.
@@ -307,3 +310,7 @@ Mode 20200 ➔ $pbkdf2-sha512$25000$LyWE0HrP...
 Mode 20300 ➔ $pbkdf2-sha256$29000$x9h7j/Ge...
 Mode 20400 ➔ $pbkdf2$131000$r5WythYixP...
 ````
+
+---
+> [!INFO] 🗂️ Navigation
+> 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]
