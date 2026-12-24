@@ -8,63 +8,92 @@
         "type": "tabs",
         "children": [
           {
-            "id": "8b131c8859415bf1",
+            "id": "fc499b90249123d7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ports-ref.md",
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Ports-ref"
+              "title": "🔄 Enum_flow"
             }
           },
           {
-            "id": "a98ff877c1350140",
+            "id": "e6eccfeb9390c8f6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/WEB_FUZZ.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "WEB_FUZZ"
-            }
-          },
-          {
-            "id": "386a08ca8bc06d4c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🗡️ LEGBA.md",
+                "file": "Linux Utils/COMMANDS/GOBUSTER========COMMANDS.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "🗡️ LEGBA"
+              "title": "GOBUSTER========COMMANDS"
             }
           },
           {
-            "id": "27e382500d3e7536",
+            "id": "960644c7a0f7f44d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🗃️ SQLite3.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "🗃️ SQLite3"
+            }
+          },
+          {
+            "id": "532f9969383adf70",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc/🧢 03_Capabilities.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "🧢 03_Capabilities"
+            }
+          },
+          {
+            "id": "f67121e41defc273",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "🎯 OSCP PREP — BOX TRACKER.md",
-                "mode": "source",
-                "source": false
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "🎯 OSCP PREP — BOX TRACKER"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -232,35 +261,35 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "27e382500d3e7536",
+  "active": "f67121e41defc273",
   "lastOpenFiles": [
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🗡️ LEGBA.md",
-    "🎯 OSCP PREP — BOX TRACKER.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc/🧢 03_Capabilities.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/⚡ 00_QUICK_ENUM.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc/🆔 02_SUID.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🗃️ SQLite3.md",
+    "Linux Utils/COMMANDS/mysql======webvuln====Commands.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🗂️ CREDS_HUB.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/WEB_FUZZ.md",
+    "🎯 OSCP PREP — BOX TRACKER.md",
     "Linux Utils/COMMANDS/GOBUSTER========COMMANDS.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏁 00_START_HERE/🗂️ START_HUB.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏁 00_START_HERE/📸 04_Evidence_Collection.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏁 00_START_HERE/🗺️ 00_Exam_Workflow.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🌪️ 18Web_Application_Attacks_Fuff.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🗂️ WEB_HUB.md",
-    "Linux Utils/installing Qemu.md",
-    "Linux Utils/mtu.md",
-    "site mode.md",
-    "index.html",
-    "Ports-ref.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🌉 10_PIVOTING/🗂️ PIVOT_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/💻 10_Command_Injection.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🗡️ LEGBA.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔄 Svc-PrivEsc/🐳 15_Docker.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🌍 Env-privEsc/⛓️ 18_Restricted_Shells.md",
+    "Linux Utils/COMMANDS/Hydra=====COMMANDS.md",
+    "PortSwigger_WebSecurity/⚔️ OSCP_Master_Checklist.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/🕵️ Credential Hunting — Privilege Escalation & Lateral Movement.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🗡️ Legba-Cheatsheet.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🐈 09_Hashcat.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🗂️ QREF_HUB.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavyxx/⚡ 16_QUICK_REFERENCE/🎫  Certpy.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🦖 End-Life/🦖 Legacy-Os.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🦖 End-Life/🗄️ Windows-Server.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🦖 End-Life/🖥️ Windows-Desktop.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/🕵️ Credentials(Advanced).md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/🔑 15_Credentials.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt/📄 Credentials(other-files).md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum/🧭 Enum(Situation-Aware).md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum/⚡ 00_QUICK_ENUM.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🕵️ John.md",
+    "Ports-ref.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/Seting up BH Cli.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/⚡ Power-View-Flow.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/Katana.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/Gotchas !!.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/ping check.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🐘 PostgreSQL — 5432 -5433.md",
+    "index.html",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🦖 End-Life",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔎 Initial-Enum",
