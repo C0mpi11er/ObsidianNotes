@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,45 +21,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "🔄 Enum_flow"
+              "title": "🔄 00_Shell_Workflow"
             }
           },
           {
-            "id": "e6eccfeb9390c8f6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Linux Utils/COMMANDS/GOBUSTER========COMMANDS.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "GOBUSTER========COMMANDS"
-            }
-          },
-          {
-            "id": "960644c7a0f7f44d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🗃️ SQLite3.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "🗃️ SQLite3"
-            }
-          },
-          {
-            "id": "532f9969383adf70",
+            "id": "c14238a0f06da345",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -76,7 +42,7 @@
             }
           },
           {
-            "id": "f67121e41defc273",
+            "id": "62b4848a8cd646cd",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -93,7 +59,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -261,34 +227,34 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "f67121e41defc273",
+  "active": "62b4848a8cd646cd",
   "lastOpenFiles": [
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🧨 0-Days-LinPeas/_Sudo_CVE.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🗂️ LINPE_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔝LinPeas-Flow.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🌪️ 18Web_Application_Attacks_Fuff.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc/🧢 03_Capabilities.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔄 Svc-PrivEsc/⚙️ 05_Services.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🧨 0-Days-LinPeas/👮 13_Polkit.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/⚡ 00_QUICK_ENUM.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc/🆔 02_SUID.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🗃️ SQLite3.md",
-    "Linux Utils/COMMANDS/mysql======webvuln====Commands.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🕸️ 03_Web_Shells.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/📂 09_File_Inclusion.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/💻 10_Command_Injection.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🗂️ WEB_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🔄 00_WEB_FLOW.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/GraphQl/Discovery.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
     "🎯 OSCP PREP — BOX TRACKER.md",
-    "Linux Utils/COMMANDS/GOBUSTER========COMMANDS.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/💻 10_Command_Injection.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🗡️ LEGBA.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔄 Svc-PrivEsc/🐳 15_Docker.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🌍 Env-privEsc/⛓️ 18_Restricted_Shells.md",
-    "Linux Utils/COMMANDS/Hydra=====COMMANDS.md",
-    "PortSwigger_WebSecurity/⚔️ OSCP_Master_Checklist.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/🕵️ Credential Hunting — Privilege Escalation & Lateral Movement.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🗡️ Legba-Cheatsheet.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🐈 09_Hashcat.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🗂️ QREF_HUB.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🕵️ John.md",
-    "Ports-ref.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/Seting up BH Cli.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/⚡ Power-View-Flow.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/Katana.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/Gotchas !!.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🗂️ SHELLS_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔐 02_SSH.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/ping check.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🐘 PostgreSQL — 5432 -5433.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/💉 11_SQL_Injection.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🐬 11_MySQL.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/📚 21_common_world_list.md",
+    "Ports-ref.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc/🆔 02_SUID.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🗃️ SQLite3.md",
     "index.html",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🦖 End-Life",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt",

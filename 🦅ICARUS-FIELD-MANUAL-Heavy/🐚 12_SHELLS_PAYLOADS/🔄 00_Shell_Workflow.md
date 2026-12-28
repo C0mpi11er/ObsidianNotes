@@ -23,7 +23,7 @@ Gaining code execution is only half the battle; maintaining a stable, interactiv
 nc -lvnp 4444                          
 
 # Recommended: Netcat with rlwrap (adds arrow key & history support)
-rlwrap nc -lvnp 4444                   
+rlwrap nc -lvnkp 4444                   
 
 # Socat listener (cleanest, fully interactive from the start)
 socat file:`tty`,raw,echo=0 tcp-listen:4444

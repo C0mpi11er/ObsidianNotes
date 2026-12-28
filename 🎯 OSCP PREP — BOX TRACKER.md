@@ -164,9 +164,9 @@ _Roughly easy → hard. Clear the top block with no help before moving on._
 - [x] 🐧 **Twiggy** · PG
 - [x] 🐧 **Hub** · PG
 - [x] 🐧 **Levram** · PG
-- [ ] 🐧 **Crane** · PG
-- [ ] 🐧 **pyLoader** · PG
-- [ ] 🐧 **Law** · PG
+- [x] 🐧 **Crane** · PG
+- [x] 🐧 **pyLoader** · PG
+- [x] 🐧 **Law** · PG
 - [ ] 🐧 **Plum** · PG
 - [ ] 🐧 **BullyBox** · PG
 - [ ] 🐧 **Image** · PG
