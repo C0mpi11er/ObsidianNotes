@@ -62,9 +62,9 @@ nxc smb 172.16.5.25 -u 'guest' -p ''
 > [!CHECK] Goal: Identify parent/child domains, Domain Controllers (DCs), DNS records, trusts, and hostname resolution.
 
 ### Checklist
-- [x] Enumerate domain computers and identify DCs.
-- [x] Retrieve domain SID and network information.
-- [x] Generate host mappings and Kerberos configurations for later use.
+- [ ] Enumerate domain computers and identify DCs.
+- [ ] Retrieve domain SID and network information.
+- [ ] Generate host mappings and Kerberos configurations for later use.
 
 ### Commands
 ```bash

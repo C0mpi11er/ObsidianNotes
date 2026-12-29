@@ -167,8 +167,8 @@ _Roughly easy → hard. Clear the top block with no help before moving on._
 - [x] 🐧 **Crane** · PG
 - [x] 🐧 **pyLoader** · PG
 - [x] 🐧 **Law** · PG
-- [ ] 🐧 **Plum** · PG
-- [ ] 🐧 **BullyBox** · PG
+- [x] 🐧 **Plum** · PG
+- [x] 🐧 **BullyBox** · PG
 - [ ] 🐧 **Image** · PG
 - [ ] 🐧 **Ochima** · PG
 - [ ] 🐧 **ZenPhoto** · PG
@@ -251,7 +251,7 @@ _Roughly easy → hard. Clear the top block with no help before moving on._
 
 ### 🏰 Active Directory–flavoured (OffSec style)
 
-- [ ] 🏰 **Hutch** · PG
+- [x] 🏰 **Hutch** · PG
 - [ ] 🏰 **Heist** · PG
 - [ ] 🏰 **Vault** · PG
 - [ ] 🏰 **Resourced** · PG
