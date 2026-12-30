@@ -17,7 +17,9 @@
 > | `SeImpersonate` / `SeAssignPrimaryToken` | 🥔 PrintSpoofer / Potato → SYSTEM — [[🎭 11_SeImpersonate]] |
 > | `SeDebugPrivilege` | Dump LSASS / inject — [[🐛 12_SeDebug]] |
 > | `SeTakeOwnership` | Seize a protected file — [[📂 13_SeTakeOwnership]] |
-> | `SeBackup` / `SeRestore` | Read SAM+SYSTEM / NTDS — [[🔑 15_Credentials]] |
+> | `SeBackup` / `SeRestore` | Read SAM+SYSTEM / NTDS, or overwrite a SYSTEM binary — [[🗄️ 10_SeBackup_SeRestore]] |
+> | `SeLoadDriver` | BYOVD → kernel → SYSTEM — [[🚗 SeLoadDriver]] |
+> | `SeManageVolume` | Full write on `C:\` → DLL hijack — [[💾 SeManageVolume]] |
 
 ## 🧭 FINDING → LANE (triage)
 
