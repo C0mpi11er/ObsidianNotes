@@ -64,7 +64,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔝WinPeas_Flow.md",
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -72,7 +72,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "🔝WinPeas_Flow"
+              "title": "🔄 00_Shell_Workflow"
             }
           }
         ],
@@ -247,7 +247,17 @@
   },
   "active": "eea9dc3a6ead275b",
   "lastOpenFiles": [
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🕸️ 03_Web_Shells.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🗂️ SHELLS_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🗂️ WEB_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🗂️ QREF_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🗂️ LATERAL_HUB.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🗂️ WINPE_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🗂️ ENUM_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🛰️ 01_RECON/🗂️ RECON_HUB.md",
+    "CPTS-CheatSheet-Commands.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔝WinPeas_Flow.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/📜 Windows Privilege Escalation Checklist.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/🚗 SeLoadDriver.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/🗄️ 10_SeBackup_SeRestore.md",
@@ -264,16 +274,6 @@
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🛜 NXC.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🐈 09_Hashcat.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🐈 04_Hash_Cracking(HASHCAT).md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
-    "Linux Utils/COMMANDS/EyeWitnesss=======Commands.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🕸️ 03_Web_Shells.md",
-    "🎯 OSCP PREP — BOX TRACKER.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc/🦸 01_SudoRights Abuse.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🛡️ Perm-PrivEsc/👥 _Groups.md",
-    "Ports-ref.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/📜  Linux Privilege Escalation Checklist.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/📧 03_SMTP.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/🕵️ Credential Hunting — Privilege Escalation & Lateral Movement.md",
     "index.html",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🦖 End-Life",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt",
