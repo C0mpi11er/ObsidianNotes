@@ -15,6 +15,9 @@ cssclasses:
 > 🛠️ **Linux Utils & Red Team** — tools, commands, THM notes, evasion & AD tradecraft.
 > …plus live **OSCP prep** trackers and cheat sheets.
 
+> [!trophy] 🗺️ New: one-page finder → [[🗺️ MASTER-INDEX]]
+> Every hub and high-value note, grouped by the kill chain. ⭐ = hub · ✨ = newly added. Latest additions → [[✳️ CHANGELOG — HackingArticles Update]].
+
 ---
 
 ## 🧭 CHOOSE YOUR PATH
@@ -24,10 +27,10 @@ cssclasses:
 > The core methodology. Each phase has a hub with first-moves, triage tables and reflex shortcuts.
 >
 > 🏁 [[🗂️ START_HUB]] · 🛰️ [[🗂️ RECON_HUB]] · 🔍 [[🗂️ ENUM_HUB]] · 🕸️ [[🗂️ WEB_HUB]] · 🏢 [[🗂️ APPS_HUB]] · 🔑 [[🗂️ CREDS_HUB]]
-> 🐧 [[🗂️ LINPE_HUB]] · 🪟 [[🗂️ WINPE_HUB]] · 🏰 [[🗂️ AD_HUB]] · 🔀 [[🗂️ LATERAL_HUB]] · 🌉 [[🗂️ PIVOT_HUB]]
-> 📤 [[🗂️ FT_HUB]] · 🐚 [[🗂️ SHELLS_HUB]] · 🔭 [[🗂️ POSTEX_HUB]] · ⚡ [[🗂️ QREF_HUB]] · 📝 [[🗂️ REPORT_HUB]]
+> 🐧 [[🗂️ LINPE_HUB]] · 🪟 [[🗂️ WINPE_HUB]] · 🏰 [[🗂️ AD_HUB]] · 🔀 [[🗂️ LATERAL_HUB]] · 🌉 [[🗂️ PIVOT_HUB]] ✨
+> 📤 [[🗂️ FT_HUB]] · 🐚 [[🗂️ SHELLS_HUB]] ✨ · 🔭 [[🗂️ POSTEX_HUB]] · ⚡ [[🗂️ QREF_HUB]] · 📝 [[🗂️ REPORT_HUB]]
 >
-> 📖 Full index → [[🦅ICARUS-FIELD-MANUAL-Heavy/README|ICARUS Field Manual home]] · 📜 Glossary → [[📖 06_Glossary]] · 🎯 ATT&CK → [[🎯 ATT&CK_Index]]
+> 📖 Full index → [[🦅ICARUS-FIELD-MANUAL-Heavy/README|ICARUS Field Manual home]] · 🗺️ [[🗺️ MASTER-INDEX]] · 📜 Glossary → [[📖 06_Glossary]] · 🎯 ATT&CK → [[🎯 ATT&CK_Index]]
 
 ### 🕸️ Web Security — *PortSwigger Academy*
 > [!abstract]- One note per bug class (expand)
@@ -59,10 +62,13 @@ cssclasses:
 > [!oracle] "I have X, where do I go?"
 > | I need… | Go to |
 > | :--- | :--- |
+> | The whole map on one page | [[🗺️ MASTER-INDEX]] |
 > | A plan / where to start | [[🗂️ START_HUB]] |
 > | To attack a web app | [[🗂️ WEB_HUB]] or [[PortSwigger_WebSecurity/README\|PortSwigger]] |
 > | AD / domain attacks | [[🗂️ AD_HUB]] |
 > | Linux or Windows privesc | [[🗂️ LINPE_HUB]] · [[🗂️ WINPE_HUB]] |
+> | To pivot into another subnet | [[🗂️ PIVOT_HUB]] · [[📋 06_Port-Forwarding-Cheatsheet]] |
+> | A shell / to upgrade one | [[🗂️ SHELLS_HUB]] · [[🐉 01_Reverse_Shell_Cheatsheet]] |
 > | A tool's syntax | [[🗂️ UTILS_HUB]] · [[🗂️ QREF_HUB]] |
 > | Exam box to practice | [[🎯 OSCP PREP — BOX TRACKER]] |
 > | Stuck | [[🆘 05_WHEN_STUCK]] |

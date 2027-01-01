@@ -64,7 +64,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/📜 Log-Read.md",
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🕵️ 01_Information_Gathering.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -72,7 +72,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "📜 Log-Read"
+              "title": "🕵️ 01_Information_Gathering"
             }
           }
         ],
@@ -135,7 +135,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -247,8 +247,17 @@
   },
   "active": "c5b023ca05d8b494",
   "lastOpenFiles": [
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/💊 09_DLL_Hijacking.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🗂️ WEB_HUB.md",
+    "✳️ CHANGELOG — HackingArticles Update.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔧 02_TTY_Upgrade.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🐉 01_Reverse_Shell_Cheatsheet.md",
+    "📋 06_Port-Forwarding-Cheatsheet.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🌉 10_PIVOTING/🦎 03_Ligolo-NG.md",
+    "🗺️ MASTER-INDEX.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🌉 10_PIVOTING/🔐 02_SSH_Tunneling.md",
+    "🏛️ HOME.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/📜 Log-Read.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/💊 09_DLL_Hijacking.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/🌐 Thick Client Exploitation (Web Vulnerabilities).md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
     "Ports-ref.md",
@@ -264,16 +273,7 @@
     "PortSwigger_WebSecurity/⚔️ OSCP_Master_Checklist.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🗂️ LATERAL_HUB.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🕸️ 03_Web_Shells.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🗂️ WEB_HUB.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🗂️ ENUM_HUB.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🛰️ 01_RECON/🗂️ RECON_HUB.md",
-    "CPTS-CheatSheet-Commands.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/🚗 SeLoadDriver.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/💾 SeManageVolume.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/⚙️ 04_Services.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/🔓 08_Weak_Service_Permissions.md",
     "index.html",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🦖 End-Life",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt",
