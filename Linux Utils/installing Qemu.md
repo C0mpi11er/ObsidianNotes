@@ -116,6 +116,30 @@ sudo apt update && sudo apt install -y spice-vdagent qemu-guest-agent
 
 For a deeper look into troubleshooting common permission problems and configuring advanced setups like GPU passthrough on this specific distribution, check out this great guide on [Virtualizing on CachyOS with KVM, QEMU, and Virt-Manager](https://www.youtube.com/watch?v=75fbghKcorA) which covers optimal module loading and verification.
 
+history conf on kali
+
+```
+# History configurations
+if [[ -n "$ZELLIJ_SESSION_NAME" ]]; then
+  mkdir -p ~/.zsh_histories
+  HISTFILE=~/.zsh_histories/$ZELLIJ_SESSION_NAME
+else
+  HISTFILE=~/.zsh_history
+fi
+HISTSIZE=50000
+SAVEHIST=50000
+setopt hist_expire_dups_first # delete duplicates first when HISTFILE size exceeds HISTSIZE
+setopt hist_ignore_dups       # ignore duplicated commands history list
+setopt hist_ignore_space      # ignore commands that start with space
+setopt hist_verify            # show command with history expansion to user before running it
+setopt share_history          # save immediately and share between panes
+
+# force zsh to show the complete history
+alias history="history 0"
+
+# search history across all sessions
+hs() { grep -rhi -- "$1" ~/.zsh_histories ~/.zsh_history 2>/dev/null | sed 's/^: [0-9]*:[0-9]*;//' | sort -u; }
+```
 ---
 > [!INFO] 🗂️ Navigation
 > 🏛️ Home → [[🏛️ HOME]]  ·  [[🗂️ UTILS_HUB]]

@@ -4,62 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "b80e8aaa99d7724d",
+        "id": "3bddc77c2963aa11",
         "type": "tabs",
         "children": [
           {
-            "id": "c90b0356e4e14160",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🐈 09_Hashcat.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "🐈 09_Hashcat"
-            }
-          },
-          {
-            "id": "0839f1c100782efe",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🛜 NXC.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "🛜 NXC"
-            }
-          },
-          {
-            "id": "b05a484124ede8c8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/👑 17_BuiltIn_Groups.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "👑 17_BuiltIn_Groups"
-            }
-          },
-          {
-            "id": "eea9dc3a6ead275b",
+            "id": "f3dbb3fae7be5f07",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -73,6 +22,57 @@
               },
               "icon": "lucide-file",
               "title": "🔄 00_Shell_Workflow"
+            }
+          },
+          {
+            "id": "d18264d81d494b20",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🗂️ QREF_HUB.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "🗂️ QREF_HUB"
+            }
+          },
+          {
+            "id": "d080eb9ebf107794",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/🗄️ 10_SeBackup_SeRestore.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "🗄️ 10_SeBackup_SeRestore"
+            }
+          },
+          {
+            "id": "c5b023ca05d8b494",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/📜 Log-Read.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "📜 Log-Read"
             }
           }
         ],
@@ -123,7 +123,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "invok",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -135,7 +135,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -245,35 +245,35 @@
       "obsidian-advanced-slides:Show Slide Preview": false
     }
   },
-  "active": "eea9dc3a6ead275b",
+  "active": "c5b023ca05d8b494",
   "lastOpenFiles": [
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🕸️ 03_Web_Shells.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🗂️ SHELLS_HUB.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🗂️ WEB_HUB.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🗂️ QREF_HUB.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🗂️ LATERAL_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/💊 09_DLL_Hijacking.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/📜 Log-Read.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/04_Common-Apps🏢/🌐 Thick Client Exploitation (Web Vulnerabilities).md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🔄 00_Shell_Workflow.md",
+    "Ports-ref.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/🗄️ 10_SeBackup_SeRestore.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🗂️ WINPE_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔝WinPeas_Flow.md",
+    "Linux Utils/installing Qemu.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🗂️ QREF_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🗂️ SHELLS_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/📜 Windows Privilege Escalation Checklist.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐧 06_LINUX_PRIVESC/🔎 initial-Enumerate/⚡ 00_QUICK_ENUM.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🛜 NXC.md",
+    "PortSwigger_WebSecurity/⚔️ OSCP_Master_Checklist.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🗂️ LATERAL_HUB.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/🐚 12_SHELLS_PAYLOADS/🕸️ 03_Web_Shells.md",
+    "🦅ICARUS-FIELD-MANUAL-Heavy/03_WEB🕸️/🗂️ WEB_HUB.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🗂️ ENUM_HUB.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🛰️ 01_RECON/🗂️ RECON_HUB.md",
     "CPTS-CheatSheet-Commands.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🔍 02_ENUMERATION/🔄 Enum_flow.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🔝WinPeas_Flow.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/📜 Windows Privilege Escalation Checklist.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/🚗 SeLoadDriver.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/🗄️ 10_SeBackup_SeRestore.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv/💾 SeManageVolume.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ User-Priv",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/⚙️ 04_Services.md",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/⚔️ Os-Attack/🔓 08_Weak_Service_Permissions.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🎖️ 03_Privileges.md",
-    "Linux Utils/COMMANDS/EVil-WinRM=========COMMANDS.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/👥 Group-Priv/👑 17_BuiltIn_Groups.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/💯 Core-AD-Attacks.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🧙‍♂️ 04_WMIexec.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🏰 08_ACTIVE_DIRECTORY/🩸 12_BloodHound.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔀 09_LATERAL_MOVEMENT/🛜 NXC.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/⚡ 16_QUICK_REFERENCE/🐈 09_Hashcat.md",
-    "🦅ICARUS-FIELD-MANUAL-Heavy/🔑 05_CREDENTIALS/🐈 04_Hash_Cracking(HASHCAT).md",
     "index.html",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🦖 End-Life",
     "🦅ICARUS-FIELD-MANUAL-Heavy/🪟 07_WINDOWS_PRIVESC/🕵️ Win-Cred-Hunt",
